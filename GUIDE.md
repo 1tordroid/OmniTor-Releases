@@ -1,0 +1,56 @@
+# OmniTor guide
+
+A short walk through the app. Everything here also works by asking the Assistant in plain words.
+
+## 1. First start
+Open OmniTor. The Home card shows **Setting up…** the first time (about a minute), then **Running**.
+The address under it, `http://127.0.0.1:20128/v1`, is what you paste into any AI app. Tap the copy icon.
+
+## 2. Connect an AI
+On Home, tap an AI under **Connect more**.
+
+- **Sign in** (Claude, ChatGPT, Gemini, Grok, GitHub Copilot): tap **Sign in with … account**. A secure browser tab opens; sign in there and come back. The app picks up the login by itself.
+  - GitHub Copilot and Grok show a short code. It is already copied; paste it on the page that opens.
+  - If the app doesn't notice you finished, paste the final link or code into **Stuck? Paste the code or link instead**.
+- **API key** (every AI in the list): tap **Get a key from …**, copy your key, paste it and tap **Save and test**. A bad key is never saved.
+
+Need an AI that isn't on the list? Tap **See all 390+ providers**.
+
+## 3. Merge all AIs
+Turn on **Merge all AIs** on Home. Now any app can use the model name **`omnitor`**.
+
+- **In order (auto switch):** pin your favourites (📌) and use the arrows to set 1, 2, 3. Unpinned AIs run after them, automatically.
+- **Share equally:** spreads requests across all your AIs.
+- When an AI reaches 99% of its quota, the next one takes over before it runs out.
+
+## 4. Use it from other apps
+In any app that supports a custom OpenAI endpoint:
+- Base URL: `http://127.0.0.1:20128/v1`
+- Model: `omnitor` (merged) or a specific model from the dashboard
+- API key: anything, unless you set one in the dashboard
+
+To use it from your laptop on the same Wi-Fi, turn on **Settings → Network → Allow other devices** and restart the server.
+
+## 5. Talk to the Assistant
+Pick a personality at the top (Tor, Nova, Mira, Rex, Zen) and type or tap the mic. Try:
+- "Merge all my AIs" · "Which AIs are connected?" · "Test all my AIs"
+- "Save my login for example.com" then "Log me in to example.com". If a CAPTCHA, a code or a "tap the number" prompt shows up, the app pauses and asks you.
+- "Download this video: <link>" · "What is this link?"
+- "Install the repo owner/name as a plugin" · "Read HANDOFF.md from my repo"
+- "Build my app in Projects/MyApp"
+- "Remember that I like short answers"
+
+Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu.
+
+## 6. Build on the phone
+On **Build**, tap **Install** on a target (Android, iOS, Windows, Linux, macOS, Media). Shared tools download only once. Then ask the Assistant to build.
+
+## 7. Keep it running
+**Settings → Always on**: Never sleep, Start when phone starts, Restart if it stops, plus the battery checklist.
+Rooted phone? **Settings → Root** keeps the server alive no matter what and can run all cores at full speed.
+
+## 8. Language and look
+**Settings → Language** switches the app and the Assistant to Hindi. **Appearance** has 4 themes and light/dark.
+
+## Trouble?
+**Settings → Help → Server log → Share**, then open an [issue](https://github.com/1tordroid/OmniTor-Releases/issues).

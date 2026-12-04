@@ -1,5 +1,23 @@
 # OmniTor changelog
 
+## v1.14.0 — 2026-12-05
+**The first all-in-one AI app for Android.**
+- **New: OmniTor AI, your own AI on the phone.** OmniTor AI Mini, Max and Pro run offline and uncensored, with no quota, and answer when every online AI is out of quota. The app picks the right one for your phone and builds the engine for its CPU.
+- **Fixed: build tools failed with exit 100.** Ubuntu inside the app now has working internet (DNS), installs repair themselves after an interruption, and a failed step is reported instead of being marked installed.
+- **New: install several tool sets.** Tap more than one; they wait in a queue. Shared parts install once, and each card shows how much is already installed.
+- **Update all tools now** checks first and only downloads tools that really have a new version ("Already up to date").
+- **New: more uncensored models to choose from:** Gemma 3 12B and Gemma 3n (Google), Mistral Nemo 12B, DeepSeek R1 14B, Dolphin 3 and Llama 3.1 8B (Meta). Each one shows whether it is in use, installed or not installed, and installed ones can be deleted to free space.
+- Buttons in Settings stay in Settings and show their progress there.
+- "Allow file access" now shows Allowed ✓ once granted.
+- **New: Photos and videos.** Quick edits on the phone (compress, trim, vintage, GIF and more), and AI with your own accounts: enhance, make it old, cartoon, upscale, and photo → video (animate, dance, talk).
+- **New: Heavy-task warning** with a blinking ⚠ and Continue on mobile, Shift to cloud or Cancel.
+- **New: Downloads with Pause, Resume and Cancel** for OmniTor AI models and app updates; they continue where they stopped.
+- **New: Full control** (optional): the Assistant runs commands without asking; wiping, flashing and module installs still ask.
+- New: free web search in the Assistant.
+- New AIs: Venice, NanoGPT, Together AI, Hugging Face, Kie, fal, Replicate, Runway, MiniMax, Leonardo.
+- First start shows a progress bar.
+- The gateway is now called OmniTor Gateway (engine: OmniRoute).
+
 ## v1.13.0 — 2026-12-04
 - **New: Safe accounts** (Settings → Account safety, on by default). OmniTor paces requests to each AI, waits when an AI says "slow down", cools down an AI that keeps failing, pauses an account that shows ban signs, skips providers that don't allow this kind of use, and switches to the next AI at 99% quota so no limit is ever hit.
 - Website: [omnitor.tordroid.com](https://omnitor.tordroid.com/)

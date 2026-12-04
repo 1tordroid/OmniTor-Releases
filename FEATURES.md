@@ -1,17 +1,20 @@
 # OmniTor — Features
 
-**All your AIs in one app, running on your phone.** OmniTor turns your Android phone into a private AI gateway:
-connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work.
+**The first all-in-one AI app for Android.** Official OmniTor, an OmniRoute client fork, turns your phone into a private AI gateway:
+connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an uncensored AI on the phone itself, and let the Assistant do the work.
 
-## 🔌 One AI gateway on your phone
-- Runs a full AI server on the phone — no PC, no cloud, no monthly fee
+## 🔌 OmniTor Gateway on your phone
+- Runs a full AI server on the phone (engine: OmniRoute) — no PC, no cloud, no monthly fee
 - One address for every AI app: `http://127.0.0.1:20128/v1` (OpenAI-compatible)
 - 390+ providers and their models in one place
 - Starts by itself, comes back after a restart, restarts itself if it ever stops
+- First start shows a progress bar with the percent done
 
 ## 🔑 Connect any AI — your way
 - One-tap connect for Claude, ChatGPT, Gemini, Grok, GitHub Copilot, Cursor, NVIDIA NIM, Chutes,
   OpenRouter, Groq, DeepSeek, Mistral and Cerebras
+- Open and uncensored models: Venice, NanoGPT, Together AI, Hugging Face
+- Photo and video AIs: Kie (Veo, Kling, Seedance, Hailuo), fal, Replicate, Runway, MiniMax, Leonardo
 - **Sign in** with the account you already pay for, or **paste an API key**
 - Your password goes only to the AI company — never to this app
 - Keys are stored encrypted, on this phone only, and tested the moment you save them
@@ -22,6 +25,24 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and le
 - One model name for all your AIs — when one runs out, the next takes over automatically
 - Pick your order: pin favourites as 1, 2, 3… and the rest run automatically
 - Or share the load equally across all of them
+
+## 📱 OmniTor AI: your own AI on the phone (offline, uncensored)
+- **OmniTor AI Mini** (4B, 2.5 GB), **OmniTor AI Max** (8B, 5 GB), **OmniTor AI Pro** (14B, 9 GB). Uncensored, no refusals
+- Works with no internet once downloaded, and has no quota or limits
+- Joins Merge all as the last AI: when every online AI is out of quota, OmniTor AI answers
+- The app checks your phone's RAM and storage and picks the right one (16 GB → OmniTor AI Pro, 12 GB → OmniTor AI Max)
+- Try a bigger one anyway: it warns "Experimental", and if it crashes the app goes back to the recommended model by itself
+- Built for this phone's CPU on first install; downloads with progress, Pause, Resume and Cancel
+- Learns what you teach it (permanent memory) and looks things up online with web search
+- More uncensored choices: Gemma 3 12B and Gemma 3n (Google), Mistral Nemo 12B, DeepSeek R1 14B, Dolphin 3 8B and Llama 3.1 8B (Meta, Built with Llama)
+- Credits: Qwen3 (Alibaba, Apache-2.0) · uncensored by huihui-ai · GGUF by mradermacher · engine llama.cpp (MIT)
+
+## 🎬 Photos and videos
+- Quick edits on the phone, no AI quota: compress, trim, resize, convert, GIF, extract audio, mute, speed, rotate, vintage, black & white, brighten, sharpen, reverse
+- AI with your own accounts: make pictures, enhance a photo, make it look old, turn it into a cartoon, upscale
+- **Photo → video:** bring a photo to life, make it dance, move or talk, with Grok, Veo, Kling, Seedance, Hailuo, Runway and more
+- Results show in the chat with Open and Share, saved in Pictures/OmniTor and Movies/OmniTor
+- ⚠ Heavy-task warning: a blinking triangle and one notification with Continue on mobile, Shift to cloud or Cancel
 
 ## 🤖 Assistant that actually does things
 - Talk in simple words or by voice — English or Hindi
@@ -35,6 +56,8 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and le
 - Runs real coding jobs with the official AI coding tools
 - **MCP connectors** — plug in tools and services, like the big AI apps
 - Permanent memory: tell it once, it remembers forever
+- Web search for anything, free
+- **Full control** (optional): runs commands without asking, as root in Root mode. Wiping, flashing, module installs and recovery reboots always ask
 
 ## 🛠️ Build apps on your phone
 - One-tap toolchains: Android 🤖, iOS 📦, Windows 🪟, Linux 🐧, macOS 🍎, Media 🎬
@@ -61,8 +84,30 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and le
 - **Safe accounts:** paced requests, waits when an AI says slow down, pauses an account that shows ban signs, skips providers that forbid it, stops at 99% quota
 - Everything stays on your phone; secrets are encrypted with Android Keystore
 - Genuine-copy protection: refuses to run if the app was modified or hooked (rooted phones are welcome)
-- Always up to date: new versions install in one tap
+- Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
 
-**Requirements:** Android 15+, 64-bit, 12 GB RAM recommended. Best on OnePlus 12 / 15 class phones.
+## How OmniTor compares
+
+OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own AI accounts, an uncensored phone model and an Assistant that does the work, together on one Android phone. As far as we know, no other app puts all of this in one place.
+
+| | **OmniTor** | On-device chat apps<br><sub>e.g. PocketPal, AI Edge Gallery</sub> | AI company apps<br><sub>e.g. ChatGPT, Gemini</sub> | Gateways on a PC/server<br><sub>e.g. OmniRoute, LiteLLM</sub> |
+|---|:-:|:-:|:-:|:-:|
+| Runs on the phone, no PC | ✅ | ✅ | ✅ (cloud) | — |
+| Uses the AI accounts you already have | ✅ | — | one company | ✅ |
+| 390+ AI providers in one place | ✅ | — | — | ✅ |
+| Merge all AIs, next one at 99% quota | ✅ | — | — | ✅ |
+| One OpenAI-compatible address for every app | ✅ | — | — | ✅ |
+| Uncensored model on the phone, works offline | ✅ | ✅ | — | — |
+| Phone model as the last fallback in the merge | ✅ **only OmniTor** | — | — | — |
+| Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
+| Photo and video editing on the phone | ✅ | — | — | — |
+| AI photo → video with your own accounts | ✅ | — | own models only | API only |
+| Builds Android apps on the phone | ✅ | — | — | — |
+| Account safety (paced requests, ban-sign pause) | ✅ | — | — | ✅ |
+| Free | ✅ | ✅ | free tier / paid | ✅ (self-hosted) |
+
+<sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
+
+**Requirements:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Built on the OnePlus 15; OnePlus 12 class phones work great.
 
 **Download:** [omnitor.tordroid.com](https://omnitor.tordroid.com/) · **Made by** [Tordroid](https://github.com/1tordroid)

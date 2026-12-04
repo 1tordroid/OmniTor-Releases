@@ -45,14 +45,25 @@ Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu
 ## 6. Build on the phone
 On **Build**, tap **Install** on a target (Android, iOS, Windows, Linux, macOS, Media). Shared tools download only once. Then ask the Assistant to build.
 
-## 7. Keep your accounts safe
+## 7. Photos and videos
+Attach a photo or video in the Assistant (📎) and say what you want:
+- "Compress this video" · "Cut from 10 to 25 seconds" · "Make it vintage" · "Make a GIF" (on the phone, no AI quota)
+- "Enhance this photo" · "Make it look like an old photo" · "Turn it into a cartoon" (uses your AI account)
+- "Make this photo dance" · "Bring this photo to life" (photo → video; connect Grok, Kie, fal, Replicate, Runway or MiniMax first)
+
+Results appear in the chat with **Open** and **Share**, and are saved in Pictures/OmniTor and Movies/OmniTor.
+
+## 8. OmniTor AI: AI on the phone
+**Settings → OmniTor AI**: tap **Install** next to the model marked **Recommended for this phone**. The app installs its tools, builds the engine for your phone and downloads the model (Wi-Fi, keep charging). You can Pause, Resume or Cancel the download. After that OmniTor AI works offline and steps in when your online AIs run out.
+
+## 9. Keep your accounts safe
 **Settings → Account safety → Safe accounts** is on by default. It sends requests at a human pace, waits when an AI asks it to, pauses an account that shows ban signs and moves to the next AI at 99% quota. Leave it on unless you only use API keys and need top speed.
 
-## 8. Keep it running
+## 10. Keep it running
 **Settings → Always on**: Never sleep, Start when phone starts, Restart if it stops, plus the battery checklist.
 Rooted phone? **Settings → Root** keeps the server alive no matter what and can run all cores at full speed.
 
-## 9. Language and look
+## 11. Language and look
 **Settings → Language** switches the app and the Assistant to Hindi. **Appearance** has 4 themes and light/dark.
 
 ## Trouble?

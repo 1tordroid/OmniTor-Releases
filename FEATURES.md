@@ -58,6 +58,7 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and le
 - Simple words everywhere, for any age
 
 ## 🔒 Safe by design
+- **Safe accounts:** paced requests, waits when an AI says slow down, pauses an account that shows ban signs, skips providers that forbid it, stops at 99% quota
 - Everything stays on your phone; secrets are encrypted with Android Keystore
 - Genuine-copy protection: refuses to run if the app was modified or hooked (rooted phones are welcome)
 - Always up to date: new versions install in one tap

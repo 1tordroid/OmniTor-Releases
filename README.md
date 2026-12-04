@@ -29,6 +29,7 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 - **Connect any AI your way.** Sign in with the account you already pay for, or paste an API key. Your password goes only to the AI company. Keys stay encrypted on the phone.
 - **Merge all AIs.** One model name, `omnitor`, for all of them. Pin your favourites as 1, 2, 3; when one gets close to its limit, the next one takes over.
 - **An Assistant that does things.** Talk or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported.
+- **Safe accounts.** Paced requests, ban-sign detection and a 99% quota stop help keep your AI accounts in good standing.
 - **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing.
 - **Full dashboard** for providers, keys, usage, quota and combos, inside the app.
 
@@ -48,7 +49,7 @@ See every feature in [FEATURES.md](FEATURES.md).
 3. Open OmniTor. The first start unpacks the server (about a minute), then it runs by itself.
 4. Tap an AI under **Connect more** and sign in or paste a key.
 
-Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. From v1.12.9 on, updates install over the top.
+Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. From v1.13.0 on, updates install over the top.
 
 **Needs:** Android 15+, 64-bit. 12 GB RAM recommended. Best on OnePlus 12 / 15 class phones.
 

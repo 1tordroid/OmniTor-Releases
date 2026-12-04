@@ -45,11 +45,14 @@ Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu
 ## 6. Build on the phone
 On **Build**, tap **Install** on a target (Android, iOS, Windows, Linux, macOS, Media). Shared tools download only once. Then ask the Assistant to build.
 
-## 7. Keep it running
+## 7. Keep your accounts safe
+**Settings → Account safety → Safe accounts** is on by default. It sends requests at a human pace, waits when an AI asks it to, pauses an account that shows ban signs and moves to the next AI at 99% quota. Leave it on unless you only use API keys and need top speed.
+
+## 8. Keep it running
 **Settings → Always on**: Never sleep, Start when phone starts, Restart if it stops, plus the battery checklist.
 Rooted phone? **Settings → Root** keeps the server alive no matter what and can run all cores at full speed.
 
-## 8. Language and look
+## 9. Language and look
 **Settings → Language** switches the app and the Assistant to Hindi. **Appearance** has 4 themes and light/dark.
 
 ## Trouble?

@@ -1,5 +1,9 @@
 # OmniTor changelog
 
+## v1.13.0 — 2026-12-04
+- **New: Safe accounts** (Settings → Account safety, on by default). OmniTor paces requests to each AI, waits when an AI says "slow down", cools down an AI that keeps failing, pauses an account that shows ban signs, skips providers that don't allow this kind of use, and switches to the next AI at 99% quota so no limit is ever hit.
+- Website: [omnitor.tordroid.com](https://omnitor.tordroid.com/)
+
 ## v1.12.9 — 2026-12-04
 **Everything from 1.12.7 is back, plus a lot more.** Uninstall 1.12.7 / 1.12.8 once before installing; updates install over the top from now on.
 

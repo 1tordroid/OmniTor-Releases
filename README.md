@@ -6,7 +6,7 @@
 
 <p align="center"><b>All your AIs in one app, running on your Android phone.</b><br>
 Connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work.<br>
-An OmniRoute gateway for Android: one OpenAI-compatible address for every app.</p>
+Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible address for every app.</p>
 
 <p align="center">
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases/latest"><b>⬇ Download the latest APK</b></a> ·

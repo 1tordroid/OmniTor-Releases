@@ -4,6 +4,8 @@
 
 <h1 align="center">OmniTor</h1>
 
+<p align="center"><img alt="Downloads" src="https://img.shields.io/github/downloads/1tordroid/OmniTor-Releases/total?label=downloads"> <img alt="Latest" src="https://img.shields.io/github/v/release/1tordroid/OmniTor-Releases?label=version"></p>
+
 <p align="center"><b>All your AIs in one app, running on your Android phone.</b><br>
 Connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work.<br>
 Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible address for every app.</p>

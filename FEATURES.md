@@ -22,11 +22,16 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - Quota & plans: see each account, its plan and how much is left
 
 ## 🔀 Merge all AIs
-- One model name for all your AIs — when one runs out, the next takes over automatically
-- Pick your order: pin favourites as 1, 2, 3… and the rest run automatically
+- One model name for all your AIs and accounts; at 99% quota the next one takes over automatically
+- **Several accounts of the same AI** (for example 3 Claude and 2 Gemini): each account gets its own place
+- Pick your order: pin accounts as 1, 2, 3… (same AI or different AIs, mixed as you like) and the rest run automatically
+- **Switch without losing the task:** on a switch the next AI gets a summary of the chat (universal handoff), so the work carries on
+- A newly connected account joins the merge by itself; the Assistant and Builder always use the merge
 - Or share the load equally across all of them
 
-## 📱 OmniTor AI: your own AI on the phone (offline, uncensored)
+## 📱 OmniTor AI: your own AI on the phone (offline, uncensored) — withdrawn for now, coming soon
+> **The developer has withdrawn support for these offline features for now:** OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection. In the app they are greyed out as Coming soon; models you already downloaded can be deleted from Settings to free space. What they will do when they return:
+
 - **OmniTor AI Mini** (4B, 2.5 GB), **OmniTor AI Max** (8B, 5 GB), **OmniTor AI Pro** (14B, 9 GB). Uncensored, no refusals
 - Works with no internet once downloaded, and has no quota or limits
 - Joins Merge all as the last AI: when every online AI is out of quota, OmniTor AI answers
@@ -45,6 +50,8 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - ⚠ Heavy-task warning: a blinking triangle and one notification with Continue on mobile, Shift to cloud or Cancel
 
 ## 🤖 Assistant that actually does things
+- **Voice typing inside the app:** a live bar shows your words as you speak, with no Google popup; ✓ keeps the text, X cancels. Mic and camera are asked only when first used
+- Always uses Merge all, so a long job keeps running when one account runs out
 - Talk in simple words or by voice — English or Hindi
 - Choose your Assistant's personality: Tor, Nova, Mira, Rex or Zen
 - Live replies with Stop, Copy, Share and Regenerate; every chat saved
@@ -108,6 +115,6 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 <sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
 
-**Requirements:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Built on the OnePlus 15; OnePlus 12 class phones work great.
+**Requirements:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Tested on OP12 and OP15.
 
 **Download:** [omnitor.tordroid.com](https://omnitor.tordroid.com/) · **Made by** [Tordroid](https://github.com/1tordroid)

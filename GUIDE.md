@@ -19,9 +19,10 @@ Need an AI that isn't on the list? Tap **See all 390+ providers**.
 ## 3. Merge all AIs
 Turn on **Merge all AIs** on Home. Now any app can use the model name **`omnitor`**.
 
-- **In order (auto switch):** pin your favourites (📌) and use the arrows to set 1, 2, 3. Unpinned AIs run after them, automatically.
+- **In order (auto switch):** every account has its own row, so 3 Claude and 2 Gemini accounts show as 5 rows. Pin them (📌) and use the arrows to set 1, 2, 3, mixing the same AI and different AIs as you like. Unpinned accounts run after them, automatically.
 - **Share equally:** spreads requests across all your AIs.
-- When an AI reaches 99% of its quota, the next one takes over before it runs out.
+- When an account reaches 99% of its quota, the next one in your order takes over before it runs out. It gets a summary of the chat so far, so a task carries on without losing anything.
+- The Assistant and Builder always use the merge. A new account you connect joins it by itself.
 
 ## 4. Use it from other apps
 In any app that supports a custom OpenAI endpoint:
@@ -32,7 +33,7 @@ In any app that supports a custom OpenAI endpoint:
 To use it from your laptop on the same Wi-Fi, turn on **Settings → Network → Allow other devices** and restart the server.
 
 ## 5. Talk to the Assistant
-Pick a personality at the top (Tor, Nova, Mira, Rex, Zen) and type or tap the mic. Try:
+Pick a personality at the top (Tor, Nova, Mira, Rex, Zen) and type or tap the mic. The mic opens a voice bar inside the chat that shows your words as you speak; tap ✓ to keep them or X to cancel. Try:
 - "Merge all my AIs" · "Which AIs are connected?" · "Test all my AIs"
 - "Save my login for example.com" then "Log me in to example.com". If a CAPTCHA, a code or a "tap the number" prompt shows up, the app pauses and asks you.
 - "Download this video: <link>" · "What is this link?"
@@ -53,8 +54,10 @@ Attach a photo or video in the Assistant (📎) and say what you want:
 
 Results appear in the chat with **Open** and **Share**, and are saved in Pictures/OmniTor and Movies/OmniTor.
 
-## 8. OmniTor AI: AI on the phone
-**Settings → OmniTor AI**: tap **Install** next to the model marked **Recommended for this phone**. The app installs its tools, builds the engine for your phone and downloads the model (Wi-Fi, keep charging). You can Pause, Resume or Cancel the download. After that OmniTor AI works offline and steps in when your online AIs run out.
+## 8. OmniTor AI: AI on the phone (withdrawn for now, coming soon)
+The developer has withdrawn support for these offline features for now: OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection, and **Settings → OmniTor AI** shows them greyed out as Coming soon. If you downloaded models before, **Delete downloaded phone AI models** there frees the space.
+
+When it returns: **Settings → OmniTor AI**: tap **Install** next to the model marked **Recommended for this phone**. The app installs its tools, builds the engine for your phone and downloads the model (Wi-Fi, keep charging). You can Pause, Resume or Cancel the download. After that OmniTor AI works offline and steps in when your online AIs run out.
 
 ## 9. Keep your accounts safe
 **Settings → Account safety → Safe accounts** is on by default. It sends requests at a human pace, waits when an AI asks it to, pauses an account that shows ban signs and moves to the next AI at 99% quota. Leave it on unless you only use API keys and need top speed.

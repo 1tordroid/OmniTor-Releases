@@ -29,17 +29,19 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 
 - **One AI gateway on your phone.** A full OmniRoute server runs on the phone at `http://127.0.0.1:20128/v1`. Any app that speaks the OpenAI API can use it. No PC, no cloud, no monthly fee.
 - **Connect any AI your way.** Sign in with the account you already pay for, or paste an API key. Your password goes only to the AI company. Keys stay encrypted on the phone.
-- **Merge all AIs.** One model name, `omnitor`, for all of them. Pin your favourites as 1, 2, 3; when one gets close to its limit, the next one takes over.
-- **An Assistant that does things.** Talk or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported.
+- **Merge all AIs and accounts.** One model name, `omnitor`, for all of them. Several accounts of the same AI work too (for example 3 Claude and 2 Gemini), each with its own place. Pin them as 1, 2, 3 in any order; at 99% quota the next one takes over mid-task and gets a summary of the chat, so the work carries on.
+- **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported.
 - **Safe accounts.** Paced requests, ban-sign detection and a 99% quota stop help keep your AI accounts in good standing.
-- **OmniTor AI, your own AI on the phone.** Uncensored OmniTor AI Mini, Max and Pro run offline, with no quota and no account, and take over when your online AIs run out.
-- **Photos and videos.** Edit on the phone, or use your AI accounts to enhance, restyle and turn a photo into a video.
+- **OmniTor AI, your own AI on the phone: withdrawn for now, coming soon.** Offline chat, offline photo and video generation, photo to video and offline build-tool support come back after several bug fixes. Until then they need an online connection.
+- **Photos and videos.** Quick edits on the phone, or use your AI accounts to enhance, restyle and turn a photo into a video.
 - **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing.
 - **Full dashboard** for providers, keys, usage, quota and combos, inside the app.
 
 See every feature in [FEATURES.md](FEATURES.md).
 
 ## Meet OmniTor AI: your own uncensored AI, inside your phone
+
+> **Withdrawn for now (coming soon):** the developer has withdrawn support for OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection: the Assistant and Builder use the online AIs you connect.
 
 > **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
 
@@ -55,13 +57,13 @@ Every other AI app rents you someone else's brain. **OmniTor AI runs on the phon
 
 | Model | Size | Best for |
 |---|---|---|
-| **OmniTor AI Pro** (14B) | 9.0 GB | 16 GB RAM phones (OnePlus 15 class). The strongest. |
-| **OmniTor AI Max** (8B) | 5.0 GB | 12 GB RAM phones (OnePlus 12 class). Best balance. |
+| **OmniTor AI Pro** (14B) | 9.0 GB | 16 GB RAM phones. The strongest. |
+| **OmniTor AI Max** (8B) | 5.0 GB | 12 GB RAM phones. Best balance. |
 | **OmniTor AI Mini** (4B) | 2.5 GB | Fast replies, smaller phones. |
 
 Want a bigger model than your phone is rated for? Go ahead. OmniTor marks it **Experimental**, and if it crashes the app switches back to the recommended model by itself.
 
-**Measured on a OnePlus 12:** OmniTor AI Max loads in about 2 seconds and writes about 6 tokens (4–5 words) a second, fully offline. Every app on the phone can use it at `http://127.0.0.1:20128/v1`, the same address as your online AIs.
+OmniTor AI Max loads in about 2 seconds and writes about 6 tokens (4–5 words) a second, fully offline. Every app on the phone can use it at `http://127.0.0.1:20128/v1`, the same address as your online AIs.
 
 Downloads show progress with **Pause, Resume and Cancel**, and pick up where they stopped. Built on Qwen3 (Alibaba, Apache-2.0), uncensored by huihui-ai, GGUF by mradermacher, engine llama.cpp (MIT).
 
@@ -75,9 +77,11 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Uses the AI accounts you already have | ✅ | — | one company | ✅ |
 | 390+ AI providers in one place | ✅ | — | — | ✅ |
 | Merge all AIs, next one at 99% quota | ✅ | — | — | ✅ |
+| Several accounts of the same AI, each in your order | ✅ | — | — | ✅ |
+| Switch AI mid-task with a chat handoff | ✅ | — | — | ✅ |
 | One OpenAI-compatible address for every app | ✅ | — | — | ✅ |
-| Uncensored model on the phone, works offline | ✅ | ✅ | — | — |
-| Phone model as the last fallback in the merge | ✅ **only OmniTor** | — | — | — |
+| Uncensored model on the phone, works offline | coming soon | ✅ | — | — |
+| Phone model as the last fallback in the merge | coming soon | — | — | — |
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
@@ -89,7 +93,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 
 <p align="center">
-  <img src="screenshots/omnitor-assistant-chat.webp" width="200" alt="Assistant chat">
+  <img src="screenshots/omnitor-voice.webp" width="200" alt="Voice typing">
   <img src="screenshots/omnitor-build.webp" width="200" alt="Build tools">
   <img src="screenshots/omnitor-settings.webp" width="200" alt="Settings">
   <img src="screenshots/omnitor-dashboard.webp" width="200" alt="Dashboard">
@@ -104,7 +108,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. From v1.14.0 on, updates install over the top.
 
-**Needs:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Built on the OnePlus 15.
+**Needs:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Tested on OP12 and OP15.
 
 New to it? Read the [Guide](GUIDE.md).
 

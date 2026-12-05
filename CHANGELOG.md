@@ -1,5 +1,18 @@
 # OmniTor changelog
 
+## v1.15.1 — 2026-12-05
+**OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
+- **OmniTor AI is much faster.** The engine now ships inside the app, built with the phone's AI math instructions (before, it was built on the phone without them). Measured on a OnePlus 15: OmniTor AI Max answers at about 10 words a second and reads your message at about 29 words a second. No more 10-minute engine build.
+- **The Assistant works offline out of the box.** With no online AI connected, it answers with OmniTor AI on the phone.
+- **No more "thinking" text.** The phone models answer directly instead of showing their `<think>` notes first.
+- **The right model for your phone.** 12 and 16 GB phones get OmniTor AI Max (8B). Pro (14B) and Ultra (35B) need 24 GB RAM and are marked "Not recommended" on smaller phones. If a big model can't answer in time, OmniTor goes back to the recommended one and tells you; pick it again to keep it anyway. Root mode keeps the model in RAM.
+- Model texts now read "Uncensored. OmniTor custom build based on …".
+- **Fixed:** build tools failing with "dpkg lock" when two installs ran at once (they now wait for each other); an engine build failure is shown instead of hidden.
+- **Fixed:** the chat jumped while a reply came in and left an empty gap above the keyboard.
+- **New:** Copy button on your own messages; chat text can be selected.
+- **Fixed:** error messages that never went away. They now close after about 10 seconds, with X, or by a swipe.
+- **New:** Settings → Other products: Docalto, Droid Stream, Dialer, Clean Your TV, all apps on GitHub.
+
 ## v1.15.0 — 2026-12-05
 **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
 - **Fixed: updates never showed.** The update check asked GitHub's API, which allows only 60 checks an hour per internet connection; once used up, the app quietly said "no update". It now reads the normal release page. New **Settings → Updates** with **Check for updates** and **What's new**.

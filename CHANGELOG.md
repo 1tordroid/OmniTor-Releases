@@ -1,5 +1,16 @@
 # OmniTor changelog
 
+## v1.17.1 — 2026-12-05
+- **Fixed: signed-in AIs failed or answered very slowly.** OmniTor picked the first model in each AI's list, even one your plan doesn't include (ChatGPT sign-in can't use every model) or one that is switched off. Every request then failed and the account was locked for up to an hour. OmniTor now checks each signed-in AI with a tiny message, keeps the first model that answers and remembers it, and clears those wrong locks by itself.
+- **Fixed:** the chat said "Sign-in isn't available for this AI" when the real problem was the model. Errors now say what actually went wrong.
+- **Time under every message:** each question and answer shows when it was sent ("9:41 PM", or the date for older days).
+- **Formatted answers:** the Assistant's replies now show **bold**, *italic*, headings, bullet lists, `code` and code blocks, and tappable links, instead of the raw ** and # marks.
+- **Fixed:** bold text and titles drew as normal text in the whole app. They now show in their real weight.
+- **Cancel alarms by voice or text:** "cancel my alarm", "delete the timer" or "अलार्म हटा दो" cancels the alarms and timers OmniTor set, and stops one that is ringing. On phones with a clock app, the clock app opens to turn off its own alarms.
+- **Fixed:** the OmniTor download button on tordroid.com pointed at an old version.
+
+Tested on OP12.
+
 ## v1.17.0 — 2026-12-05
 - **Sign in with your normal website account, no API key.** Free plans work. Works for ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe: on Home, under **Or sign in with your website account**. The site's own Google, Microsoft and Apple sign-in buttons work there. Your password goes only to that site, never to OmniTor. Several accounts of each work and join Merge all.
 - **Voice call:** tap the phone icon in the Assistant and talk. It answers out loud, then listens again. Tap while it speaks to cut in. It uses the phone's own speech recognition and text-to-speech.

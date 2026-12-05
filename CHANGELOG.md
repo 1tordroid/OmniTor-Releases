@@ -1,8 +1,17 @@
 # OmniTor changelog
 
+## v1.16.0 — 2026-12-05
+- **Several accounts of the same AI** (for example 3 Claude and 2 Gemini) each get their own place in Merge all. Pin accounts in any order on Home.
+- **Switch at 99% without losing the task:** the next account or AI in your order takes over mid-task and gets a summary of the chat, so the work carries on.
+- The Assistant and Builder always go through Merge all; a newly connected account joins the merge by itself.
+- **In-app voice typing** with a live bar, no Google popup. Microphone and camera are asked only when first used.
+- **Withdrawn for now: OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools.** The developer has withdrawn support for these offline features. They will come back soon, after several bug fixes. Until then all of these need an online connection: the Assistant and Builder use the online AIs you connect. They are greyed out as Coming soon, and models you already downloaded can be deleted from Settings to free space.
+
+Tested on OP12.
+
 ## v1.15.1 — 2026-12-05
 **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
-- **OmniTor AI is much faster.** The engine now ships inside the app, built with the phone's AI math instructions (before, it was built on the phone without them). Measured on a OnePlus 15: OmniTor AI Max answers at about 10 words a second and reads your message at about 29 words a second. No more 10-minute engine build.
+- **OmniTor AI is much faster.** The engine now ships inside the app, built with the phone's AI math instructions (before, it was built on the phone without them). OmniTor AI Max answers at about 10 words a second and reads your message at about 29 words a second. No more 10-minute engine build.
 - **The Assistant works offline out of the box.** With no online AI connected, it answers with OmniTor AI on the phone.
 - **No more "thinking" text.** The phone models answer directly instead of showing their `<think>` notes first.
 - **The right model for your phone.** 12 and 16 GB phones get OmniTor AI Max (8B). Pro (14B) and Ultra (35B) need 24 GB RAM and are marked "Not recommended" on smaller phones. If a big model can't answer in time, OmniTor goes back to the recommended one and tells you; pick it again to keep it anyway. Root mode keeps the model in RAM.
@@ -13,16 +22,20 @@
 - **Fixed:** error messages that never went away. They now close after about 10 seconds, with X, or by a swipe.
 - **New:** Settings → Other products: Docalto, Droid Stream, Dialer, Clean Your TV, all apps on GitHub.
 
+Tested on OP12 and OP15.
+
 ## v1.15.0 — 2026-12-05
 **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
 - **Fixed: updates never showed.** The update check asked GitHub's API, which allows only 60 checks an hour per internet connection; once used up, the app quietly said "no update". It now reads the normal release page. New **Settings → Updates** with **Check for updates** and **What's new**.
-- **Fixed: build tools failed on stock phones (OnePlus 15).** Their kernel answers one folder request differently, so no package could unpack (exit 100), with or without root. OmniTor now ships its own small fix library for Ubuntu, so installs work on every phone, rooted or not.
+- **Fixed: build tools failed on some stock phones.** Their kernel answers one folder request differently, so no package could unpack (exit 100), with or without root. OmniTor now ships its own small fix library for Ubuntu, so installs work on every phone, rooted or not.
 - **Fixed: tools installed in root mode broke normal mode** (wrong file owner and label). They are handed back to the app after every root job.
 - **Every build tool is now the newest version:** newest Node.js LTS, newest JDK, Gradle, Android SDK platform and build-tools, Go, Zig, .NET and FFmpeg. Update all tools now keeps them newest. Claude Code, Gemini CLI and Node → exe work again (they needed a newer Node), and Cursor is found.
 - A failed install now says why (the real error), not only an exit number.
 - **Fixed: Home showed a deleted model's name.** The phone AI connection now takes the name of the model that is really loaded, and a switched or deleted model is stopped.
 - **Fixed: the recommended model showed an "Experimental" warning** (RAM was counted in the wrong unit on 16 GB phones).
 - Install progress with % now shows in Settings too, not only on the Build tab.
+
+Tested on OP12 and OP15.
 - Model downloads ask a plain "Big download" question instead of a warning.
 
 ## v1.14.0 — 2026-12-05

@@ -1,5 +1,13 @@
 # OmniTor changelog
 
+## v1.17.4 — 2026-12-06
+- **Fixed: Home said "0 working" while your AIs were working.** The count now matches the green dots in the list.
+- **Two AIs talk shows real names:** the turns now say "AI 1 (Gemini)" and "AI 2 (ChatGPT)" instead of long model codes.
+- **Fixed: in landscape a dark strip of the Chats list showed at the left edge.** It now stays hidden until you open it.
+- **Automatic tests:** every build is now checked by a set of Maestro tests: all tabs, a chat reply with time and buttons, the Chats search, typing while turning the phone, two AIs talking, and a voice call. All pass.
+
+Tested on OP12.
+
 ## v1.17.3 — 2026-12-05
 - **Fixed: the Chats list looked crooked.** The title, buttons, search box and chats now line up on one edge, the search box has a search icon and a clear button, and it no longer touches the first chat.
 

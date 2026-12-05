@@ -1,5 +1,17 @@
 # OmniTor changelog
 
+## v1.15.0 — 2026-12-05
+**OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
+- **Fixed: updates never showed.** The update check asked GitHub's API, which allows only 60 checks an hour per internet connection; once used up, the app quietly said "no update". It now reads the normal release page. New **Settings → Updates** with **Check for updates** and **What's new**.
+- **Fixed: build tools failed on stock phones (OnePlus 15).** Their kernel answers one folder request differently, so no package could unpack (exit 100), with or without root. OmniTor now ships its own small fix library for Ubuntu, so installs work on every phone, rooted or not.
+- **Fixed: tools installed in root mode broke normal mode** (wrong file owner and label). They are handed back to the app after every root job.
+- **Every build tool is now the newest version:** newest Node.js LTS, newest JDK, Gradle, Android SDK platform and build-tools, Go, Zig, .NET and FFmpeg. Update all tools now keeps them newest. Claude Code, Gemini CLI and Node → exe work again (they needed a newer Node), and Cursor is found.
+- A failed install now says why (the real error), not only an exit number.
+- **Fixed: Home showed a deleted model's name.** The phone AI connection now takes the name of the model that is really loaded, and a switched or deleted model is stopped.
+- **Fixed: the recommended model showed an "Experimental" warning** (RAM was counted in the wrong unit on 16 GB phones).
+- Install progress with % now shows in Settings too, not only on the Build tab.
+- Model downloads ask a plain "Big download" question instead of a warning.
+
 ## v1.14.0 — 2026-12-05
 **The first all-in-one AI app for Android.**
 - **New: OmniTor AI, your own AI on the phone.** OmniTor AI Mini, Max and Pro run offline and uncensored, with no quota, and answer when every online AI is out of quota. The app picks the right one for your phone and builds the engine for its CPU.

@@ -18,6 +18,8 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - **Sign in** with the account you already pay for, or **paste an API key**
 - Your password goes only to the AI company — never to this app
 - Keys are stored encrypted, on this phone only, and tested the moment you save them
+- **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on Home under **Or sign in with your website account**
+- The site's own Google, Microsoft and Apple sign-in buttons work there; several accounts of each work and join Merge all
 - Many AIs have a free plan — marked right in the app
 - Quota & plans: see each account, its plan and how much is left
 
@@ -46,11 +48,13 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - Quick edits on the phone, no AI quota: compress, trim, resize, convert, GIF, extract audio, mute, speed, rotate, vintage, black & white, brighten, sharpen, reverse
 - AI with your own accounts: make pictures, enhance a photo, make it look old, turn it into a cartoon, upscale
 - **Photo → video:** bring a photo to life, make it dance, move or talk, with Grok, Veo, Kling, Seedance, Hailuo, Runway and more
+- **Video → photo:** a sharp frame from any video
 - Results show in the chat with Open and Share, saved in Pictures/OmniTor and Movies/OmniTor
 - ⚠ Heavy-task warning: a blinking triangle and one notification with Continue on mobile, Shift to cloud or Cancel
 
 ## 🤖 Assistant that actually does things
 - **Voice typing inside the app:** a live bar shows your words as you speak, with no Google popup; ✓ keeps the text, X cancels. Mic and camera are asked only when first used
+- **Voice call:** tap the phone icon and talk. It answers out loud, then listens again; tap while it speaks to cut in. Uses the phone's own speech recognition and text-to-speech
 - Always uses Merge all, so a long job keeps running when one account runs out
 - Talk in simple words or by voice — English or Hindi
 - Choose your Assistant's personality: Tor, Nova, Mira, Rex or Zen
@@ -62,19 +66,40 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - Reads your GitHub repos and installs any repo as a plugin
 - Runs real coding jobs with the official AI coding tools
 - **MCP connectors** — plug in tools and services, like the big AI apps
-- Permanent memory: tell it once, it remembers forever
-- Web search for anything, free
+- Permanent memory: tell it once, it remembers forever. It also remembers lasting facts about you on its own
+- Web search for anything, free. Changing facts (news, prices, versions) are checked on the web before it answers
+- Keeps a checklist for multi-step jobs
+- Search in the chats list
 - **Full control** (optional): runs commands without asking, as root in Root mode. Wiping, flashing, module installs and recovery reboots always ask
+
+## 🔎 Research and compare
+- **Deep research:** a report with sources, built from many web pages
+- Answers that use the web cite sources [1] [2] with a Sources list
+- **Compare all my AIs:** the same question goes to each connected AI, answers side by side
+- **Two AIs talk:** a debate, review or brainstorm between two of your AIs
+
+## ⏰ Scheduled tasks, phone actions and widget
+- **Scheduled tasks:** for example "every day at 08:00 give me the news". They run in the background and arrive as a notification and a new chat
+- **Phone assistant:** long-press the power button to talk to OmniTor (Settings → Phone assistant); quick-settings tile; app-icon shortcuts; Share to OmniTor; Ask OmniTor on selected text
+- **Phone actions:** alarms and timers (OmniTor rings itself without a clock app), flashlight, music play/pause/next, battery and storage, calendar events, SMS, email and calls by contact name, maps and navigation, apps, Wi-Fi, Bluetooth and volume panels. Calls, SMS and email open for you to confirm
+- **Reads your calendar and town** for "what's on today" and "weather here", asking for the permission the first time
+- **Home-screen widgets:** Ask, Talk, Photo, Video and File, plus a 1×1 Talk button
 
 ## 🛠️ Build apps on your phone
 - One-tap toolchains: Android 🤖, iOS 📦, Windows 🪟, Linux 🐧, macOS 🍎, Media 🎬
 - Builds a signed Android APK right on the phone
+- **Coding languages** catalog, all newest versions, to run and build on the phone: Python (with uv), Kotlin and Java, C/C++ (clang, cmake), Bun, Deno, PHP, Ruby and Lua
+- Go, Zig, Rust and .NET install their newest releases (tested: Go 1.27, Zig 0.17, Rust 1.100, .NET 11, Kotlin 2.5, Java 25)
+- Windows .exe files are built with Go, Rust, Zig and MinGW; macOS programs with Zig and .NET
 - Video, audio and image editing tools (FFmpeg + ImageMagick)
 - Smart downloads: shared tools are downloaded once; free-space check before installing
 - Tools stay updated automatically from their makers
 
-## 📊 Full dashboard
-- The complete OmniRoute dashboard inside the app: providers, keys, usage, quota, limits, combos
+## 📊 Dashboard
+- **Dashboard tab:** today's requests, success %, tokens and cost
+- Every account's live quota: 5-hour and weekly, % left and reset time
+- The latest requests
+- The complete OmniRoute dashboard (390+ providers) one tap away: providers, keys, usage, quota, limits, combos
 
 ## ⚡ Power user
 - Root mode (Magisk / KernelSU, optional): the server is never killed, full-speed builds, silent installs
@@ -92,6 +117,7 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - Everything stays on your phone; secrets are encrypted with Android Keystore
 - Genuine-copy protection: refuses to run if the app was modified or hooked (rooted phones are welcome)
 - Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
+- The engine updates itself too: Settings → Check for updates updates it when the new release needs no new parts, and goes back by itself if the new one does not start
 
 ## How OmniTor compares
 
@@ -101,15 +127,25 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 |---|:-:|:-:|:-:|:-:|
 | Runs on the phone, no PC | ✅ | ✅ | ✅ (cloud) | — |
 | Uses the AI accounts you already have | ✅ | — | one company | ✅ |
+| Sign in with your website account, no API key (free plans work) | ✅ | — | one company | partly |
 | 390+ AI providers in one place | ✅ | — | — | ✅ |
 | Merge all AIs, next one at 99% quota | ✅ | — | — | ✅ |
+| Several accounts of the same AI, each in your order | ✅ | — | — | ✅ |
+| Switch AI mid-task with a chat handoff | ✅ | — | — | ✅ |
 | One OpenAI-compatible address for every app | ✅ | — | — | ✅ |
-| Uncensored model on the phone, works offline | ✅ | ✅ | — | — |
-| Phone model as the last fallback in the merge | ✅ **only OmniTor** | — | — | — |
+| Usage dashboard with each account's live quota | ✅ | — | partly | ✅ |
+| Voice call: talk and hear the answer | ✅ | — | ✅ | — |
+| Deep research with sources | ✅ | — | ✅ | — |
+| Compare your AIs side by side | ✅ | — | — | partly |
+| Scheduled tasks | ✅ | — | ✅ | — |
+| Home-screen widget | ✅ | — | ✅ | — |
+| Be the phone's assistant (long-press power) | ✅ | — | ✅ | — |
+| Uncensored model on the phone, works offline | coming soon | ✅ | — | — |
+| Phone model as the last fallback in the merge | coming soon | — | — | — |
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
-| Builds Android apps on the phone | ✅ | — | — | — |
+| Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |
 | Account safety (paced requests, ban-sign pause) | ✅ | — | — | ✅ |
 | Free | ✅ | ✅ | free tier / paid | ✅ (self-hosted) |
 

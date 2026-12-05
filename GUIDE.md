@@ -14,6 +14,8 @@ On Home, tap an AI under **Connect more**.
   - If the app doesn't notice you finished, paste the final link or code into **Stuck? Paste the code or link instead**.
 - **API key** (every AI in the list): tap **Get a key from …**, copy your key, paste it and tap **Save and test**. A bad key is never saved.
 
+**No API key? Sign in with your website account.** On Home, under **Or sign in with your website account**, tap ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat or Poe. The site opens inside the app; sign in as you normally do. Free plans work, and the site's own Google, Microsoft and Apple buttons work there. Your password goes only to that site, never to OmniTor. You can add several accounts of each, and they join Merge all.
+
 Need an AI that isn't on the list? Tap **See all 390+ providers**.
 
 ## 3. Merge all AIs
@@ -41,32 +43,58 @@ Pick a personality at the top (Tor, Nova, Mira, Rex, Zen) and type or tap the mi
 - "Build my app in Projects/MyApp"
 - "Remember that I like short answers"
 
-Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu.
+Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu, with a search box at the top.
 
-## 6. Build on the phone
+The Assistant also remembers lasting facts about you on its own, checks changing facts (news, prices, versions) with a web search before answering, and keeps a checklist for jobs with several steps.
+
+**Voice call:** tap the phone icon and just talk. The Assistant answers out loud, then listens again. Tap while it speaks to cut in. It uses your phone's own speech recognition and voice.
+
+## 6. Research, compare and schedule
+- **Deep research:** ask "Do deep research on …". You get a report built from many web pages, with sources. Any answer that uses the web shows sources like [1] [2] and a Sources list.
+- **Compare all my AIs:** the same question goes to each AI you connected, and the answers show side by side.
+- **Two AIs talk:** pick two of your AIs for a debate, a review or a brainstorm.
+- **Scheduled tasks:** say for example "Every day at 08:00 give me the news". It runs in the background and arrives as a notification and a new chat.
+
+## 7. Phone assistant, actions and widgets
+Ask the Assistant to set an alarm or a timer, turn the flashlight on or off, play or skip music, check the battery, add a calendar event, write an SMS or email, call someone by name ("call Mom"), or open maps, navigation or an app. Alarm, timer, flashlight and battery happen right away. For calls, SMS and email the phone's own app opens with everything filled in, and you confirm there. Nothing is sent by itself. If the phone has no clock app, OmniTor rings the alarm itself.
+
+**Make OmniTor your phone's assistant:** Settings → Phone assistant → Open, then pick OmniTor under Digital assistant app. A long press on the power button then starts talking to OmniTor. You can also add the **OmniTor** tile to quick settings, long-press the app icon for shortcuts, use **Share → OmniTor** in any app, or select text and tap **Ask OmniTor**.
+
+Add the **OmniTor widget** to your home screen (long-press the home screen → Widgets). Its buttons **Ask, Talk, Photo, Video** and **File** go straight into the Assistant. The small **OmniTor Talk** widget is a 1×1 button that starts talking.
+
+## 8. Dashboard
+The **Dashboard** tab shows today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left and when it resets) and the latest requests. The full web dashboard with all 390+ providers is one tap away.
+
+## 9. Build on the phone
 On **Build**, tap **Install** on a target (Android, iOS, Windows, Linux, macOS, Media). Shared tools download only once. Then ask the Assistant to build.
 
-## 7. Photos and videos
+**Coding languages** installs the newest Python (with uv), Kotlin, Java, C/C++ (clang, cmake), Go, Rust, Zig, .NET, Bun, Deno, PHP, Ruby and Lua, so you can run and build code on the phone. Windows .exe files can be built with Go, Rust, Zig and MinGW; macOS programs with Zig and .NET.
+
+## 10. Photos and videos
 Attach a photo or video in the Assistant (📎) and say what you want:
 - "Compress this video" · "Cut from 10 to 25 seconds" · "Make it vintage" · "Make a GIF" (on the phone, no AI quota)
 - "Enhance this photo" · "Make it look like an old photo" · "Turn it into a cartoon" (uses your AI account)
 - "Make this photo dance" · "Bring this photo to life" (photo → video; connect Grok, Kie, fal, Replicate, Runway or MiniMax first)
+- "Get a sharp photo from this video" (video → photo)
 
 Results appear in the chat with **Open** and **Share**, and are saved in Pictures/OmniTor and Movies/OmniTor.
 
-## 8. OmniTor AI: AI on the phone (withdrawn for now, coming soon)
+## 11. OmniTor AI: AI on the phone (withdrawn for now, coming soon)
 The developer has withdrawn support for these offline features for now: OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection, and **Settings → OmniTor AI** shows them greyed out as Coming soon. If you downloaded models before, **Delete downloaded phone AI models** there frees the space.
 
 When it returns: **Settings → OmniTor AI**: tap **Install** next to the model marked **Recommended for this phone**. The app installs its tools, builds the engine for your phone and downloads the model (Wi-Fi, keep charging). You can Pause, Resume or Cancel the download. After that OmniTor AI works offline and steps in when your online AIs run out.
 
-## 9. Keep your accounts safe
+## 12. Keep your accounts safe
 **Settings → Account safety → Safe accounts** is on by default. It sends requests at a human pace, waits when an AI asks it to, pauses an account that shows ban signs and moves to the next AI at 99% quota. Leave it on unless you only use API keys and need top speed.
 
-## 10. Keep it running
+## 13. Keep it running
 **Settings → Always on**: Never sleep, Start when phone starts, Restart if it stops, plus the battery checklist.
 Rooted phone? **Settings → Root** keeps the server alive no matter what and can run all cores at full speed.
 
-## 11. Language and look
+## 14. Updates
+OmniTor checks for new versions by itself. **Settings → Check for updates** also updates the engine (OmniRoute) when the new release needs no new parts. If the new engine does not start, the app goes back to the old one by itself.
+
+## 15. Language and look
 **Settings → Language** switches the app and the Assistant to Hindi. **Appearance** has 4 themes and light/dark.
 
 ## Trouble?

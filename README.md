@@ -29,13 +29,20 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 
 - **One AI gateway on your phone.** A full OmniRoute server runs on the phone at `http://127.0.0.1:20128/v1`. Any app that speaks the OpenAI API can use it. No PC, no cloud, no monthly fee.
 - **Connect any AI your way.** Sign in with the account you already pay for, or paste an API key. Your password goes only to the AI company. Keys stay encrypted on the phone.
+- **Sign in with your website account, no API key.** Free plans work. ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe: on Home, under **Or sign in with your website account**. The site's own Google, Microsoft and Apple buttons work there. Several accounts of each join Merge all.
 - **Merge all AIs and accounts.** One model name, `omnitor`, for all of them. Several accounts of the same AI work too (for example 3 Claude and 2 Gemini), each with its own place. Pin them as 1, 2, 3 in any order; at 99% quota the next one takes over mid-task and gets a summary of the chat, so the work carries on.
-- **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported.
+- **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported. It remembers lasting facts about you, checks news, prices and versions on the web before answering, and keeps a checklist for multi-step jobs.
+- **Voice call.** Tap the phone icon in the Assistant and talk. It answers out loud, then listens again; tap while it speaks to cut in.
+- **Research and compare.** Deep research writes a report with sources from many web pages, and web answers cite sources [1] [2]. **Compare all my AIs** shows each AI's answer side by side, and **Two AIs talk** lets two of your AIs debate, review or brainstorm.
+- **Scheduled tasks.** For example "every day at 08:00 give me the news". The result arrives as a notification and a new chat.
+- **Your phone's assistant.** Long-press the power button to talk to OmniTor (Settings → Phone assistant). Quick-settings tile, app-icon shortcuts, Share to OmniTor and Ask OmniTor on selected text.
+- **Phone actions.** Alarms and timers (OmniTor rings itself if the phone has no clock app), flashlight, music, battery, calendar, SMS, email and calls by contact name, maps, navigation, apps and the Wi-Fi, Bluetooth and volume panels. Calls, SMS and email open for you to confirm; nothing is sent by itself.
+- **Home-screen widgets:** Ask, Talk, Photo, Video and File, plus a 1×1 Talk button.
 - **Safe accounts.** Paced requests, ban-sign detection and a 99% quota stop help keep your AI accounts in good standing.
 - **OmniTor AI, your own AI on the phone: withdrawn for now, coming soon.** Offline chat, offline photo and video generation, photo to video and offline build-tool support come back after several bug fixes. Until then they need an online connection.
-- **Photos and videos.** Quick edits on the phone, or use your AI accounts to enhance, restyle and turn a photo into a video.
-- **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing.
-- **Full dashboard** for providers, keys, usage, quota and combos, inside the app.
+- **Photos and videos.** Quick edits on the phone, a sharp photo from any video, or use your AI accounts to enhance, restyle and turn a photo into a video.
+- **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing, plus **Coding languages**: Python, Kotlin, Java, C/C++, Go, Rust, Zig, .NET, Bun, Deno, PHP, Ruby and Lua, all newest versions.
+- **Dashboard tab.** Today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left, reset time) and the latest requests. The full dashboard for providers, keys, usage and combos is one tap away.
 
 See every feature in [FEATURES.md](FEATURES.md).
 
@@ -75,17 +82,25 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 |---|:-:|:-:|:-:|:-:|
 | Runs on the phone, no PC | ✅ | ✅ | ✅ (cloud) | — |
 | Uses the AI accounts you already have | ✅ | — | one company | ✅ |
+| Sign in with your website account, no API key (free plans work) | ✅ | — | one company | partly |
 | 390+ AI providers in one place | ✅ | — | — | ✅ |
 | Merge all AIs, next one at 99% quota | ✅ | — | — | ✅ |
 | Several accounts of the same AI, each in your order | ✅ | — | — | ✅ |
 | Switch AI mid-task with a chat handoff | ✅ | — | — | ✅ |
 | One OpenAI-compatible address for every app | ✅ | — | — | ✅ |
+| Usage dashboard with each account's live quota | ✅ | — | partly | ✅ |
+| Voice call: talk and hear the answer | ✅ | — | ✅ | — |
+| Deep research with sources | ✅ | — | ✅ | — |
+| Compare your AIs side by side | ✅ | — | — | partly |
+| Scheduled tasks | ✅ | — | ✅ | — |
+| Home-screen widget | ✅ | — | ✅ | — |
+| Be the phone's assistant (long-press power) | ✅ | — | ✅ | — |
 | Uncensored model on the phone, works offline | coming soon | ✅ | — | — |
 | Phone model as the last fallback in the merge | coming soon | — | — | — |
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
-| Builds Android apps on the phone | ✅ | — | — | — |
+| Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |
 | Account safety (paced requests, ban-sign pause) | ✅ | — | — | ✅ |
 | Free | ✅ | ✅ | free tier / paid | ✅ (self-hosted) |
 
@@ -114,7 +129,7 @@ New to it? Read the [Guide](GUIDE.md).
 
 ## Updates
 
-OmniTor checks for new versions by itself and installs them in one tap. If the phone stays offline for a long time, the app asks you to connect once to keep going.
+OmniTor checks for new versions by itself and installs them in one tap. **Settings → Check for updates** also updates the engine when the new release needs no new parts, and goes back by itself if the new one does not start. If the phone stays offline for a long time, the app asks you to connect once to keep going.
 
 ## Support
 

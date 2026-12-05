@@ -1,5 +1,26 @@
 # OmniTor changelog
 
+## v1.17.0 — 2026-12-05
+- **Sign in with your normal website account, no API key.** Free plans work. Works for ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe: on Home, under **Or sign in with your website account**. The site's own Google, Microsoft and Apple sign-in buttons work there. Your password goes only to that site, never to OmniTor. Several accounts of each work and join Merge all.
+- **Voice call:** tap the phone icon in the Assistant and talk. It answers out loud, then listens again. Tap while it speaks to cut in. It uses the phone's own speech recognition and text-to-speech.
+- **New Dashboard tab:** today's requests, success %, tokens and cost; every account's live quota (5-hour and weekly, % left, reset time); and the latest requests. The full web dashboard (390+ providers) is one tap away.
+- **Deep research:** a report with sources, built from many web pages. Answers that use the web now cite sources [1] [2] with a Sources list.
+- **Compare all my AIs:** the same question goes to each connected AI and the answers show side by side. **Two AIs talk:** a debate, review or brainstorm between two of your AIs.
+- **Scheduled tasks:** for example "every day at 08:00 give me the news". They run in the background and arrive as a notification and a new chat.
+- **Your phone's assistant:** Settings → Phone assistant makes OmniTor the assistant for a long press on the power button. There is also a quick-settings tile, app-icon shortcuts (Talk, Ask, Photo, Incognito), **Share to OmniTor** from any app, and **Ask OmniTor** in the text-selection menu.
+- **Phone actions:** alarms and timers (OmniTor rings by itself on phones without a clock app), flashlight, music play/pause/next, battery and storage, calendar events, SMS, email and calls to a contact by name ("call Mom"), maps and navigation, apps, and the Wi-Fi, Bluetooth and volume panels. Alarm, timer, flashlight and battery run instantly on the phone, with no AI needed. Calls, SMS and email open in the phone's own app for you to confirm, so nothing is sent by itself.
+- **The Assistant reads your calendar** ("what's on today?") and **your town** ("weather here"). It asks for Contacts, Calendar or Location only the first time it needs them.
+- **Home-screen widgets:** Ask, Talk, Photo, Video and File, plus a 1×1 Talk button.
+- **Smarter Assistant:** it remembers lasting facts about you on its own, checks changing facts (news, prices, versions) with a web search before answering, and keeps a checklist for multi-step jobs.
+- **Video to photo:** a sharp frame from any video. **Search** in the chats list.
+- **New Build catalog: Coding languages**, all newest versions, to run and build on the phone: Python (with uv), Kotlin and Java, C/C++ (clang, cmake), Bun, Deno, PHP, Ruby and Lua. Go, Zig, Rust and .NET install their newest releases (tested: Go 1.27, Zig 0.17, Rust 1.100, .NET 11, Kotlin 2.5, Java 25). Windows .exe files are built with Go, Rust, Zig and MinGW; macOS programs with Zig and .NET.
+- **The engine updates itself:** Settings → Check for updates also updates the engine (OmniRoute, MIT) when the new release needs no new parts, and goes back by itself if the new one does not start.
+- **Fixed:** in-app web pages (sign-in pages) were blank on some sites. They now show fully.
+- **Fixed:** the Assistant chat spacing, a gap above the keyboard, and errors that showed nothing. Every error now shows in the chat, and a dropped answer is retried once.
+- **Withdrawn for now: OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools.** The developer has withdrawn support for these offline features. They will come back soon, after several bug fixes. Until then all of these need an online connection: the Assistant and Builder use the online AIs you connect. They are greyed out as Coming soon, and models you already downloaded can be deleted from Settings to free space.
+
+Tested on OP12.
+
 ## v1.16.0 — 2026-12-05
 - **Several accounts of the same AI** (for example 3 Claude and 2 Gemini) each get their own place in Merge all. Pin accounts in any order on Home.
 - **Switch at 99% without losing the task:** the next account or AI in your order takes over mid-task and gets a summary of the chat, so the work carries on.

@@ -1,5 +1,17 @@
 # OmniTor changelog
 
+## v1.17.3 — 2026-12-05
+- **Fixed: the Chats list looked crooked.** The title, buttons, search box and chats now line up on one edge, the search box has a search icon and a clear button, and it no longer touches the first chat.
+
+Tested on OP12.
+
+## v1.17.2 — 2026-12-05
+- **Fixed: voice typing and voice call kept beeping, stopping and starting.** Every pause ended listening, and it restarted at once. Each restart played the speech engine's beep (it sounds like a notification) and switched the mic off and on. Voice now listens as one long session, and notification sounds stay quiet only while OmniTor is listening. They come back as soon as you stop.
+- **Fixed: voice call sent half sentences.** It now waits for a real pause (about 2 seconds of quiet) before it sends what you said, so short breaks while you think don't cut you off.
+- **Hindi and English together:** voice typing and voice call now understand both in one sentence.
+
+Tested on OP12.
+
 ## v1.17.1 — 2026-12-05
 - **Fixed: signed-in AIs failed or answered very slowly.** OmniTor picked the first model in each AI's list, even one your plan doesn't include (ChatGPT sign-in can't use every model) or one that is switched off. Every request then failed and the account was locked for up to an hour. OmniTor now checks each signed-in AI with a tiny message, keeps the first model that answers and remembers it, and clears those wrong locks by itself.
 - **Fixed:** the chat said "Sign-in isn't available for this AI" when the real problem was the model. Errors now say what actually went wrong.

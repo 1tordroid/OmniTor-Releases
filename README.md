@@ -41,6 +41,8 @@ See every feature in [FEATURES.md](FEATURES.md).
 
 ## Meet OmniTor AI: your own uncensored AI, inside your phone
 
+> **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
+
 <p align="center"><img src="screenshots/omnitor-phone-ai.webp" width="260" alt="OmniTor AI settings: Mini, Max and Pro"></p>
 
 Every other AI app rents you someone else's brain. **OmniTor AI runs on the phone in your hand.** No internet, no account, no quota, no monthly bill, and nobody reading your chats.

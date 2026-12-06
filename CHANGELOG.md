@@ -1,5 +1,11 @@
 # OmniTor changelog
 
+## v1.17.5 — 2026-12-06
+- **The OmniRoute engine now updates itself.** Once a day, while the server runs and no chat is in progress, OmniTor checks for a newer engine and swaps it in. The server pauses for about 10 seconds. If the new engine won't start, OmniTor puts the old one back. An engine that needs new parts still waits for the next OmniTor update. You only see a message when something changed.
+- **Fixed: updating the engine closed the app.** Stopping the server for the swap crashed OmniTor and left the server off. This also affected the update button in Settings.
+
+Tested on OP12: an older engine was updated to 3.8.54 by itself, and the server came back. The Maestro tests pass.
+
 ## v1.17.4 — 2026-12-06
 - **Fixed: Home said "0 working" while your AIs were working.** The count now matches the green dots in the list.
 - **Two AIs talk shows real names:** the turns now say "AI 1 (Gemini)" and "AI 2 (ChatGPT)" instead of long model codes.

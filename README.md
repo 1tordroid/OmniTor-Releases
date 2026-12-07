@@ -24,6 +24,12 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
   <img src="screenshots/omnitor-assistant.webp" width="200" alt="Assistant">
   <img src="screenshots/omnitor-merge.webp" width="200" alt="Merge all AIs">
 </p>
+<p align="center">
+  <img src="screenshots/omnitor-two-ais.webp" width="200" alt="Two AIs talk: Gemini and ChatGPT take turns">
+  <img src="screenshots/omnitor-voice-call.webp" width="200" alt="Voice call">
+  <img src="screenshots/omnitor-assistant-chat.webp" width="200" alt="Formatted answers">
+  <img src="screenshots/omnitor-build.webp" width="200" alt="Build tools">
+</p>
 
 ## What it does
 
@@ -33,7 +39,7 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 - **Merge all AIs and accounts.** One model name, `omnitor`, for all of them. Several accounts of the same AI work too (for example 3 Claude and 2 Gemini), each with its own place. Pin them as 1, 2, 3 in any order; at 99% quota the next one takes over mid-task and gets a summary of the chat, so the work carries on.
 - **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported. It remembers lasting facts about you, checks news, prices and versions on the web before answering, and keeps a checklist for multi-step jobs.
 - **Voice call.** Tap the phone icon in the Assistant and talk. It answers out loud, then listens again; tap while it speaks to cut in.
-- **Research and compare.** Deep research writes a report with sources from many web pages, and web answers cite sources [1] [2]. **Compare all my AIs** shows each AI's answer side by side, and **Two AIs talk** lets two of your AIs debate, review or brainstorm.
+- **Research and compare.** Deep research writes a report with sources from many web pages, and web answers cite sources [1] [2]. **Compare all my AIs** shows each AI's answer side by side, and **Two AIs talk** lets two of your AIs (for example Gemini and ChatGPT) take turns in a debate, review or brainstorm.
 - **Scheduled tasks.** For example "every day at 08:00 give me the news". The result arrives as a notification and a new chat.
 - **Your phone's assistant.** Long-press the power button to talk to OmniTor (Settings → Phone assistant). Quick-settings tile, app-icon shortcuts, Share to OmniTor and Ask OmniTor on selected text.
 - **Phone actions.** Alarms and timers (OmniTor rings itself if the phone has no clock app), flashlight, music, battery, calendar, SMS, email and calls by contact name, maps, navigation, apps and the Wi-Fi, Bluetooth and volume panels. Calls, SMS and email open for you to confirm; nothing is sent by itself.
@@ -92,6 +98,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Voice call: talk and hear the answer | ✅ | — | ✅ | — |
 | Deep research with sources | ✅ | — | ✅ | — |
 | Compare your AIs side by side | ✅ | — | — | partly |
+| Two of your AIs talk to each other (debate, review) | ✅ | — | — | — |
 | Scheduled tasks | ✅ | — | ✅ | — |
 | Home-screen widget | ✅ | — | ✅ | — |
 | Be the phone's assistant (long-press power) | ✅ | — | ✅ | — |
@@ -100,6 +107,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
+| Gateway engine updates itself, goes back if a new one fails | ✅ | — | — | you update it |
 | Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |
 | Account safety (paced requests, ban-sign pause) | ✅ | — | — | ✅ |
 | Free | ✅ | ✅ | free tier / paid | ✅ (self-hosted) |

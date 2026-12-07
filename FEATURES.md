@@ -47,7 +47,8 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 ## 🎬 Photos and videos
 - Quick edits on the phone, no AI quota: compress, trim, resize, convert, GIF, extract audio, mute, speed, rotate, vintage, black & white, brighten, sharpen, reverse
 - AI with your own accounts: make pictures, enhance a photo, make it look old, turn it into a cartoon, upscale
-- **Photo → video:** bring a photo to life, make it dance, move or talk, with Grok, Veo, Kling, Seedance, Hailuo, Runway and more
+- **Photo → video on the phone:** a short video with a slow zoom, made on the phone with no AI quota
+- **AI photo → video:** bring a photo to life, make it dance, move or talk, with Grok, Veo, Kling, Seedance, Hailuo, Runway and more
 - **Video → photo:** a sharp frame from any video
 - Results show in the chat with Open and Share, saved in Pictures/OmniTor and Movies/OmniTor
 - ⚠ Heavy-task warning: a blinking triangle and one notification with Continue on mobile, Shift to cloud or Cancel
@@ -145,6 +146,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Phone model as the last fallback in the merge | coming soon | — | — | — |
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
+| Photo → video on the phone, no AI quota | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
 | Gateway engine updates itself, goes back if a new one fails | ✅ | — | — | you update it |
 | Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |

@@ -1,5 +1,11 @@
 # OmniTor changelog
 
+## v1.17.6 — 2026-12-07
+- **Photo → video on the phone, no AI quota.** Ask the Assistant to "turn this photo into a video" and it makes a short video with a slow zoom, right on the phone. If you have a video AI connected, it can still use that for real motion (dance, talk, move).
+- **On-phone photo and video edits work again.** Black and white, vintage, compress, trim, GIF and the rest stopped with "exit 2" on phones where one setup file was missing. Fixed, and the same fix applies to commands the Assistant runs in the Linux environment.
+- **No more fake "Done".** If an AI answers "Done." to an edit without doing anything, the Assistant sends it back to do the edit for real.
+- A free video AI that only takes text is no longer picked for animating a photo.
+
 ## v1.17.5 — 2026-12-06
 - **The OmniRoute engine now updates itself.** Once a day, while the server runs and no chat is in progress, OmniTor checks for a newer engine and swaps it in. The server pauses for about 10 seconds. If the new engine won't start, OmniTor puts the old one back. An engine that needs new parts still waits for the next OmniTor update. You only see a message when something changed.
 - **Fixed: updating the engine closed the app.** Stopping the server for the swap crashed OmniTor and left the server off. This also affected the update button in Settings.

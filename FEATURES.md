@@ -76,7 +76,7 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - **Deep research:** a report with sources, built from many web pages
 - Answers that use the web cite sources [1] [2] with a Sources list
 - **Compare all my AIs:** the same question goes to each connected AI, answers side by side
-- **Two AIs talk:** a debate, review or brainstorm between two of your AIs
+- **Two AIs talk:** a debate, review or brainstorm between two of your AIs, each named in the chat (for example AI 1 (Gemini) and AI 2 (ChatGPT))
 
 ## ⏰ Scheduled tasks, phone actions and widget
 - **Scheduled tasks:** for example "every day at 08:00 give me the news". They run in the background and arrive as a notification and a new chat
@@ -117,7 +117,7 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - Everything stays on your phone; secrets are encrypted with Android Keystore
 - Genuine-copy protection: refuses to run if the app was modified or hooked (rooted phones are welcome)
 - Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
-- The engine updates itself too: Settings → Check for updates updates it when the new release needs no new parts, and goes back by itself if the new one does not start
+- The engine updates itself too: once a day, never in the middle of a chat (or right away with Settings → Check for updates) when the new release needs no new parts, and it goes back by itself if the new one does not start
 
 ## How OmniTor compares
 
@@ -137,6 +137,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Voice call: talk and hear the answer | ✅ | — | ✅ | — |
 | Deep research with sources | ✅ | — | ✅ | — |
 | Compare your AIs side by side | ✅ | — | — | partly |
+| Two of your AIs talk to each other (debate, review) | ✅ | — | — | — |
 | Scheduled tasks | ✅ | — | ✅ | — |
 | Home-screen widget | ✅ | — | ✅ | — |
 | Be the phone's assistant (long-press power) | ✅ | — | ✅ | — |
@@ -145,6 +146,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
+| Gateway engine updates itself, goes back if a new one fails | ✅ | — | — | you update it |
 | Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |
 | Account safety (paced requests, ban-sign pause) | ✅ | — | — | ✅ |
 | Free | ✅ | ✅ | free tier / paid | ✅ (self-hosted) |

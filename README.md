@@ -106,6 +106,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Phone model as the last fallback in the merge | coming soon | — | — | — |
 | Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
 | Photo and video editing on the phone | ✅ | — | — | — |
+| Photo → video on the phone, no AI quota | ✅ | — | — | — |
 | AI photo → video with your own accounts | ✅ | — | own models only | API only |
 | Gateway engine updates itself, goes back if a new one fails | ✅ | — | — | you update it |
 | Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |

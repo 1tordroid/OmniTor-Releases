@@ -54,6 +54,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 
 What it did before it was withdrawn:
 
+- **OmniTor AI Ultra** (35B, 23 GB): our biggest, 35 billion parameters, experimental on 16 and 24 GB phones
 - **OmniTor AI Mini** (4B, 2.5 GB), **OmniTor AI Max** (8B, 5 GB), **OmniTor AI Pro** (14B, 9 GB). Uncensored, no refusals
 - Works with no internet once downloaded, and has no quota or limits
 - Joins Merge all as the last AI: when every online AI is out of quota, OmniTor AI answers
@@ -175,6 +176,6 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 <sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
 
-**Requirements:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Tested on OP12 and OP15.
+**Requirements:** Android 15 or newer, 64-bit. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on OP12 and OP15.
 
 **Download:** [omnitor.tordroid.com](https://omnitor.tordroid.com/) · **Made by** [Tordroid](https://github.com/1tordroid)

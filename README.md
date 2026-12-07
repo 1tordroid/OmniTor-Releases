@@ -36,6 +36,29 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
   <img src="screenshots/omnitor-photo-edit.webp" width="300" alt="The Assistant gave a photo a vintage look">
 </p>
 
+## Coming in 2.0.0: a new look
+
+OmniTor 2.0.0 is in testing. First, real screens from the 2.0.0 test build on a phone (Coral colour, dark mode). Then the design it follows (Indigo, the new default). The latest download is still 1.17.6 until 2.0.0 is released.
+
+<p align="center">
+  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.0 Home on a real phone">
+  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.0 Dashboard on a real phone">
+  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.0 Build on a real phone">
+  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.0 Settings on a real phone">
+</p>
+
+**The design**
+
+<p align="center">
+  <img src="screenshots/omnitor-v2-design-home.webp" width="200" alt="2.0.0 design: Home">
+  <img src="screenshots/omnitor-v2-design-assistant.webp" width="200" alt="2.0.0 design: Chat">
+  <img src="screenshots/omnitor-v2-design-dashboard.webp" width="200" alt="2.0.0 design: Dashboard">
+  <img src="screenshots/omnitor-v2-design-build.webp" width="200" alt="2.0.0 design: Build">
+  <img src="screenshots/omnitor-v2-design-settings.webp" width="200" alt="2.0.0 design: Settings">
+  <img src="screenshots/omnitor-v2-design-call-bubble.webp" width="200" alt="2.0.0 design: call bubble over another app">
+  <img src="screenshots/omnitor-v2-design-search.webp" width="200" alt="2.0.0 design: search everything">
+</p>
+
 ## Only in OmniTor
 
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:

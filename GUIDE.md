@@ -79,8 +79,13 @@ Attach a photo or video in the Assistant (📎) and say what you want:
 
 Results appear in the chat with **Open** and **Share**, and are saved in Pictures/OmniTor and Movies/OmniTor.
 
-## 11. OmniTor AI: AI on the phone (withdrawn for now, coming soon)
-The developer has withdrawn support for these offline features for now: OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection, and **Settings → OmniTor AI** shows them greyed out as Coming soon. If you downloaded models before, **Delete downloaded phone AI models** there frees the space.
+## 11. OmniTor AI: AI on the phone (withdrawn for now, coming back)
+**Withdrawn for now, coming back.**
+- **What:** OmniTor AI on the phone (offline chat with Mini, Max, Pro, Ultra and the other uncensored models), offline video generation, uncensored offline photo generation, offline AI photo to video, and offline support for the build tools. The quick photo → video made on the phone (no AI) works now.
+- **When:** withdrawn on 5 December 2026, in version 1.16.0.
+- **Why:** it ran on the phone's processor only (there is no graphics-chip engine for it yet), so answers were slow; it was not yet as smart as the online AIs; and offline video took hours per clip. Rather than ship it half-done, the developer pulled it to fix it properly.
+- **When it comes back:** in a later update, once it is fast and reliable. There is no date yet; What's new in the app will say when it is back.
+- **Until then:** the Assistant and Builder use the online AIs you connect. In the app these features are greyed out as Coming soon, and models you downloaded can be deleted in Settings → OmniTor AI to free space.
 
 When it returns: **Settings → OmniTor AI**: tap **Install** next to the model marked **Recommended for this phone**. The app installs its tools, builds the engine for your phone and downloads the model (Wi-Fi, keep charging). You can Pause, Resume or Cancel the download. After that OmniTor AI works offline and steps in when your online AIs run out.
 

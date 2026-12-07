@@ -31,6 +31,24 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
   <img src="screenshots/omnitor-build.webp" width="200" alt="Build tools">
 </p>
 
+<p align="center">
+  <img src="screenshots/omnitor-photo-to-video.webp" width="300" alt="The Assistant turned a photo into a 4-second video on the phone">
+  <img src="screenshots/omnitor-photo-edit.webp" width="300" alt="The Assistant gave a photo a vintage look">
+</p>
+
+## Only in OmniTor
+
+Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
+
+- **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key), and an Assistant that acts. No PC, no server.
+- **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
+- **Merge all, on the phone.** One model name for every AI and account. At 99% quota the next takes over mid-task with a summary of the chat.
+- **Photo → video with no AI quota.** The Assistant makes a short video from a photo right on the phone, free and unlimited.
+- **Photo and video edits by asking.** "Make it vintage", "compress this video", "make a GIF": done on the phone, saved to your gallery.
+- **Build apps on the phone.** One-tap toolchains for Android, Python, Go, Rust, .NET and more.
+- **An engine that updates itself.** The gateway engine checks for updates every day and goes back by itself if a new one does not start.
+- **Account safety built in.** Paced requests, ban-sign detection and a 99% quota stop.
+
 ## What it does
 
 - **One AI gateway on your phone.** A full OmniRoute server runs on the phone at `http://127.0.0.1:20128/v1`. Any app that speaks the OpenAI API can use it. No PC, no cloud, no monthly fee.
@@ -45,8 +63,8 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 - **Phone actions.** Alarms and timers (OmniTor rings itself if the phone has no clock app), flashlight, music, battery, calendar, SMS, email and calls by contact name, maps, navigation, apps and the Wi-Fi, Bluetooth and volume panels. Calls, SMS and email open for you to confirm; nothing is sent by itself.
 - **Home-screen widgets:** Ask, Talk, Photo, Video and File, plus a 1×1 Talk button.
 - **Safe accounts.** Paced requests, ban-sign detection and a 99% quota stop help keep your AI accounts in good standing.
-- **OmniTor AI, your own AI on the phone: withdrawn for now, coming soon.** Offline chat, offline photo and video generation, photo to video and offline build-tool support come back after several bug fixes. Until then they need an online connection.
-- **Photos and videos.** Quick edits on the phone, a sharp photo from any video, or use your AI accounts to enhance, restyle and turn a photo into a video.
+- **OmniTor AI, your own AI on the phone: withdrawn for now, coming back.** Offline chat, offline photo and video generation, offline AI photo to video and offline build-tool support were withdrawn on 5 December 2026 (1.16.0) because they ran on the phone's processor only and were too slow. They come back in a later update once they are fast and reliable. [What it did and why it was withdrawn](#meet-omnitor-ai-your-own-uncensored-ai-inside-your-phone).
+- **Photos and videos.** Quick edits on the phone, photo → video on the phone with no AI quota, a sharp photo from any video, or use your AI accounts to enhance, restyle and turn a photo into a video.
 - **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing, plus **Coding languages**: Python, Kotlin, Java, C/C++, Go, Rust, Zig, .NET, Bun, Deno, PHP, Ruby and Lua, all newest versions.
 - **Dashboard tab.** Today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left, reset time) and the latest requests. The full dashboard for providers, keys, usage and combos is one tap away.
 
@@ -54,13 +72,28 @@ See every feature in [FEATURES.md](FEATURES.md).
 
 ## Meet OmniTor AI: your own uncensored AI, inside your phone
 
-> **Withdrawn for now (coming soon):** the developer has withdrawn support for OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection: the Assistant and Builder use the online AIs you connect.
+> **Withdrawn for now, coming back.**
+> - **What:** OmniTor AI on the phone (offline chat with Mini, Max, Pro, Ultra and the other uncensored models), offline video generation, uncensored offline photo generation, offline AI photo to video, and offline support for the build tools. The quick photo → video made on the phone (no AI) works now.
+> - **When:** withdrawn on 5 December 2026, in version 1.16.0.
+> - **Why:** it ran on the phone's processor only (there is no graphics-chip engine for it yet), so answers were slow; it was not yet as smart as the online AIs; and offline video took hours per clip. Rather than ship it half-done, the developer pulled it to fix it properly.
+> - **When it comes back:** in a later update, once it is fast and reliable. There is no date yet; What's new in the app will say when it is back.
+> - **Until then:** the Assistant and Builder use the online AIs you connect. In the app these features are greyed out as Coming soon, and models you downloaded can be deleted in Settings → OmniTor AI to free space.
+
+**What OmniTor AI did before it was withdrawn (versions 1.14.0 to 1.15.1):**
+- Offline, uncensored chat with no internet, account, quota or monthly bill: OmniTor AI Mini (4B, 2.5 GB), Max (8B, 5 GB), Pro (14B, 9 GB) and Ultra (35B).
+- More uncensored models: Gemma 3 12B and Gemma 3n (Google), Mistral Nemo 12B, DeepSeek R1 14B, Dolphin 3 8B and Llama 3.1 8B (Meta).
+- Sat last in Merge all and answered when every online AI was out of quota. The Assistant worked offline out of the box.
+- Picked the right model for the phone's RAM, marked bigger ones Experimental and went back to the recommended one by itself if one crashed.
+- The engine shipped inside the app, tuned for the phone's AI instructions (about 5x faster in 1.15.1): Max loaded in about 2 seconds and answered at about 10 words a second.
+- Every app on the phone could use it at `http://127.0.0.1:20128/v1`; model downloads had Pause, Resume and Cancel.
+- Uncensored offline photo generation and offline video were being built when it was withdrawn.
+
 
 > **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
 
 <p align="center"><img src="screenshots/omnitor-phone-ai.webp" width="260" alt="OmniTor AI settings: Mini, Max and Pro"></p>
 
-Every other AI app rents you someone else's brain. **OmniTor AI runs on the phone in your hand.** No internet, no account, no quota, no monthly bill, and nobody reading your chats.
+**When it is back, this is how it works.** Every other AI app rents you someone else's brain. **OmniTor AI runs on the phone in your hand.** No internet, no account, no quota, no monthly bill, and nobody reading your chats.
 
 - **Uncensored.** OmniTor AI answers what you ask. It doesn't lecture and doesn't refuse.
 - **Offline.** Airplane mode, no signal, data off: it still answers.
@@ -130,7 +163,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 3. Open OmniTor. The first start unpacks the server (about a minute), then it runs by itself.
 4. Tap an AI under **Connect more** and sign in or paste a key.
 
-Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. From v1.14.0 on, updates install over the top.
+Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates over the top.
 
 **Needs:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Tested on OP12 and OP15.
 

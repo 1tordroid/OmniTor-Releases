@@ -1,7 +1,20 @@
 # OmniTor — Features
 
 **The first all-in-one AI app for Android.** Official OmniTor, an OmniRoute client fork, turns your phone into a private AI gateway:
-connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an uncensored AI on the phone itself, and let the Assistant do the work.
+connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work. (The uncensored offline AI on the phone is withdrawn for now and coming back; see below.)
+
+## ⭐ Only in OmniTor
+
+Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
+
+- **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key), and an Assistant that acts. No PC, no server.
+- **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
+- **Merge all, on the phone.** One model name for every AI and account. At 99% quota the next takes over mid-task with a summary of the chat.
+- **Photo → video with no AI quota.** The Assistant makes a short video from a photo right on the phone, free and unlimited.
+- **Photo and video edits by asking.** "Make it vintage", "compress this video", "make a GIF": done on the phone, saved to your gallery.
+- **Build apps on the phone.** One-tap toolchains for Android, Python, Go, Rust, .NET and more.
+- **An engine that updates itself.** The gateway engine checks for updates every day and goes back by itself if a new one does not start.
+- **Account safety built in.** Paced requests, ban-sign detection and a 99% quota stop.
 
 ## 🔌 OmniTor Gateway on your phone
 - Runs a full AI server on the phone (engine: OmniRoute) — no PC, no cloud, no monthly fee
@@ -31,8 +44,15 @@ connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, run an
 - A newly connected account joins the merge by itself; the Assistant and Builder always use the merge
 - Or share the load equally across all of them
 
-## 📱 OmniTor AI: your own AI on the phone (offline, uncensored) — withdrawn for now, coming soon
-> **The developer has withdrawn support for these offline features for now:** OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools. They will come back soon, after several bug fixes. Until then all of these need an online connection. In the app they are greyed out as Coming soon; models you already downloaded can be deleted from Settings to free space. What they will do when they return:
+## 📱 OmniTor AI: your own AI on the phone (offline, uncensored) — withdrawn for now, coming back
+> **Withdrawn for now, coming back.**
+> - **What:** OmniTor AI on the phone (offline chat with Mini, Max, Pro, Ultra and the other uncensored models), offline video generation, uncensored offline photo generation, offline AI photo to video, and offline support for the build tools. The quick photo → video made on the phone (no AI) works now.
+> - **When:** withdrawn on 5 December 2026, in version 1.16.0.
+> - **Why:** it ran on the phone's processor only (there is no graphics-chip engine for it yet), so answers were slow; it was not yet as smart as the online AIs; and offline video took hours per clip. Rather than ship it half-done, the developer pulled it to fix it properly.
+> - **When it comes back:** in a later update, once it is fast and reliable. There is no date yet; What's new in the app will say when it is back.
+> - **Until then:** the Assistant and Builder use the online AIs you connect. In the app these features are greyed out as Coming soon, and models you downloaded can be deleted in Settings → OmniTor AI to free space.
+
+What it did before it was withdrawn:
 
 - **OmniTor AI Mini** (4B, 2.5 GB), **OmniTor AI Max** (8B, 5 GB), **OmniTor AI Pro** (14B, 9 GB). Uncensored, no refusals
 - Works with no internet once downloaded, and has no quota or limits

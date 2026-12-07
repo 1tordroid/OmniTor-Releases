@@ -99,11 +99,12 @@ See every feature in [FEATURES.md](FEATURES.md).
 - **Offline.** Airplane mode, no signal, data off: it still answers.
 - **Never runs out.** It sits last in **Merge all**. When Claude, ChatGPT and Gemini all hit their limits, OmniTor AI keeps going.
 - **Made for your phone.** The engine is compiled on your own phone for your exact CPU the first time you install it.
-- **Three sizes, picked for you.** OmniTor checks your RAM and storage and recommends the right one.
+- **Four sizes, picked for you.** OmniTor checks your RAM and storage and recommends the right one.
 
 | Model | Size | Best for |
 |---|---|---|
-| **OmniTor AI Pro** (14B) | 9.0 GB | 16 GB RAM phones. The strongest. |
+| **OmniTor AI Ultra** (35B) | 23.1 GB | Our biggest: 35 billion parameters. 16 and 24 GB RAM phones, experimental. |
+| **OmniTor AI Pro** (14B) | 9.0 GB | 16 GB RAM phones. Strong all-rounder. |
 | **OmniTor AI Max** (8B) | 5.0 GB | 12 GB RAM phones. Best balance. |
 | **OmniTor AI Mini** (4B) | 2.5 GB | Fast replies, smaller phones. |
 
@@ -165,7 +166,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates over the top.
 
-**Needs:** Android 15+, 64-bit, 12 GB RAM, 512 GB storage recommended (256 GB works). Tested on OP12 and OP15.
+**Needs:** Android 15 or newer, 64-bit. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on OP12 and OP15.
 
 New to it? Read the [Guide](GUIDE.md).
 

@@ -45,6 +45,16 @@ OmniTor 2.0.0 is in testing. First, real screens from the 2.0.0 test build on a 
   <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.0 Dashboard on a real phone">
   <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.0 Build on a real phone">
   <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.0 Settings on a real phone">
+  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.0 Chat on a real phone">
+  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.0 answer with bold headings on a real phone">
+</p>
+
+**Withdrawn for now, coming back** (Settings → OmniTor AI → Details): offline uncensored chat with 10 models, offline video, offline photo, offline AI photo to video and offline build tools. Built, then taken out in 1.16.0 because it ran only on the phone's processor and was too slow.
+
+<p align="center">
+  <img src="screenshots/omnitor-v2-withdrawn-1.webp" width="200" alt="Phone AI withdrawn for now, with the reason">
+  <img src="screenshots/omnitor-v2-withdrawn-2.webp" width="200" alt="What comes back">
+  <img src="screenshots/omnitor-v2-withdrawn-3.webp" width="200" alt="The offline models with size and RAM">
 </p>
 
 **The design**

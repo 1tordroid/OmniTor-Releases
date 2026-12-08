@@ -25,6 +25,10 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
   <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.0 Settings">
   <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.0 Chat">
   <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.0 answer with bold headings">
+  <img src="screenshots/omnitor-v2-two-ais.webp" width="200" alt="2.0.1 Two AIs talk: Gemini and ChatGPT take turns">
+  <img src="screenshots/omnitor-v2-search.webp" width="200" alt="2.0.1 Search everything">
+  <img src="screenshots/omnitor-v2-connect.webp" width="200" alt="2.0.1 Connect an AI: sign in with the account you already have">
+  <img src="screenshots/omnitor-v2-rescued.webp" width="200" alt="2.0.1 Rescued files: a repaired photo and video">
 </p>
 
 ## 2.0.0: a new look

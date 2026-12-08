@@ -6,6 +6,8 @@
 - **The Assistant does it for you:** "check this file for damage" and "fill the missing parts" work in chat, and a damage note offers the fill by itself.
 - **Engine: OmniRoute 3.8.55.** Sign-in fixes for ChatGPT/Codex, Claude, GitHub Copilot, Gemini Web (Cookie-Editor JSON works) and Perplexity, sign-in accounts now sync their models, and security fixes in the built-in web server (Next.js 16.4.6).
 - Messages that sent you to Home to connect an AI now point to **Dashboard → Connect**.
+- Fixed: a damage note could show "%%" and say "the bottom 0%" for a slightly cut-off photo.
+- Tested on OP12 (Android 17): the new engine starts in about 20 seconds; Rescued files repaired a cut-off photo and a video with a missing index; Two AIs talk, Search everything and Connect work.
 - Built with the newest tools: Android SDK 37.2, Kotlin 2.5, Android Gradle Plugin 9.5.3, Compose (December 2026), and newer Lifecycle, Custom Tabs sign-in and archive libraries.
 
 ## v2.0.0 — 2026-12-08

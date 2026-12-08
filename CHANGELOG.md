@@ -1,6 +1,12 @@
 # OmniTor changelog
 
-## v2.0.2 — 2026-12-08 · Stable
+## v2.0.3 — 2026-12-08 · Stable
+- **Fixed: "Server stopped unexpectedly" again and again.** On some phones, mostly when OmniTor has no root access, OmniTor could start its server twice. The first one kept running, the second could not get the port and stopped, and OmniTor kept restarting it, so Home said "Server stopped unexpectedly", the Dashboard waited for the server and no AI showed as connected. Now OmniTor runs exactly one server, closes any leftover one before it starts, and a server stop always really ends it.
+- **New: a fail-safe for the server.** If the server stops 3 times in a row, OmniTor stops trying, says so on Home and in its notification, and offers **Repair server**. If another app on the phone is using OmniTor's server port, OmniTor says that too, instead of moving your data aside.
+- **New: Repair server** (Home, the server pill's menu and Settings → Network). It closes any leftover server, unpacks the engine again from the app and starts it. Your AIs, sign-ins and chats stay. It fixes a stuck server in the app, without waiting for an update.
+- Tested on OP12 (Android 17): installs over 2.0.2; four start requests at once during setup give exactly one server that stays up; after the app is killed the server comes back alone; Repair server and Restart server each end with one running server.
+
+## v2.0.2 — 2026-12-08
 - **Fully stable release.** 2.0.2 is the stable OmniTor 2.0: everything from 2.0.0 and 2.0.1 plus the fixes below.
 - **Made for Android 17.** OmniTor now targets Android 17 (API 37) and follows its new rules.
 - **Allow other devices** (Settings → Network) now asks Android for local network access ("Nearby devices"). Android 17 blocks Wi-Fi devices from an app's server without it. If you say no, the switch stays off and tells you where to allow it.

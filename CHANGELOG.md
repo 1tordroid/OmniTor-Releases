@@ -1,5 +1,23 @@
 # OmniTor changelog
 
+## v2.0.0 — 2026-12-08
+- **A new look for the whole app.** Calm, clean screens in Indigo by default (Blue, Gold, Coral and Teal in Settings → Look), light and dark. Home shows how much of your AI limit is used and who takes over next. The Dashboard shows today's answers by the hour and your AIs in merge order. Build, Chat and Settings follow the same design, with the Withdrawn card in Settings.
+- **Tablets and landscape:** the tabs move to a side rail and the screens stay centred instead of stretching.
+- **Voice call bubble** over other apps, showing what OmniTor is doing.
+- **Phone control:** the Assistant opens apps, reads the screen, taps, types and scrolls. It asks before anything that sends, pays, deletes or calls, and never types passwords.
+- **Search everything** with filter chips: chats, messages, settings, tools, AIs, tasks, memory and files.
+- **Hindi, English and Hinglish** in any mix, typed or spoken.
+- **Reads almost any file up to 50 MB** (PDF, Office, e-books, web pages, code, video, audio, zip, and what survives in a damaged file) and **makes PDF, Word, Excel and PowerPoint files**.
+- **Damaged photos, videos and audio are repaired before the AI reads them.** OmniTor checks each attached file; a cut-off photo, a video with a missing index or pieces hidden inside a file become a repaired copy in Download/OmniTor Rescued, with a short recovery report. Your original is never changed. The video repairs that rebuild containers use Build's media tools when they are installed.
+- **Pictures and videos from text** with the strongest connected AI, or with two or three AIs at once to keep the best.
+- **Audio overview:** a two-voice spoken summary made on the phone, no AI quota.
+- **Projects, Study mode, Translator, personas, chat import (ChatGPT, Claude), HTML preview, replies that finish in the background.**
+- **Battery and root:** no more keeping the phone awake all the time; root changes are put back on stop.
+- **Easier requirements:** any phone with Android 15 or newer. OmniTor AI Ultra (35B) is listed with the withdrawn offline models.
+- **Cleaner screens:** thin outlined icons, plain row icons, pill-shaped choices (light/dark, reply language, power mode), softer buttons, Build tools as one list, and no strip behind the chat header. The Withdrawn card in Settings now lists every offline feature that is coming back, and every offline model with its size and the memory it needs.
+
+Tested on OP12: all five tabs in portrait and landscape, the new design in light and dark, Audio overview, and pictures from text with several AIs. Not tested on a phone yet: voice call and the floating bubble, phone control, Hindi speech, text to video, a damaged file, and a real tablet.
+
 ## v1.17.6 — 2026-12-07
 - **Photo → video on the phone, no AI quota.** Ask the Assistant to "turn this photo into a video" and it makes a short video with a slow zoom, right on the phone. If you have a video AI connected, it can still use that for real motion (dance, talk, move).
 - **On-phone photo and video edits work again.** Black and white, vintage, compress, trim, GIF and the rest stopped with "exit 2" on phones where one setup file was missing. Fixed, and the same fix applies to commands the Assistant runs in the Linux environment.

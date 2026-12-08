@@ -19,35 +19,17 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 </p>
 
 <p align="center">
-  <img src="screenshots/omnitor-home.webp" width="200" alt="Home screen">
-  <img src="screenshots/omnitor-connect.webp" width="200" alt="Connect an AI">
-  <img src="screenshots/omnitor-assistant.webp" width="200" alt="Assistant">
-  <img src="screenshots/omnitor-merge.webp" width="200" alt="Merge all AIs">
-</p>
-<p align="center">
-  <img src="screenshots/omnitor-two-ais.webp" width="200" alt="Two AIs talk: Gemini and ChatGPT take turns">
-  <img src="screenshots/omnitor-voice-call.webp" width="200" alt="Voice call">
-  <img src="screenshots/omnitor-assistant-chat.webp" width="200" alt="Formatted answers">
-  <img src="screenshots/omnitor-build.webp" width="200" alt="Build tools">
+  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.0 Home">
+  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.0 Dashboard">
+  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.0 Build">
+  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.0 Settings">
+  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.0 Chat">
+  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.0 answer with bold headings">
 </p>
 
-<p align="center">
-  <img src="screenshots/omnitor-photo-to-video.webp" width="300" alt="The Assistant turned a photo into a 4-second video on the phone">
-  <img src="screenshots/omnitor-photo-edit.webp" width="300" alt="The Assistant gave a photo a vintage look">
-</p>
+## 2.0.0: a new look
 
-## Coming in 2.0.0: a new look
-
-OmniTor 2.0.0 is in testing. First, real screens from the 2.0.0 test build on a phone (Coral colour, dark mode). Then the design it follows (Indigo, the new default). The latest download is still 1.17.6 until 2.0.0 is released.
-
-<p align="center">
-  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.0 Home on a real phone">
-  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.0 Dashboard on a real phone">
-  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.0 Build on a real phone">
-  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.0 Settings on a real phone">
-  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.0 Chat on a real phone">
-  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.0 answer with bold headings on a real phone">
-</p>
+The screens above are OmniTor 2.0.0 on a phone (Coral colour, dark mode). Indigo is the default; Blue, Gold, Coral and Teal are in Settings → Look, each in light and dark. Below: the offline features that are withdrawn for now, and the design 2.0.0 follows.
 
 **Withdrawn for now, coming back** (Settings → OmniTor AI → Details): offline uncensored chat with 10 models, offline video, offline photo, offline AI photo to video and offline build tools. Built, then taken out in 1.16.0 because it ran only on the phone's processor and was too slow.
 
@@ -81,15 +63,22 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Build apps on the phone.** One-tap toolchains for Android, Python, Go, Rust, .NET and more.
 - **An engine that updates itself.** The gateway engine checks for updates every day and goes back by itself if a new one does not start.
 - **Account safety built in.** Paced requests, ban-sign detection and a 99% quota stop.
+- **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
+- **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
 ## What it does
 
 - **One AI gateway on your phone.** A full OmniRoute server runs on the phone at `http://127.0.0.1:20128/v1`. Any app that speaks the OpenAI API can use it. No PC, no cloud, no monthly fee.
 - **Connect any AI your way.** Sign in with the account you already pay for, or paste an API key. Your password goes only to the AI company. Keys stay encrypted on the phone.
-- **Sign in with your website account, no API key.** Free plans work. ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe: on Home, under **Or sign in with your website account**. The site's own Google, Microsoft and Apple buttons work there. Several accounts of each join Merge all.
+- **Sign in with your website account, no API key.** Free plans work. ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe: on the Dashboard, tap **Connect**, then **Or sign in with your website account**. The site's own Google, Microsoft and Apple buttons work there. Several accounts of each join Merge all.
 - **Merge all AIs and accounts.** One model name, `omnitor`, for all of them. Several accounts of the same AI work too (for example 3 Claude and 2 Gemini), each with its own place. Pin them as 1, 2, 3 in any order; at 99% quota the next one takes over mid-task and gets a summary of the chat, so the work carries on.
-- **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English or Hindi. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported. It remembers lasting facts about you, checks news, prices and versions on the web before answering, and keeps a checklist for multi-step jobs.
-- **Voice call.** Tap the phone icon in the Assistant and talk. It answers out loud, then listens again; tap while it speaks to cut in.
+- **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English, Hindi or Hinglish, in any mix. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported. It remembers lasting facts about you, checks news, prices and versions on the web before answering, and keeps a checklist for multi-step jobs.
+- **Voice call.** Tap the phone icon in the Assistant and talk. It answers out loud, then listens again; tap while it speaks to cut in. Leave the app and a small bubble floats over other apps and shows what OmniTor is doing.
+- **Phone control.** The Assistant opens apps, reads the screen, taps, types and scrolls for you. It asks before anything that sends, pays, deletes or calls, and never types passwords.
+- **Search everything.** One box with filter chips finds chats, messages, settings, tools, AIs, tasks, memory and files.
+- **Reads almost any file up to 50 MB** (PDF, Word, Excel, PowerPoint, e-books, code, video, audio, zip) and makes PDF, Word, Excel and PowerPoint files. A damaged photo, video or audio file is repaired first: the working copy goes to Download/OmniTor Rescued.
+- **Pictures and videos from text** with your strongest AI, or with two or three AIs at once to keep the best. **Audio overview** makes a two-voice spoken summary on the phone, with no AI quota.
+- **Projects, Study mode, Translator, your own personas, chat import** from ChatGPT and Claude, a preview for web pages the AI writes, and replies that finish in the background.
 - **Research and compare.** Deep research writes a report with sources from many web pages, and web answers cite sources [1] [2]. **Compare all my AIs** shows each AI's answer side by side, and **Two AIs talk** lets two of your AIs (for example Gemini and ChatGPT) take turns in a debate, review or brainstorm.
 - **Scheduled tasks.** For example "every day at 08:00 give me the news". The result arrives as a notification and a new chat.
 - **Your phone's assistant.** Long-press the power button to talk to OmniTor (Settings → Phone assistant). Quick-settings tile, app-icon shortcuts, Share to OmniTor and Ask OmniTor on selected text.
@@ -99,7 +88,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **OmniTor AI, your own AI on the phone: withdrawn for now, coming back.** Offline chat, offline photo and video generation, offline AI photo to video and offline build-tool support were withdrawn on 5 December 2026 (1.16.0) because they ran on the phone's processor only and were too slow. They come back in a later update once they are fast and reliable. [What it did and why it was withdrawn](#meet-omnitor-ai-your-own-uncensored-ai-inside-your-phone).
 - **Photos and videos.** Quick edits on the phone, photo → video on the phone with no AI quota, a sharp photo from any video, or use your AI accounts to enhance, restyle and turn a photo into a video.
 - **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing, plus **Coding languages**: Python, Kotlin, Java, C/C++, Go, Rust, Zig, .NET, Bun, Deno, PHP, Ruby and Lua, all newest versions.
-- **Dashboard tab.** Today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left, reset time) and the latest requests. The full dashboard for providers, keys, usage and combos is one tap away.
+- **Dashboard tab.** Today's answers by the hour and your AIs in merge order. Details show today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left, reset time) and the latest requests. The full dashboard for providers, keys, usage and combos is one tap away.
 
 See every feature in [FEATURES.md](FEATURES.md).
 
@@ -124,7 +113,7 @@ See every feature in [FEATURES.md](FEATURES.md).
 
 > **OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
 
-<p align="center"><img src="screenshots/omnitor-phone-ai.webp" width="260" alt="OmniTor AI settings: Mini, Max and Pro"></p>
+<p align="center"><img src="screenshots/omnitor-v2-withdrawn-3.webp" width="260" alt="Settings in 2.0.0: the offline OmniTor AI models with size and RAM"></p>
 
 **When it is back, this is how it works.** Every other AI app rents you someone else's brain. **OmniTor AI runs on the phone in your hand.** No internet, no account, no quota, no monthly bill, and nobody reading your chats.
 
@@ -183,19 +172,15 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 <sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
 
 
-<p align="center">
-  <img src="screenshots/omnitor-voice.webp" width="200" alt="Voice typing">
-  <img src="screenshots/omnitor-build.webp" width="200" alt="Build tools">
-  <img src="screenshots/omnitor-settings.webp" width="200" alt="Settings">
-  <img src="screenshots/omnitor-dashboard.webp" width="200" alt="Dashboard">
-</p>
 
 ## Install
 
 1. Download `OmniTor-<version>.apk` from the [latest release](https://github.com/1tordroid/OmniTor-Releases/releases/latest) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
 2. Open it and allow installs from your browser or file manager if Android asks.
 3. Open OmniTor. The first start unpacks the server (about a minute), then it runs by itself.
-4. Tap an AI under **Connect more** and sign in or paste a key.
+4. Tap **Connect**, pick an AI and sign in or paste a key.
+
+Works on phones and tablets, in portrait and landscape.
 
 Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates over the top.
 

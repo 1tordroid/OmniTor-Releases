@@ -1,6 +1,7 @@
 # OmniTor changelog
 
-## v2.0.2 — 2026-12-08
+## v2.0.2 — 2026-12-08 · Stable
+- **Fully stable release.** 2.0.2 is the stable OmniTor 2.0: everything from 2.0.0 and 2.0.1 plus the fixes below.
 - **Made for Android 17.** OmniTor now targets Android 17 (API 37) and follows its new rules.
 - **Allow other devices** (Settings → Network) now asks Android for local network access ("Nearby devices"). Android 17 blocks Wi-Fi devices from an app's server without it. If you say no, the switch stays off and tells you where to allow it.
 - **Safer engine updates.** The engine updates itself only when the download matches the fingerprint (SHA-512) that npm publishes for it. A changed or broken download is thrown away and nothing changes.

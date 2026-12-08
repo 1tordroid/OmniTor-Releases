@@ -1,5 +1,14 @@
 # OmniTor changelog
 
+## v2.0.2 — 2026-12-08
+- **Made for Android 17.** OmniTor now targets Android 17 (API 37) and follows its new rules.
+- **Allow other devices** (Settings → Network) now asks Android for local network access ("Nearby devices"). Android 17 blocks Wi-Fi devices from an app's server without it. If you say no, the switch stays off and tells you where to allow it.
+- **Safer engine updates.** The engine updates itself only when the download matches the fingerprint (SHA-512) that npm publishes for it. A changed or broken download is thrown away and nothing changes.
+- **Fixed: Fill with AI used the free image pool** even with ChatGPT or Gemini signed in, and failed there. Photo edits (Fill with AI, enhance, old style, cartoon) now go to your signed-in image AI first; the free pools are only the last try.
+- **Fixed: the Fill with AI button** did not show on a damaged photo that still had missing parts.
+- **Fixed: a cut-off photo's note** now says how much of the picture is missing (for example "the bottom 43%"). Before, it counted only the thin grey band and not the rest of the lost rows below it, so it said "1%" or "9%". Fill with AI now also repaints those rows.
+- Tested on OP12 (Android 17): installs over 2.0.1, the engine starts, the Fill with AI button shows, and Fill with AI now asks your signed-in ChatGPT first and Gemini next. On that day ChatGPT's sign-in had no image access and Google had no free capacity, so no filled photo came back yet.
+
 ## v2.0.1 — 2026-12-08
 - **Rescued files (Settings → Rescued files).** Every damaged photo, video and audio file OmniTor checked, newest first, with search, filters (photos, videos, audio; repaired, no damage, not saved), the full recovery report, and Open, Share and Delete. **Check a file** picks any file on the phone and repairs it. Repaired copies go to Download/OmniTor Rescued; your original is never changed.
 - **Damaged files repaired two ways.** The app's own code repairs what it can (cut-off photos, a video with a missing index, pieces hidden inside a file, damaged bits). When a photo still has missing parts, OmniTor finds them and the image AI you already connected paints them back (**Fill with AI**). No extra key is needed. The result is saved as "(filled)" next to the rescued files.

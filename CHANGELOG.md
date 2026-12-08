@@ -1,5 +1,13 @@
 # OmniTor changelog
 
+## v2.0.1 — 2026-12-08
+- **Rescued files (Settings → Rescued files).** Every damaged photo, video and audio file OmniTor checked, newest first, with search, filters (photos, videos, audio; repaired, no damage, not saved), the full recovery report, and Open, Share and Delete. **Check a file** picks any file on the phone and repairs it. Repaired copies go to Download/OmniTor Rescued; your original is never changed.
+- **Damaged files repaired two ways.** The app's own code repairs what it can (cut-off photos, a video with a missing index, pieces hidden inside a file, damaged bits). When a photo still has missing parts, OmniTor finds them and the image AI you already connected paints them back (**Fill with AI**). No extra key is needed. The result is saved as "(filled)" next to the rescued files.
+- **The Assistant does it for you:** "check this file for damage" and "fill the missing parts" work in chat, and a damage note offers the fill by itself.
+- **Engine: OmniRoute 3.8.55.** Sign-in fixes for ChatGPT/Codex, Claude, GitHub Copilot, Gemini Web (Cookie-Editor JSON works) and Perplexity, sign-in accounts now sync their models, and security fixes in the built-in web server (Next.js 16.4.6).
+- Messages that sent you to Home to connect an AI now point to **Dashboard → Connect**.
+- Built with the newest tools: Android SDK 37.2, Kotlin 2.5, Android Gradle Plugin 9.5.3, Compose (December 2026), and newer Lifecycle, Custom Tabs sign-in and archive libraries.
+
 ## v2.0.0 — 2026-12-08
 - **A new look for the whole app.** Calm, clean screens in Indigo by default (Blue, Gold, Coral and Teal in Settings → Look), light and dark. Home shows how much of your AI limit is used and who takes over next. The Dashboard shows today's answers by the hour and your AIs in merge order. Build, Chat and Settings follow the same design, with the Withdrawn card in Settings.
 - **Tablets and landscape:** the tabs move to a side rail and the screens stay centred instead of stretching.

@@ -48,7 +48,7 @@ Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu
 
 **Hindi, English and Hinglish:** write or speak in any mix; the Assistant answers in the same. To fix one language, use **Settings → Assistant replies in**.
 
-**Files:** attach almost any file up to 50 MB (PDF, Word, Excel, PowerPoint, e-books, code, video, audio, zip) and ask about it. A damaged photo, video or audio file is checked first: OmniTor makes a repaired copy in **Download/OmniTor Rescued** and tells you what it found. Ask "make this a Word file" (or PDF, Excel, PowerPoint) to get a document back.
+**Files:** attach almost any file up to 50 MB (PDF, Word, Excel, PowerPoint, e-books, code, video, audio, zip) and ask about it. A damaged photo, video or audio file is checked first: OmniTor makes a repaired copy in **Download/OmniTor Rescued** and tells you what it found. If a photo still has missing parts, say "fill the missing parts" (or tap **Fill with AI** in **Settings → Rescued files**) and the image AI you connected paints them back. **Settings → Rescued files** lists everything that was checked, with its report, and **Check a file** repairs any file on the phone. Ask "make this a Word file" (or PDF, Excel, PowerPoint) to get a document back.
 
 **More in the + menu:** Audio overview (a two-voice spoken summary, made on the phone), Study mode and Translator. The ☰ menu has Projects (chats with shared instructions) and chat import from ChatGPT, Claude or text. Add your own personality in the picker at the top.
 

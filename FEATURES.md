@@ -18,7 +18,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
 - **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
-## 🆕 New in 2.0.0
+## 🆕 New in 2.0
 - **A new look:** calm, clean screens in Indigo by default, with Blue, Gold, Coral and Teal in Settings → Look, light and dark
 - **Home** shows how much of your AI limit is used and who takes over next, the job that is running and quick actions. The server is a small pill: copy the address, start or stop
 - **Dashboard** shows today's answers by the hour and your AIs in merge order. Connect, the website sign-in and "Change the order" are here now
@@ -29,6 +29,9 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Hindi, English and Hinglish** in any mix, typed or spoken. Settings → Assistant replies in: Auto, English, हिंदी or Hinglish
 - **Reads almost any file up to 50 MB:** PDF (scanned pages too), Word, Excel, PowerPoint, e-books, web pages, code, video, audio and zip. It also makes PDF, Word, Excel and PowerPoint files
 - **Damaged photos, videos and audio are repaired before the AI reads them:** a cut-off photo, a video with a missing index or pieces hidden inside a file become a repaired copy in Download/OmniTor Rescued, with a short recovery report. Your original is never changed
+- **Rescued files** (2.0.1, Settings → Rescued files): every file OmniTor checked, with search, filters, the recovery report, Open, Share and Delete; **Check a file** repairs any file on the phone
+- **Fill with AI** (2.0.1): when a photo still has missing parts, the image AI you already connected paints them back. No extra key
+- **Engine OmniRoute 3.8.55** (2.0.1): sign-in fixes for ChatGPT/Codex, Claude, Copilot, Gemini Web and Perplexity, and security fixes
 - **Pictures and videos from text** with the strongest AI you connected, or with two or three AIs at once to keep the best
 - **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
 - **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**

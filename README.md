@@ -19,21 +19,21 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 </p>
 
 <p align="center">
-  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.2 Home">
-  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.2 Dashboard">
-  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.2 Build">
-  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.2 Settings">
-  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.2 Chat">
-  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.2 answer with bold headings">
-  <img src="screenshots/omnitor-v2-two-ais.webp" width="200" alt="2.0.2 Two AIs talk: Gemini and ChatGPT take turns">
-  <img src="screenshots/omnitor-v2-search.webp" width="200" alt="2.0.2 Search everything">
-  <img src="screenshots/omnitor-v2-connect.webp" width="200" alt="2.0.2 Connect an AI: sign in with the account you already have">
-  <img src="screenshots/omnitor-v2-rescued.webp" width="200" alt="2.0.2 Rescued files: a repaired photo and video">
+  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.3 Home">
+  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.3 Dashboard">
+  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.3 Build">
+  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.3 Settings">
+  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.3 Chat">
+  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.3 answer with bold headings">
+  <img src="screenshots/omnitor-v2-two-ais.webp" width="200" alt="2.0.3 Two AIs talk: Gemini and ChatGPT take turns">
+  <img src="screenshots/omnitor-v2-search.webp" width="200" alt="2.0.3 Search everything">
+  <img src="screenshots/omnitor-v2-connect.webp" width="200" alt="2.0.3 Connect an AI: sign in with the account you already have">
+  <img src="screenshots/omnitor-v2-rescued.webp" width="200" alt="2.0.3 Rescued files: a repaired photo and video">
 </p>
 
-## 2.0: a new look (2.0.2 is the stable release)
+## 2.0: a new look (2.0.3 is the stable release)
 
-The screens above are OmniTor 2.0 on a phone (the same in 2.0.2) (Coral colour, dark mode). Indigo is the default; Blue, Gold, Coral and Teal are in Settings → Look, each in light and dark. Below: the offline features that are withdrawn for now, and the design 2.0.0 follows.
+The screens above are OmniTor 2.0 on a phone (the same in 2.0.3) (Coral colour, dark mode). Indigo is the default; Blue, Gold, Coral and Teal are in Settings → Look, each in light and dark. Below: the offline features that are withdrawn for now, and the design 2.0.0 follows.
 
 **Withdrawn for now, coming back** (Settings → OmniTor AI → Details): offline uncensored chat with 10 models, offline video, offline photo, offline AI photo to video and offline build tools. Built, then taken out in 1.16.0 because it ran only on the phone's processor and was too slow.
 
@@ -46,13 +46,13 @@ The screens above are OmniTor 2.0 on a phone (the same in 2.0.2) (Coral colour, 
 **The design**
 
 <p align="center">
-  <img src="screenshots/omnitor-v2-design-home.webp" width="200" alt="2.0.2 design: Home">
-  <img src="screenshots/omnitor-v2-design-assistant.webp" width="200" alt="2.0.2 design: Chat">
-  <img src="screenshots/omnitor-v2-design-dashboard.webp" width="200" alt="2.0.2 design: Dashboard">
-  <img src="screenshots/omnitor-v2-design-build.webp" width="200" alt="2.0.2 design: Build">
-  <img src="screenshots/omnitor-v2-design-settings.webp" width="200" alt="2.0.2 design: Settings">
-  <img src="screenshots/omnitor-v2-design-call-bubble.webp" width="200" alt="2.0.2 design: call bubble over another app">
-  <img src="screenshots/omnitor-v2-design-search.webp" width="200" alt="2.0.2 design: search everything">
+  <img src="screenshots/omnitor-v2-design-home.webp" width="200" alt="2.0.3 design: Home">
+  <img src="screenshots/omnitor-v2-design-assistant.webp" width="200" alt="2.0.3 design: Chat">
+  <img src="screenshots/omnitor-v2-design-dashboard.webp" width="200" alt="2.0.3 design: Dashboard">
+  <img src="screenshots/omnitor-v2-design-build.webp" width="200" alt="2.0.3 design: Build">
+  <img src="screenshots/omnitor-v2-design-settings.webp" width="200" alt="2.0.3 design: Settings">
+  <img src="screenshots/omnitor-v2-design-call-bubble.webp" width="200" alt="2.0.3 design: call bubble over another app">
+  <img src="screenshots/omnitor-v2-design-search.webp" width="200" alt="2.0.3 design: search everything">
 </p>
 
 ## Only in OmniTor

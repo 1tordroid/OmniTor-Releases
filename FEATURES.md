@@ -15,6 +15,25 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Build apps on the phone.** One-tap toolchains for Android, Python, Go, Rust, .NET and more.
 - **An engine that updates itself.** The gateway engine checks for updates every day and goes back by itself if a new one does not start.
 - **Account safety built in.** Paced requests, ban-sign detection and a 99% quota stop.
+- **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
+- **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
+
+## 🆕 New in 2.0.0
+- **A new look:** calm, clean screens in Indigo by default, with Blue, Gold, Coral and Teal in Settings → Look, light and dark
+- **Home** shows how much of your AI limit is used and who takes over next, the job that is running and quick actions. The server is a small pill: copy the address, start or stop
+- **Dashboard** shows today's answers by the hour and your AIs in merge order. Connect, the website sign-in and "Change the order" are here now
+- **Tablets and landscape:** the tabs move to a side rail and the screens stay centred instead of stretching
+- **Phone control:** the Assistant opens apps, reads the screen, taps, types and scrolls for you. It asks before anything that sends, pays, deletes or calls, and never types passwords
+- **Voice call bubble:** during a call a small bubble floats over other apps and shows what OmniTor is doing; tap to open, long-press to end
+- **Search everything:** one box with filter chips finds chats, messages, settings, tools, AIs, tasks, memory and files
+- **Hindi, English and Hinglish** in any mix, typed or spoken. Settings → Assistant replies in: Auto, English, हिंदी or Hinglish
+- **Reads almost any file up to 50 MB:** PDF (scanned pages too), Word, Excel, PowerPoint, e-books, web pages, code, video, audio and zip. It also makes PDF, Word, Excel and PowerPoint files
+- **Damaged photos, videos and audio are repaired before the AI reads them:** a cut-off photo, a video with a missing index or pieces hidden inside a file become a repaired copy in Download/OmniTor Rescued, with a short recovery report. Your original is never changed
+- **Pictures and videos from text** with the strongest AI you connected, or with two or three AIs at once to keep the best
+- **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
+- **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**
+- **Battery:** OmniTor no longer keeps the phone awake all the time, and root mode puts every setting back when you stop it
+- Any phone with Android 15 or newer (64-bit)
 
 ## 🔌 OmniTor Gateway on your phone
 - Runs a full AI server on the phone (engine: OmniRoute) — no PC, no cloud, no monthly fee
@@ -31,7 +50,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Sign in** with the account you already pay for, or **paste an API key**
 - Your password goes only to the AI company — never to this app
 - Keys are stored encrypted, on this phone only, and tested the moment you save them
-- **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on Home under **Or sign in with your website account**
+- **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on the Dashboard: tap **Connect**, then **Or sign in with your website account**
 - The site's own Google, Microsoft and Apple sign-in buttons work there; several accounts of each work and join Merge all
 - Many AIs have a free plan — marked right in the app
 - Quota & plans: see each account, its plan and how much is left
@@ -78,7 +97,7 @@ What it did before it was withdrawn:
 - **Voice typing inside the app:** a live bar shows your words as you speak, with no Google popup; ✓ keeps the text, X cancels. Mic and camera are asked only when first used
 - **Voice call:** tap the phone icon and talk. It answers out loud, then listens again; tap while it speaks to cut in. Uses the phone's own speech recognition and text-to-speech
 - Always uses Merge all, so a long job keeps running when one account runs out
-- Talk in simple words or by voice — English or Hindi
+- Talk in simple words or by voice: English, Hindi or Hinglish, in any mix
 - Choose your Assistant's personality: Tor, Nova, Mira, Rex or Zen
 - Live replies with Stop, Copy, Share and Regenerate; every chat saved
 - Attach files, photos or videos and ask what to do with them
@@ -118,7 +137,8 @@ What it did before it was withdrawn:
 - Tools stay updated automatically from their makers
 
 ## 📊 Dashboard
-- **Dashboard tab:** today's requests, success %, tokens and cost
+- **Dashboard tab:** today's answers by the hour, your AIs in merge order with % used, and Connect
+- Details: today's requests, success %, tokens and cost
 - Every account's live quota: 5-hour and weekly, % left and reset time
 - The latest requests
 - The complete OmniRoute dashboard (390+ providers) one tap away: providers, keys, usage, quota, limits, combos
@@ -130,7 +150,8 @@ What it did before it was withdrawn:
 - Power-merge: offload heavy builds to a PC or cloud machine
 
 ## 🎨 Made for everyone
-- 4 themes (Teal, Aurora, Ink, Paper) + light / dark / system
+- 5 colours (Indigo, Blue, Gold, Coral, Teal) + light / dark / system
+- Works on phones and tablets, in portrait and landscape
 - Full Hindi mode
 - Simple words everywhere, for any age
 

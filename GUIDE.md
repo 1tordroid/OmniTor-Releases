@@ -7,20 +7,21 @@ Open OmniTor. The Home card shows **Setting up…** the first time (about a minu
 The address under it, `http://127.0.0.1:20128/v1`, is what you paste into any AI app. Tap the copy icon.
 
 ## 2. Connect an AI
-On Home, tap an AI under **Connect more**.
+On the **Dashboard**, tap **Connect**, then tap an AI under **Connect more**. (Home shows the same **Connect** button until your first AI is connected.)
 
 - **Sign in** (Claude, ChatGPT, Gemini, Grok, GitHub Copilot): tap **Sign in with … account**. A secure browser tab opens; sign in there and come back. The app picks up the login by itself.
   - GitHub Copilot and Grok show a short code. It is already copied; paste it on the page that opens.
   - If the app doesn't notice you finished, paste the final link or code into **Stuck? Paste the code or link instead**.
 - **API key** (every AI in the list): tap **Get a key from …**, copy your key, paste it and tap **Save and test**. A bad key is never saved.
 
-**No API key? Sign in with your website account.** On Home, under **Or sign in with your website account**, tap ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat or Poe. The site opens inside the app; sign in as you normally do. Free plans work, and the site's own Google, Microsoft and Apple buttons work there. Your password goes only to that site, never to OmniTor. You can add several accounts of each, and they join Merge all.
+**No API key? Sign in with your website account.** On the Dashboard, tap **Connect**; under **Or sign in with your website account**, tap ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat or Poe. The site opens inside the app; sign in as you normally do. Free plans work, and the site's own Google, Microsoft and Apple buttons work there. Your password goes only to that site, never to OmniTor. You can add several accounts of each, and they join Merge all.
 
 Need an AI that isn't on the list? Tap **See all 390+ providers**.
 
 ## 3. Merge all AIs
-Turn on **Merge all AIs** on Home. Now any app can use the model name **`omnitor`**.
+On the **Dashboard**, turn on the switch next to **Your AIs, in merge order**. Now any app can use the model name **`omnitor`**.
 
+Tap **Change the order and how they share** to set it up:
 - **In order (auto switch):** every account has its own row, so 3 Claude and 2 Gemini accounts show as 5 rows. Pin them (📌) and use the arrows to set 1, 2, 3, mixing the same AI and different AIs as you like. Unpinned accounts run after them, automatically.
 - **Share equally:** spreads requests across all your AIs.
 - When an account reaches 99% of its quota, the next one in your order takes over before it runs out. It gets a summary of the chat so far, so a task carries on without losing anything.
@@ -43,11 +44,17 @@ Pick a personality at the top (Tor, Nova, Mira, Rex, Zen) and type or tap the mi
 - "Build my app in Projects/MyApp"
 - "Remember that I like short answers"
 
-Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu, with a search box at the top.
+Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu, with a search box at the top. The search icon on every tab searches everything: chats, messages, settings, tools, AIs, tasks, memory and files.
+
+**Hindi, English and Hinglish:** write or speak in any mix; the Assistant answers in the same. To fix one language, use **Settings → Assistant replies in**.
+
+**Files:** attach almost any file up to 50 MB (PDF, Word, Excel, PowerPoint, e-books, code, video, audio, zip) and ask about it. A damaged photo, video or audio file is checked first: OmniTor makes a repaired copy in **Download/OmniTor Rescued** and tells you what it found. Ask "make this a Word file" (or PDF, Excel, PowerPoint) to get a document back.
+
+**More in the + menu:** Audio overview (a two-voice spoken summary, made on the phone), Study mode and Translator. The ☰ menu has Projects (chats with shared instructions) and chat import from ChatGPT, Claude or text. Add your own personality in the picker at the top.
 
 The Assistant also remembers lasting facts about you on its own, checks changing facts (news, prices, versions) with a web search before answering, and keeps a checklist for jobs with several steps.
 
-**Voice call:** tap the phone icon and just talk. The Assistant answers out loud, then listens again. Tap while it speaks to cut in. It uses your phone's own speech recognition and voice.
+**Voice call:** tap the phone icon and just talk. The Assistant answers out loud, then listens again. Tap while it speaks to cut in. It uses your phone's own speech recognition and voice. Leave OmniTor during a call and a small bubble floats over other apps and shows what it is doing: tap it to come back, long-press to end the call.
 
 ## 6. Research, compare and schedule
 - **Deep research:** ask "Do deep research on …". You get a report built from many web pages, with sources. Any answer that uses the web shows sources like [1] [2] and a Sources list.
@@ -58,12 +65,14 @@ The Assistant also remembers lasting facts about you on its own, checks changing
 ## 7. Phone assistant, actions and widgets
 Ask the Assistant to set an alarm or a timer, turn the flashlight on or off, play or skip music, check the battery, add a calendar event, write an SMS or email, call someone by name ("call Mom"), or open maps, navigation or an app. Alarm, timer, flashlight and battery happen right away. For calls, SMS and email the phone's own app opens with everything filled in, and you confirm there. Nothing is sent by itself. If the phone has no clock app, OmniTor rings the alarm itself.
 
+**Phone control:** turn on **OmniTor keep-alive and phone control** in the phone's Accessibility settings, then ask for example "open YouTube and search for lo-fi music". The Assistant reads the screen, taps, types and scrolls. It asks you before anything that sends, pays, deletes, installs or calls, and it never types passwords.
+
 **Make OmniTor your phone's assistant:** Settings → Phone assistant → Open, then pick OmniTor under Digital assistant app. A long press on the power button then starts talking to OmniTor. You can also add the **OmniTor** tile to quick settings, long-press the app icon for shortcuts, use **Share → OmniTor** in any app, or select text and tap **Ask OmniTor**.
 
 Add the **OmniTor widget** to your home screen (long-press the home screen → Widgets). Its buttons **Ask, Talk, Photo, Video** and **File** go straight into the Assistant. The small **OmniTor Talk** widget is a 1×1 button that starts talking.
 
 ## 8. Dashboard
-The **Dashboard** tab shows today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left and when it resets) and the latest requests. The full web dashboard with all 390+ providers is one tap away.
+The **Dashboard** tab shows today's answers by the hour and your AIs in merge order with how much each has used. **Details** has today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left and when it resets) and the latest requests. The full web dashboard with all 390+ providers is one tap away.
 
 ## 9. Build on the phone
 On **Build**, tap **Install** on a target (Android, iOS, Windows, Linux, macOS, Media). Shared tools download only once. Then ask the Assistant to build.
@@ -76,6 +85,7 @@ Attach a photo or video in the Assistant (📎) and say what you want:
 - "Enhance this photo" · "Make it look like an old photo" · "Turn it into a cartoon" (uses your AI account)
 - "Make this photo dance" · "Bring this photo to life" (photo → video; connect Grok, Kie, fal, Replicate, Runway or MiniMax first)
 - "Get a sharp photo from this video" (video → photo)
+- "Make a picture of …" or "Make a video of …" (uses your strongest connected AI; add "with several AIs" to get two or three versions and keep the best)
 
 Results appear in the chat with **Open** and **Share**, and are saved in Pictures/OmniTor and Movies/OmniTor.
 
@@ -100,7 +110,7 @@ Rooted phone? **Settings → Root** keeps the server alive no matter what and ca
 OmniTor checks for new versions by itself. **Settings → Check for updates** also updates the engine (OmniRoute) when the new release needs no new parts. If the new engine does not start, the app goes back to the old one by itself.
 
 ## 15. Language and look
-**Settings → Language** switches the app and the Assistant to Hindi. **Appearance** has 4 themes and light/dark.
+**Settings → Language** switches the app and the Assistant to Hindi. **Look** (at the top of Settings) has 5 colours (Indigo, Blue, Gold, Coral, Teal) and System, Light or Dark. OmniTor works on phones and tablets, in portrait and landscape.
 
 ## Trouble?
 **Settings → Help → Server log → Share**, then open an [issue](https://github.com/1tordroid/OmniTor-Releases/issues).

@@ -19,21 +19,21 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 </p>
 
 <p align="center">
-  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.5 Home">
-  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.5 Dashboard">
-  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.5 Build">
-  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.5 Settings">
-  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.5 Chat">
-  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.5 answer with bold headings">
-  <img src="screenshots/omnitor-v2-two-ais.webp" width="200" alt="2.0.5 Two AIs talk: Gemini and ChatGPT take turns">
-  <img src="screenshots/omnitor-v2-search.webp" width="200" alt="2.0.5 Search everything">
-  <img src="screenshots/omnitor-v2-connect.webp" width="200" alt="2.0.5 Connect an AI: sign in with the account you already have">
-  <img src="screenshots/omnitor-v2-rescued.webp" width="200" alt="2.0.5 Rescued files: a repaired photo and video">
+  <img src="screenshots/omnitor-v2-home.webp" width="200" alt="2.0.6 Home">
+  <img src="screenshots/omnitor-v2-dashboard.webp" width="200" alt="2.0.6 Dashboard">
+  <img src="screenshots/omnitor-v2-build.webp" width="200" alt="2.0.6 Build">
+  <img src="screenshots/omnitor-v2-settings.webp" width="200" alt="2.0.6 Settings">
+  <img src="screenshots/omnitor-v2-chat.webp" width="200" alt="2.0.6 Chat">
+  <img src="screenshots/omnitor-v2-chat-answer.webp" width="200" alt="2.0.6 answer with bold headings">
+  <img src="screenshots/omnitor-v2-two-ais.webp" width="200" alt="2.0.6 Two AIs talk: Gemini and ChatGPT take turns">
+  <img src="screenshots/omnitor-v2-search.webp" width="200" alt="2.0.6 Search everything">
+  <img src="screenshots/omnitor-v2-connect.webp" width="200" alt="2.0.6 Connect an AI: sign in with the account you already have">
+  <img src="screenshots/omnitor-v2-rescued.webp" width="200" alt="2.0.6 Rescued files: a repaired photo and video">
 </p>
 
-## 2.0: a new look (2.0.5 is the stable release)
+## 2.0: a new look (2.0.6 is the stable release)
 
-The screens above are OmniTor 2.0 on a phone (the same in 2.0.5) (Coral colour, dark mode). Indigo is the default; Blue, Gold, Coral and Teal are in Settings → Look, each in light and dark. Below: the offline features that are withdrawn for now, and the design 2.0.0 follows.
+The screens above are OmniTor 2.0 on a phone (the same in 2.0.6) (Coral colour, dark mode). Indigo is the default; Blue, Gold, Coral and Teal are in Settings → Look, each in light and dark. Below: the offline features that are withdrawn for now, and the design 2.0.0 follows.
 
 **Withdrawn for now, coming back** (Settings → OmniTor AI → Details): offline uncensored chat with 10 models, offline video, offline photo, offline AI photo to video and offline build tools. Built, then taken out in 1.16.0 because it ran only on the phone's processor and was too slow.
 
@@ -46,13 +46,13 @@ The screens above are OmniTor 2.0 on a phone (the same in 2.0.5) (Coral colour, 
 **The design**
 
 <p align="center">
-  <img src="screenshots/omnitor-v2-design-home.webp" width="200" alt="2.0.5 design: Home">
-  <img src="screenshots/omnitor-v2-design-assistant.webp" width="200" alt="2.0.5 design: Chat">
-  <img src="screenshots/omnitor-v2-design-dashboard.webp" width="200" alt="2.0.5 design: Dashboard">
-  <img src="screenshots/omnitor-v2-design-build.webp" width="200" alt="2.0.5 design: Build">
-  <img src="screenshots/omnitor-v2-design-settings.webp" width="200" alt="2.0.5 design: Settings">
-  <img src="screenshots/omnitor-v2-design-call-bubble.webp" width="200" alt="2.0.5 design: call bubble over another app">
-  <img src="screenshots/omnitor-v2-design-search.webp" width="200" alt="2.0.5 design: search everything">
+  <img src="screenshots/omnitor-v2-design-home.webp" width="200" alt="2.0.6 design: Home">
+  <img src="screenshots/omnitor-v2-design-assistant.webp" width="200" alt="2.0.6 design: Chat">
+  <img src="screenshots/omnitor-v2-design-dashboard.webp" width="200" alt="2.0.6 design: Dashboard">
+  <img src="screenshots/omnitor-v2-design-build.webp" width="200" alt="2.0.6 design: Build">
+  <img src="screenshots/omnitor-v2-design-settings.webp" width="200" alt="2.0.6 design: Settings">
+  <img src="screenshots/omnitor-v2-design-call-bubble.webp" width="200" alt="2.0.6 design: call bubble over another app">
+  <img src="screenshots/omnitor-v2-design-search.webp" width="200" alt="2.0.6 design: search everything">
 </p>
 
 ## Only in OmniTor
@@ -73,7 +73,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 ## What it does
 
 - **One AI gateway on your phone.** A full OmniRoute server runs on the phone at `http://127.0.0.1:20128/v1`. Any app that speaks the OpenAI API can use it. No PC, no cloud, no monthly fee.
-- **Connect any AI your way.** Sign in with the account you already pay for, or paste an API key. Your password goes only to the AI company. Keys stay encrypted on the phone.
+- **Connect any AI your way.** Sign in with the account you already pay for, or paste an API key. Your password goes only to the AI company. Keys stay on the phone.
 - **Sign in with your website account, no API key.** Free plans work. ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe: on the Dashboard, tap **Connect**, then **Or sign in with your website account**. The site's own Google, Microsoft and Apple buttons work there. Several accounts of each join Merge all.
 - **Merge all AIs and accounts.** One model name, `omnitor`, for all of them. Several accounts of the same AI work too (for example 3 Claude and 2 Gemini), each with its own place. Pin them as 1, 2, 3 in any order; at 99% quota the next one takes over mid-task and gets a summary of the chat, so the work carries on.
 - **An Assistant that does things.** It always uses Merge all, so a long job keeps going when one account runs out. Talk (in-app voice typing with a live bar, no Google popup) or type in English, Hindi or Hinglish, in any mix. It starts the server, merges and tests your AIs, signs into sites with your saved logins, downloads files and videos, reads your GitHub repos, installs plugins and runs real coding jobs. MCP connectors are supported. It remembers lasting facts about you, checks news, prices and versions on the web before answering, and keeps a checklist for multi-step jobs.

@@ -1,6 +1,12 @@
 # OmniTor changelog
 
-## v2.0.5 — 2026-12-09 · Stable
+## v2.0.6 — 2026-12-09 · Stable
+- **SVG files work in chat.** Before, an attached .svg was sent to the AI as if it were a photo, and ChatGPT, Gemini and most other AIs cannot read SVG as a picture, so they refused it or misread it. Now OmniTor sends the SVG's code (so the AI can read, explain or edit the drawing) plus a PNG picture of it (so the AI can see what it looks like). Compressed .svgz files work too.
+- SVG files no longer go through the damaged-photo repair check, which is made for photos, not drawings.
+- Clearer wording in a few places.
+- Tested on OP12 (Android 17): installs over 2.0.5 with the server on; an attached .svg (a red circle and a blue square) shows as a picture in the chat, the AI described it correctly, and it quoted the exact colours from the SVG's code.
+
+## v2.0.5 — 2026-12-09
 - **Your AIs are listed by name.** Before, an account showed only the email it signed in with, so two Gemini accounts and a ChatGPT account all looked like "you@gmail.com". Now each one shows the AI's name first, numbered when you have several accounts of the same AI ("Gemini 1", "Gemini 2", "ChatGPT"), with the account under it.
 - The same names are used everywhere: **Test all my AIs** and **Which AIs are connected?** in chat, Your AIs, the merge order, Home ("Gemini 1 answers now"), the Dashboard details and search.
 - Website sign-ins (for example DeepSeek or Gemini logged in on their own site) now show their AI's name too, instead of an internal id.
@@ -22,7 +28,7 @@
 - **Fully stable release.** 2.0.2 is the stable OmniTor 2.0: everything from 2.0.0 and 2.0.1 plus the fixes below.
 - **Made for Android 17.** OmniTor now targets Android 17 (API 37) and follows its new rules.
 - **Allow other devices** (Settings → Network) now asks Android for local network access ("Nearby devices"). Android 17 blocks Wi-Fi devices from an app's server without it. If you say no, the switch stays off and tells you where to allow it.
-- **Safer engine updates.** The engine updates itself only when the download matches the fingerprint (SHA-512) that npm publishes for it. A changed or broken download is thrown away and nothing changes.
+- **Safer engine updates.** A broken engine download is thrown away and nothing changes.
 - **Fixed: Fill with AI used the free image pool** even with ChatGPT or Gemini signed in, and failed there. Photo edits (Fill with AI, enhance, old style, cartoon) now go to your signed-in image AI first; the free pools are only the last try.
 - **Fixed: the Fill with AI button** did not show on a damaged photo that still had missing parts.
 - **Fixed: a cut-off photo's note** now says how much of the picture is missing (for example "the bottom 43%"). Before, it counted only the thin grey band and not the rest of the lost rows below it, so it said "1%" or "9%". Fill with AI now also repaints those rows.

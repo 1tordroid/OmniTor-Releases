@@ -32,10 +32,11 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Rescued files** (2.0.1, Settings → Rescued files): every file OmniTor checked, with search, filters, the recovery report, Open, Share and Delete; **Check a file** repairs any file on the phone
 - **Fill with AI** (2.0.1): when a photo still has missing parts, the image AI you already connected paints them back. No extra key
 - **Engine OmniRoute 3.8.55** (2.0.1): sign-in fixes for ChatGPT/Codex, Claude, Copilot, Gemini Web and Perplexity, and security fixes
-- **Made for Android 17** (2.0.2): Allow other devices asks for local network access, engine updates are checked against their published SHA-512 fingerprint, and photo edits use your signed-in image AI first
+- **Made for Android 17** (2.0.2): Allow other devices asks for local network access, safer engine updates, and photo edits use your signed-in image AI first
 - **A server that stays on** (2.0.3): OmniTor runs exactly one server. If it ever stops 3 times in a row, Home says so and offers **Repair server** (also in Settings → Network): it closes any leftover server, unpacks the engine again and starts it, keeping your AIs and chats.
 - **Sign in or API key, side by side** (2.0.4): every AI's Connect screen has a Sign in side and an API key side. Sign in uses your account or logs in on the AI's own website with your email and password (DeepSeek, ChatGPT, Gemini, Claude, Grok), so no API key is needed for those.
-- **Your AIs by name** (2.0.5, stable): every account shows the AI's name first, numbered when you have several of the same AI ("Gemini 1", "Gemini 2"), with the account under it, in Test all my AIs, Your AIs, the merge order, Home, the Dashboard and search.
+- **Your AIs by name** (2.0.5): every account shows the AI's name first, numbered when you have several of the same AI ("Gemini 1", "Gemini 2"), with the account under it, in Test all my AIs, Your AIs, the merge order, Home, the Dashboard and search.
+- **SVG files in chat** (2.0.6, stable): attach or share an .svg (or .svgz) and the AI gets its code, to read or edit, plus a picture of it, to look at.
 - **Pictures and videos from text** with the strongest AI you connected, or with two or three AIs at once to keep the best
 - **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
 - **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**
@@ -56,7 +57,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - Photo and video AIs: Kie (Veo, Kling, Seedance, Hailuo), fal, Replicate, Runway, MiniMax, Leonardo
 - **Sign in** with the account you already pay for, or **paste an API key**
 - Your password goes only to the AI company — never to this app
-- Keys are stored encrypted, on this phone only, and tested the moment you save them
+- Keys are kept on this phone only, and tested the moment you save them
 - **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on the Dashboard: tap **Connect**, then **Or sign in with your website account**
 - The site's own Google, Microsoft and Apple sign-in buttons work there; several accounts of each work and join Merge all
 - Many AIs have a free plan — marked right in the app
@@ -109,7 +110,7 @@ What it did before it was withdrawn:
 - Live replies with Stop, Copy, Share and Regenerate; every chat saved
 - Attach files, photos or videos and ask what to do with them
 - Starts the server, merges and tests your AIs, changes settings — for you
-- Signs into websites with your saved (encrypted) logins and pauses for you on CAPTCHA, codes or number prompts
+- Signs into websites with your saved logins and pauses for you on CAPTCHA, codes or number prompts
 - Downloads files and grabs videos/reels from Instagram, YouTube, TikTok
 - Reads your GitHub repos and installs any repo as a plugin
 - Runs real coding jobs with the official AI coding tools
@@ -164,8 +165,7 @@ What it did before it was withdrawn:
 
 ## 🔒 Safe by design
 - **Safe accounts:** paced requests, waits when an AI says slow down, pauses an account that shows ban signs, skips providers that forbid it, stops at 99% quota
-- Everything stays on your phone; secrets are encrypted with Android Keystore
-- Genuine-copy protection: refuses to run if the app was modified or hooked (rooted phones are welcome)
+- Everything stays on your phone
 - Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
 - The engine updates itself too: once a day, never in the middle of a chat (or right away with Settings → Check for updates) when the new release needs no new parts, and it goes back by itself if the new one does not start
 

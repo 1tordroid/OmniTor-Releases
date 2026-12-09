@@ -33,7 +33,8 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Fill with AI** (2.0.1): when a photo still has missing parts, the image AI you already connected paints them back. No extra key
 - **Engine OmniRoute 3.8.55** (2.0.1): sign-in fixes for ChatGPT/Codex, Claude, Copilot, Gemini Web and Perplexity, and security fixes
 - **Made for Android 17** (2.0.2): Allow other devices asks for local network access, engine updates are checked against their published SHA-512 fingerprint, and photo edits use your signed-in image AI first
-- **A server that stays on** (2.0.3, stable): OmniTor runs exactly one server. If it ever stops 3 times in a row, Home says so and offers **Repair server** (also in Settings → Network): it closes any leftover server, unpacks the engine again and starts it, keeping your AIs and chats.
+- **A server that stays on** (2.0.3): OmniTor runs exactly one server. If it ever stops 3 times in a row, Home says so and offers **Repair server** (also in Settings → Network): it closes any leftover server, unpacks the engine again and starts it, keeping your AIs and chats.
+- **Sign in or API key, side by side** (2.0.4, stable): every AI's Connect screen has a Sign in side and an API key side. Sign in uses your account or logs in on the AI's own website with your email and password (DeepSeek, ChatGPT, Gemini, Claude, Grok), so no API key is needed for those.
 - **Pictures and videos from text** with the strongest AI you connected, or with two or three AIs at once to keep the best
 - **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
 - **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**

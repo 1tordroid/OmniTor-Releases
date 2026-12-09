@@ -1,6 +1,12 @@
 # OmniTor changelog
 
-## v2.0.3 — 2026-12-08 · Stable
+## v2.0.4 — 2026-12-09 · Stable
+- **Connect screen: Sign in and API key side by side.** Every AI's Connect screen now has two sides: **Sign in** and **API key**. Sign in uses your account, or logs in on the AI's own website with your email and password. Before, DeepSeek's Connect screen showed only the API key, and its website login was hidden lower on the Dashboard.
+- DeepSeek now opens on **Sign in** (log in on chat.deepseek.com with your email and password; no API key needed). ChatGPT, Gemini, Claude and Grok keep their account sign-in and also offer **Or log in on the website (email and password)**.
+- AIs that only work with an API key (for example NVIDIA, Groq, Cerebras, OpenRouter, Chutes, Mistral) show the API key side only: their services have no account login that the engine can use.
+- Tested on OP12 (Android 17): installs over 2.0.3 with the server on; DeepSeek's Connect screen shows Sign in and API key side by side; Sign in opens DeepSeek's own login page (email or phone and password, Google, Apple) inside OmniTor; the API key side still works.
+
+## v2.0.3 — 2026-12-08
 - **Fixed: "Server stopped unexpectedly" again and again.** On some phones, mostly when OmniTor has no root access, OmniTor could start its server twice. The first one kept running, the second could not get the port and stopped, and OmniTor kept restarting it, so Home said "Server stopped unexpectedly", the Dashboard waited for the server and no AI showed as connected. Now OmniTor runs exactly one server, closes any leftover one before it starts, and a server stop always really ends it.
 - **New: a fail-safe for the server.** If the server stops 3 times in a row, OmniTor stops trying, says so on Home and in its notification, and offers **Repair server**. If another app on the phone is using OmniTor's server port, OmniTor says that too, instead of moving your data aside.
 - **New: Repair server** (Home, the server pill's menu and Settings → Network). It closes any leftover server, unpacks the engine again from the app and starts it. Your AIs, sign-ins and chats stay. It fixes a stuck server in the app, without waiting for an update.

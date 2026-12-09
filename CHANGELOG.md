@@ -1,6 +1,12 @@
 # OmniTor changelog
 
-## v2.0.4 — 2026-12-09 · Stable
+## v2.0.5 — 2026-12-09 · Stable
+- **Your AIs are listed by name.** Before, an account showed only the email it signed in with, so two Gemini accounts and a ChatGPT account all looked like "you@gmail.com". Now each one shows the AI's name first, numbered when you have several accounts of the same AI ("Gemini 1", "Gemini 2", "ChatGPT"), with the account under it.
+- The same names are used everywhere: **Test all my AIs** and **Which AIs are connected?** in chat, Your AIs, the merge order, Home ("Gemini 1 answers now"), the Dashboard details and search.
+- Website sign-ins (for example DeepSeek or Gemini logged in on their own site) now show their AI's name too, instead of an internal id.
+- Tested on OP12 (Android 17): installs over 2.0.4 with the server on; "Test all my AIs" answers "Gemini · (your account): working" and "ChatGPT · (your account): working"; Your AIs and the merge order show ChatGPT and Gemini by name, with the account under each.
+
+## v2.0.4 — 2026-12-09
 - **Connect screen: Sign in and API key side by side.** Every AI's Connect screen now has two sides: **Sign in** and **API key**. Sign in uses your account, or logs in on the AI's own website with your email and password. Before, DeepSeek's Connect screen showed only the API key, and its website login was hidden lower on the Dashboard.
 - DeepSeek now opens on **Sign in** (log in on chat.deepseek.com with your email and password; no API key needed). ChatGPT, Gemini, Claude and Grok keep their account sign-in and also offer **Or log in on the website (email and password)**.
 - AIs that only work with an API key (for example NVIDIA, Groq, Cerebras, OpenRouter, Chutes, Mistral) show the API key side only: their services have no account login that the engine can use.

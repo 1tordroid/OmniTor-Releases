@@ -1,6 +1,12 @@
 # OmniTor changelog
 
-## v2.0.7 — 2026-12-10 · Stable
+## v2.0.8 — 2026-12-10 · Stable
+- **A more finished look.** Dark mode is now a warm charcoal instead of a cold grey-black, in every theme. Text and button labels are tidier, and the chosen option in Settings choices stands out clearly.
+- **A nicer chat box.** The message box is one rounded card with + on the left and a smaller Send / Speak button inside it. AI replies have more space between lines, so they are easier to read.
+- **Videos from your photos.** ChatGPT and Gemini sign-ins can only chat and make pictures outside their own apps. To turn a photo into a moving video (dancing, walking, talking), sign in with Grok: Dashboard → Connect → Grok. OmniTor now says this clearly when no video AI is connected, instead of only making a simple zoom.
+- Tested on OP12 (Android 17): installs over 2.0.7 with the server on; the warm dark look, the one-card message box and a chat reply all work. Video with a Grok sign-in has not been tested yet.
+
+## v2.0.7 — 2026-12-10
 - **A picked photo or file waits for you.** Before, choosing a photo or file sent it at once with a ready-made question. Now it waits above the message box with a small preview: type or say what you want, then tap Send. Tap X to take it away. Sharing a file to OmniTor from another app works the same way. (In a voice call, a photo you take is still asked about right away.)
 - **Cleaner messages.** Your message shows only what you wrote, with the photo above it; the file's folder and details are no longer printed in the chat.
 - Tested on OP12 (Android 17): installs over 2.0.6 with the server on; a picked photo waited above the message box with Remove and Send, nothing was sent until Send, the message showed only the typed words under the photo, and the AI answered about the photo correctly.

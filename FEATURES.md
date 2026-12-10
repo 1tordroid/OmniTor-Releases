@@ -36,7 +36,8 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **A server that stays on** (2.0.3): OmniTor runs exactly one server. If it ever stops 3 times in a row, Home says so and offers **Repair server** (also in Settings → Network): it closes any leftover server, unpacks the engine again and starts it, keeping your AIs and chats.
 - **Sign in or API key, side by side** (2.0.4): every AI's Connect screen has a Sign in side and an API key side. Sign in uses your account or logs in on the AI's own website with your email and password (DeepSeek, ChatGPT, Gemini, Claude, Grok), so no API key is needed for those.
 - **Your AIs by name** (2.0.5): every account shows the AI's name first, numbered when you have several of the same AI ("Gemini 1", "Gemini 2"), with the account under it, in Test all my AIs, Your AIs, the merge order, Home, the Dashboard and search.
-- **SVG files in chat** (2.0.6, stable): attach or share an .svg (or .svgz) and the AI gets its code, to read or edit, plus a picture of it, to look at.
+- **SVG files in chat** (2.0.6): attach or share an .svg (or .svgz) and the AI gets its code, to read or edit, plus a picture of it, to look at.
+- **Files wait for your words** (2.0.7, stable): a picked or shared photo or file waits above the message box with a preview; type or say what you want and tap Send. Your message shows only your words.
 - **Pictures and videos from text** with the strongest AI you connected, or with two or three AIs at once to keep the best
 - **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
 - **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**

@@ -1,6 +1,11 @@
 # OmniTor changelog
 
-## v2.0.6 — 2026-12-09 · Stable
+## v2.0.7 — 2026-12-10 · Stable
+- **A picked photo or file waits for you.** Before, choosing a photo or file sent it at once with a ready-made question. Now it waits above the message box with a small preview: type or say what you want, then tap Send. Tap X to take it away. Sharing a file to OmniTor from another app works the same way. (In a voice call, a photo you take is still asked about right away.)
+- **Cleaner messages.** Your message shows only what you wrote, with the photo above it; the file's folder and details are no longer printed in the chat.
+- Tested on OP12 (Android 17): installs over 2.0.6 with the server on; a picked photo waited above the message box with Remove and Send, nothing was sent until Send, the message showed only the typed words under the photo, and the AI answered about the photo correctly.
+
+## v2.0.6 — 2026-12-09
 - **SVG files work in chat.** Before, an attached .svg was sent to the AI as if it were a photo, and ChatGPT, Gemini and most other AIs cannot read SVG as a picture, so they refused it or misread it. Now OmniTor sends the SVG's code (so the AI can read, explain or edit the drawing) plus a PNG picture of it (so the AI can see what it looks like). Compressed .svgz files work too.
 - SVG files no longer go through the damaged-photo repair check, which is made for photos, not drawings.
 - Clearer wording in a few places.

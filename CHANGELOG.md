@@ -1,6 +1,10 @@
 # OmniTor changelog
 
-## v2.0.8 — 2026-12-10 · Stable
+## v2.0.9 — 2026-12-11 · Stable
+- **Videos with any AI app you have.** Ask for a video ("make my friend dance") and the Assistant can send your photo and a ready-written prompt straight to Gemini, ChatGPT, Sora, Grok or Meta AI, whichever is on your phone. You tap Create there, and it uses your own plan in that app. The prompt is also copied, in case an app leaves its box empty.
+- Tested on OP12 (Android 17): asked in chat for a dancing video of a photo; ChatGPT opened with the photo and a ready prompt.
+
+## v2.0.8 — 2026-12-10
 - **A more finished look.** Dark mode is now a warm charcoal instead of a cold grey-black, in every theme. Text and button labels are tidier, and the chosen option in Settings choices stands out clearly.
 - **A nicer chat box.** The message box is one rounded card with + on the left and a smaller Send / Speak button inside it. AI replies have more space between lines, so they are easier to read.
 - **Videos from your photos.** ChatGPT and Gemini sign-ins can only chat and make pictures outside their own apps. To turn a photo into a moving video (dancing, walking, talking), sign in with Grok: Dashboard → Connect → Grok. OmniTor now says this clearly when no video AI is connected, instead of only making a simple zoom.

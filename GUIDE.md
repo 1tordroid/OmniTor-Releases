@@ -36,7 +36,7 @@ In any app that supports a custom OpenAI endpoint:
 To use it from your laptop on the same Wi-Fi, turn on **Settings → Network → Allow other devices** and restart the server.
 
 ## 5. Talk to the Assistant
-Pick a personality at the top (Tor, Nova, Mira, Rex, Zen) and type or tap the mic. The mic opens a voice bar inside the chat that shows your words as you speak; tap ✓ to keep them or X to cancel. Try:
+Pick a personality at the top (Tor, Nova, Mira, Rex, Zen or Dost) and type or tap the mic. The mic opens a voice bar inside the chat that shows your words as you speak; tap ✓ to keep them or X to cancel. Try:
 - "Merge all my AIs" · "Which AIs are connected?" · "Test all my AIs"
 - "Save my login for example.com" then "Log me in to example.com". If a CAPTCHA, a code or a "tap the number" prompt shows up, the app pauses and asks you.
 - "Download this video: <link>" · "What is this link?"

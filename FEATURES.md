@@ -3,7 +3,7 @@
 **The first all-in-one AI app for Android.** Official OmniTor, an OmniRoute client fork, turns your phone into a private AI gateway:
 connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work. (The uncensored offline AI on the phone is withdrawn for now and coming back; see below.)
 
-## ⭐ Only in OmniTor
+## Only in OmniTor
 
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
 
@@ -18,7 +18,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
 - **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
-## 🆕 New in 2.0
+## New in 2.0
 - **A new look:** calm, clean screens in Indigo by default, with Blue, Gold, Coral and Teal in Settings → Look, light and dark
 - **Home** shows how much of your AI limit is used and who takes over next, the job that is running and quick actions. The server is a small pill: copy the address, start or stop
 - **Dashboard** shows today's answers by the hour and your AIs in merge order. Connect, the website sign-in and "Change the order" are here now
@@ -39,34 +39,34 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **SVG files in chat** (2.0.6): attach or share an .svg (or .svgz) and the AI gets its code, to read or edit, plus a picture of it, to look at.
 - **Files wait for your words** (2.0.7): a picked or shared photo or file waits above the message box with a preview; type or say what you want and tap Send. Your message shows only your words.
 - **A more finished look** (2.0.8): warm dark mode in every theme, tidier text and buttons, and one rounded message box with Send inside it.
-- **Videos with any AI app** (2.0.9, stable): the Assistant sends your photo and a ready prompt to Gemini, ChatGPT, Sora, Grok or Meta AI on your phone, using your own plan there.
+- **Videos with any AI app** (2.0.9, stable): the Assistant can hand your photo and a written prompt to the Gemini, ChatGPT, Sora, Grok or Meta AI app, if it is installed. You make the video there on your own plan.
 - **Pictures and videos from text** with the strongest AI you connected, or with two or three AIs at once to keep the best
 - **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
 - **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**
 - **Battery:** OmniTor no longer keeps the phone awake all the time, and root mode puts every setting back when you stop it
 - Any phone with Android 15 or newer (64-bit)
 
-## 🔌 OmniTor Gateway on your phone
+## OmniTor Gateway on your phone
 - Runs a full AI server on the phone (engine: OmniRoute) — no PC, no cloud, no monthly fee
 - One address for every AI app: `http://127.0.0.1:20128/v1` (OpenAI-compatible)
 - 390+ providers and their models in one place
 - Starts by itself, comes back after a restart, restarts itself if it ever stops
 - First start shows a progress bar with the percent done
 
-## 🔑 Connect any AI — your way
+## Connect any AI — your way
 - One-tap connect for Claude, ChatGPT, Gemini, Grok, GitHub Copilot, Cursor, NVIDIA NIM, Chutes,
   OpenRouter, Groq, DeepSeek, Mistral and Cerebras
 - Open and uncensored models: Venice, NanoGPT, Together AI, Hugging Face
 - Photo and video AIs: Kie (Veo, Kling, Seedance, Hailuo), fal, Replicate, Runway, MiniMax, Leonardo
 - **Sign in** with the account you already pay for, or **paste an API key**
 - Your password goes only to the AI company — never to this app
-- Keys are kept on this phone only, and tested the moment you save them
+- Keys are tested the moment you save them
 - **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on the Dashboard: tap **Connect**, then **Or sign in with your website account**
 - The site's own Google, Microsoft and Apple sign-in buttons work there; several accounts of each work and join Merge all
 - Many AIs have a free plan — marked right in the app
 - Quota & plans: see each account, its plan and how much is left
 
-## 🔀 Merge all AIs
+## Merge all AIs
 - One model name for all your AIs and accounts; at 99% quota the next one takes over automatically
 - **Several accounts of the same AI** (for example 3 Claude and 2 Gemini): each account gets its own place
 - Pick your order: pin accounts as 1, 2, 3… (same AI or different AIs, mixed as you like) and the rest run automatically
@@ -74,7 +74,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - A newly connected account joins the merge by itself; the Assistant and Builder always use the merge
 - Or share the load equally across all of them
 
-## 📱 OmniTor AI: your own AI on the phone (offline, uncensored) — withdrawn for now, coming back
+## OmniTor AI: your own AI on the phone (offline, uncensored) — withdrawn for now, coming back
 > **Withdrawn for now, coming back.**
 > - **What:** OmniTor AI on the phone (offline chat with Mini, Max, Pro, Ultra and the other uncensored models), offline video generation, uncensored offline photo generation, offline AI photo to video, and offline support for the build tools. The quick photo → video made on the phone (no AI) works now.
 > - **When:** withdrawn on 5 December 2026, in version 1.16.0.
@@ -95,7 +95,7 @@ What it did before it was withdrawn:
 - More uncensored choices: Gemma 3 12B and Gemma 3n (Google), Mistral Nemo 12B, DeepSeek R1 14B, Dolphin 3 8B and Llama 3.1 8B (Meta, Built with Llama)
 - Credits: Qwen3 (Alibaba, Apache-2.0) · uncensored by huihui-ai · GGUF by mradermacher · engine llama.cpp (MIT)
 
-## 🎬 Photos and videos
+## Photos and videos
 - Quick edits on the phone, no AI quota: compress, trim, resize, convert, GIF, extract audio, mute, speed, rotate, vintage, black & white, brighten, sharpen, reverse
 - AI with your own accounts: make pictures, enhance a photo, make it look old, turn it into a cartoon, upscale
 - **Photo → video on the phone:** a short video with a slow zoom, made on the phone with no AI quota
@@ -104,12 +104,12 @@ What it did before it was withdrawn:
 - Results show in the chat with Open and Share, saved in Pictures/OmniTor and Movies/OmniTor
 - ⚠ Heavy-task warning: a blinking triangle and one notification with Continue on mobile, Shift to cloud or Cancel
 
-## 🤖 Assistant that actually does things
+## Assistant that actually does things
 - **Voice typing inside the app:** a live bar shows your words as you speak, with no Google popup; ✓ keeps the text, X cancels. Mic and camera are asked only when first used
 - **Voice call:** tap the phone icon and talk. It answers out loud, then listens again; tap while it speaks to cut in. Uses the phone's own speech recognition and text-to-speech
 - Always uses Merge all, so a long job keeps running when one account runs out
 - Talk in simple words or by voice: English, Hindi or Hinglish, in any mix
-- Choose your Assistant's personality: Tor, Nova, Mira, Rex or Zen
+- Choose your Assistant's personality: Tor, Nova, Mira, Rex, Zen or Dost
 - Live replies with Stop, Copy, Share and Regenerate; every chat saved
 - Attach files, photos or videos and ask what to do with them
 - Starts the server, merges and tests your AIs, changes settings — for you
@@ -124,20 +124,20 @@ What it did before it was withdrawn:
 - Search in the chats list
 - **Full control** (optional): runs commands without asking, as root in Root mode. Wiping, flashing, module installs and recovery reboots always ask
 
-## 🔎 Research and compare
+## Research and compare
 - **Deep research:** a report with sources, built from many web pages
 - Answers that use the web cite sources [1] [2] with a Sources list
 - **Compare all my AIs:** the same question goes to each connected AI, answers side by side
 - **Two AIs talk:** a debate, review or brainstorm between two of your AIs, each named in the chat (for example AI 1 (Gemini) and AI 2 (ChatGPT))
 
-## ⏰ Scheduled tasks, phone actions and widget
+## Scheduled tasks, phone actions and widget
 - **Scheduled tasks:** for example "every day at 08:00 give me the news". They run in the background and arrive as a notification and a new chat
 - **Phone assistant:** long-press the power button to talk to OmniTor (Settings → Phone assistant); quick-settings tile; app-icon shortcuts; Share to OmniTor; Ask OmniTor on selected text
 - **Phone actions:** alarms and timers (OmniTor rings itself without a clock app), flashlight, music play/pause/next, battery and storage, calendar events, SMS, email and calls by contact name, maps and navigation, apps, Wi-Fi, Bluetooth and volume panels. Calls, SMS and email open for you to confirm
 - **Reads your calendar and town** for "what's on today" and "weather here", asking for the permission the first time
 - **Home-screen widgets:** Ask, Talk, Photo, Video and File, plus a 1×1 Talk button
 
-## 🛠️ Build apps on your phone
+## Build apps on your phone
 - One-tap toolchains: Android 🤖, iOS 📦, Windows 🪟, Linux 🐧, macOS 🍎, Media 🎬
 - Builds a signed Android APK right on the phone
 - **Coding languages** catalog, all newest versions, to run and build on the phone: Python (with uv), Kotlin and Java, C/C++ (clang, cmake), Bun, Deno, PHP, Ruby and Lua
@@ -147,66 +147,66 @@ What it did before it was withdrawn:
 - Smart downloads: shared tools are downloaded once; free-space check before installing
 - Tools stay updated automatically from their makers
 
-## 📊 Dashboard
+## Dashboard
 - **Dashboard tab:** today's answers by the hour, your AIs in merge order with % used, and Connect
 - Details: today's requests, success %, tokens and cost
 - Every account's live quota: 5-hour and weekly, % left and reset time
 - The latest requests
 - The complete OmniRoute dashboard (390+ providers) one tap away: providers, keys, usage, quota, limits, combos
 
-## ⚡ Power user
+## Power user
 - Root mode (Magisk / KernelSU, optional): the server is never killed, full-speed builds, silent installs
 - Performance mode: all CPU cores at full speed
 - Use your phone's AI from your laptop on the same Wi-Fi
 - Power-merge: offload heavy builds to a PC or cloud machine
 
-## 🎨 Made for everyone
+## Made for everyone
 - 5 colours (Indigo, Blue, Gold, Coral, Teal) + light / dark / system
 - Works on phones and tablets, in portrait and landscape
 - Full Hindi mode
 - Simple words everywhere, for any age
 
-## 🔒 Safe by design
+## Safe by design
 - **Safe accounts:** paced requests, waits when an AI says slow down, pauses an account that shows ban signs, skips providers that forbid it, stops at 99% quota
-- Everything stays on your phone
+- Your messages and the files you attach go to the AIs you connect. The Android app has no analytics or ads
 - Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
 - The engine updates itself too: once a day, never in the middle of a chat (or right away with Settings → Check for updates) when the new release needs no new parts, and it goes back by itself if the new one does not start
 
 ## How OmniTor compares
 
-OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own AI accounts, an uncensored phone model and an Assistant that does the work, together on one Android phone. As far as we know, no other app puts all of this in one place.
+OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own AI accounts and an Assistant that does the work, together on one Android phone. As far as we know, no other app puts all of this in one place.
 
 | | **OmniTor** | On-device chat apps<br><sub>e.g. PocketPal, AI Edge Gallery</sub> | AI company apps<br><sub>e.g. ChatGPT, Gemini</sub> | Gateways on a PC/server<br><sub>e.g. OmniRoute, LiteLLM</sub> |
 |---|:-:|:-:|:-:|:-:|
-| Runs on the phone, no PC | ✅ | ✅ | ✅ (cloud) | — |
-| Uses the AI accounts you already have | ✅ | — | one company | ✅ |
-| Sign in with your website account, no API key (free plans work) | ✅ | — | one company | partly |
-| 390+ AI providers in one place | ✅ | — | — | ✅ |
-| Merge all AIs, next one at 99% quota | ✅ | — | — | ✅ |
-| Several accounts of the same AI, each in your order | ✅ | — | — | ✅ |
-| Switch AI mid-task with a chat handoff | ✅ | — | — | ✅ |
-| One OpenAI-compatible address for every app | ✅ | — | — | ✅ |
-| Usage dashboard with each account's live quota | ✅ | — | partly | ✅ |
-| Voice call: talk and hear the answer | ✅ | — | ✅ | — |
-| Deep research with sources | ✅ | — | ✅ | — |
-| Compare your AIs side by side | ✅ | — | — | partly |
-| Two of your AIs talk to each other (debate, review) | ✅ | — | — | — |
-| Scheduled tasks | ✅ | — | ✅ | — |
-| Home-screen widget | ✅ | — | ✅ | — |
-| Be the phone's assistant (long-press power) | ✅ | — | ✅ | — |
-| Uncensored model on the phone, works offline | coming soon | ✅ | — | — |
-| Phone model as the last fallback in the merge | coming soon | — | — | — |
-| Assistant that acts: logins, downloads, repos, MCP | ✅ | — | partly | — |
-| Photo and video editing on the phone | ✅ | — | — | — |
-| Photo → video on the phone, no AI quota | ✅ | — | — | — |
-| AI photo → video with your own accounts | ✅ | — | own models only | API only |
-| Gateway engine updates itself, goes back if a new one fails | ✅ | — | — | you update it |
-| Builds apps on the phone (Android, Python, Go, Rust and more) | ✅ | — | — | — |
-| Account safety (paced requests, ban-sign pause) | ✅ | — | — | ✅ |
-| Free | ✅ | ✅ | free tier / paid | ✅ (self-hosted) |
+| Runs on the phone, no PC | Yes | Yes | Yes (cloud) | No |
+| Uses the AI accounts you already have | Yes | No | one company | Yes |
+| Sign in with your website account, no API key (free plans work) | Yes | No | one company | partly |
+| 390+ AI providers in one place | Yes | No | No | Yes |
+| Merge all AIs, next one at 99% quota | Yes | No | No | Yes |
+| Several accounts of the same AI, each in your order | Yes | No | No | Yes |
+| Switch AI mid-task with a chat handoff | Yes | No | No | Yes |
+| One OpenAI-compatible address for every app | Yes | No | No | Yes |
+| Usage dashboard with each account's live quota | Yes | No | partly | Yes |
+| Voice call: talk and hear the answer | Yes | No | Yes | No |
+| Deep research with sources | Yes | No | Yes | No |
+| Compare your AIs side by side | Yes | No | No | partly |
+| Two of your AIs talk to each other (debate, review) | Yes | No | No | No |
+| Scheduled tasks | Yes | No | Yes | No |
+| Home-screen widget | Yes | No | Yes | No |
+| Be the phone's assistant (long-press power) | Yes | No | Yes | No |
+| Uncensored model on the phone, works offline | coming soon | Yes | No | No |
+| Phone model as the last fallback in the merge | coming soon | No | No | No |
+| Assistant that acts: logins, downloads, repos, MCP | Yes | No | partly | No |
+| Photo and video editing on the phone | Yes | No | No | No |
+| Photo → video on the phone, no AI quota | Yes | No | No | No |
+| AI photo → video with your own accounts | Yes | No | own models only | API only |
+| Gateway engine updates itself, goes back if a new one fails | Yes | No | No | you update it |
+| Builds apps on the phone (Android, Python, Go, Rust and more) | Yes | No | No | No |
+| Account safety (paced requests, ban-sign pause) | Yes | No | No | Yes |
+| Free | Yes | Yes | free tier / paid | Yes (self-hosted) |
 
 <sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
 
-**Requirements:** Android 15 or newer, 64-bit. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on OP12 and OP15.
+**Requirements:** Android 15 or newer, 64-bit. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.0.9 on OP12; earlier versions also on OP15.
 
 **Download:** [omnitor.tordroid.com](https://omnitor.tordroid.com/) · **Made by** [Tordroid](https://github.com/1tordroid)

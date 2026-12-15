@@ -1,4 +1,4 @@
-# OmniTor — Features
+# OmniTor features
 
 **The first all-in-one AI app for Android.** Official OmniTor, an OmniRoute client fork, turns your phone into a private AI gateway:
 connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work. (The uncensored offline AI on the phone is withdrawn for now and coming back; see below.)
@@ -47,23 +47,23 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - Any phone with Android 15 or newer (64-bit)
 
 ## OmniTor Gateway on your phone
-- Runs a full AI server on the phone (engine: OmniRoute) — no PC, no cloud, no monthly fee
+- Runs a full AI server on the phone (engine: OmniRoute): no PC, no cloud, no monthly fee
 - One address for every AI app: `http://127.0.0.1:20128/v1` (OpenAI-compatible)
 - 390+ providers and their models in one place
 - Starts by itself, comes back after a restart, restarts itself if it ever stops
 - First start shows a progress bar with the percent done
 
-## Connect any AI — your way
+## Connect any AI, your way
 - One-tap connect for Claude, ChatGPT, Gemini, Grok, GitHub Copilot, Cursor, NVIDIA NIM, Chutes,
   OpenRouter, Groq, DeepSeek, Mistral and Cerebras
 - Open and uncensored models: Venice, NanoGPT, Together AI, Hugging Face
 - Photo and video AIs: Kie (Veo, Kling, Seedance, Hailuo), fal, Replicate, Runway, MiniMax, Leonardo
 - **Sign in** with the account you already pay for, or **paste an API key**
-- Your password goes only to the AI company — never to this app
+- Your password goes only to the AI company, never to this app
 - Keys are tested the moment you save them
 - **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on the Dashboard: tap **Connect**, then **Or sign in with your website account**
 - The site's own Google, Microsoft and Apple sign-in buttons work there; several accounts of each work and join Merge all
-- Many AIs have a free plan — marked right in the app
+- Many AIs have a free plan, marked right in the app
 - Quota & plans: see each account, its plan and how much is left
 
 ## Merge all AIs
@@ -74,7 +74,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - A newly connected account joins the merge by itself; the Assistant and Builder always use the merge
 - Or share the load equally across all of them
 
-## OmniTor AI: your own AI on the phone (offline, uncensored) — withdrawn for now, coming back
+## OmniTor AI: your own AI on the phone (offline, uncensored): withdrawn for now, coming back
 > **Withdrawn for now, coming back.**
 > - **What:** OmniTor AI on the phone (offline chat with Mini, Max, Pro, Ultra and the other uncensored models), offline video generation, uncensored offline photo generation, offline AI photo to video, and offline support for the build tools. The quick photo → video made on the phone (no AI) works now.
 > - **When:** withdrawn on 5 December 2026, in version 1.16.0.
@@ -112,12 +112,12 @@ What it did before it was withdrawn:
 - Choose your Assistant's personality: Tor, Nova, Mira, Rex, Zen or Dost
 - Live replies with Stop, Copy, Share and Regenerate; every chat saved
 - Attach files, photos or videos and ask what to do with them
-- Starts the server, merges and tests your AIs, changes settings — for you
+- Starts the server, merges and tests your AIs, changes settings for you
 - Signs into websites with your saved logins and pauses for you on CAPTCHA, codes or number prompts
 - Downloads files and grabs videos/reels from Instagram, YouTube, TikTok
 - Reads your GitHub repos and installs any repo as a plugin
 - Runs real coding jobs with the official AI coding tools
-- **MCP connectors** — plug in tools and services, like the big AI apps
+- **MCP connectors:** plug in tools and services, like the big AI apps
 - Permanent memory: tell it once, it remembers forever. It also remembers lasting facts about you on its own
 - Web search for anything, free. Changing facts (news, prices, versions) are checked on the web before it answers
 - Keeps a checklist for multi-step jobs

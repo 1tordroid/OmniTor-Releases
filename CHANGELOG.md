@@ -1,5 +1,24 @@
 # OmniTor changelog
 
+## v2.2.0 · 2026-12-20 · Stable
+### New
+- **Termux built into OmniTor.** OmniTor sets up Termux's tools inside the app by itself (about 35 MB): no Termux app to install, nothing to copy or allow. It keeps itself up to date in the background.
+- **Builds, coding AIs and media edits run where they fit best.** Node.js, Python, Kotlin and Java, FFmpeg and ImageMagick, the Android SDK, and the Claude Code, Codex and Gemini CLIs run in the built-in Termux; MinGW, Rust targets and .NET run in the built-in Linux. Each tool row shows which one it uses.
+- **Ubuntu 26.04.** The built-in Linux moves to Ubuntu 26.04 with your next tool install. Your projects and logins stay.
+- **Everything for building on one screen.** The Build tab now holds the build box, every tool with Install and Update, live progress with Pause and Cancel, and making pictures, videos and documents.
+- **See what changed.** The update screen lists what is new in the version you are about to install.
+- **Export or delete your data.** Settings has Export my chats and Delete all my data. The privacy notice now has a contact address.
+### Improved
+- Installs keep running when you leave the app, show a notification with progress, and continue after a restart.
+- An install that is waiting says so after two minutes instead of sitting at 0%.
+- Files you add to a chat are read more reliably.
+- Grey placeholder rows while your AIs and models load.
+- Buttons and options wrap instead of being cut off.
+### Fixed
+- Build tool installs that could stop at 0% or when you switched apps.
+- Many fixes across tool installs, updates and scheduled tasks.
+- Security and stability improvements.
+
 ## v2.1.1 · 2026-12-19 · Stable
 - **Fixed: Build tools would not install.** In 2.1.0, tapping Install started the download, then every tool went back to "Install". The Linux system is back on Ubuntu 24.04, where installs work; phones that got 2.1.0 are set up again automatically on the next install. Your projects stay.
 - **New: Termux support.** If you install Termux (F-Droid or GitHub) and allow OmniTor to run commands in it, builds and coding tools run there with its faster native tools. Build tools shows what is missing and the one-time setup line.

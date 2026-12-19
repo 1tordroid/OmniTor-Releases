@@ -19,25 +19,10 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 </p>
 
 <p align="center">
-  <img src="screenshots/omnitor-v209-home.webp" width="200" alt="OmniTor 2.0.9: Home">
-  <img src="screenshots/omnitor-v209-dashboard.webp" width="200" alt="OmniTor 2.0.9: Dashboard">
-  <img src="screenshots/omnitor-v209-build.webp" width="200" alt="OmniTor 2.0.9: Build">
-  <img src="screenshots/omnitor-v209-settings.webp" width="200" alt="OmniTor 2.0.9: Settings">
-  <img src="screenshots/omnitor-v209-chat.webp" width="200" alt="OmniTor 2.0.9: Chat">
-  <img src="screenshots/omnitor-v209-chat-answer.webp" width="200" alt="OmniTor 2.0.9: An answer in chat">
-  <img src="screenshots/omnitor-v209-search.webp" width="200" alt="OmniTor 2.0.9: Search everything">
-  <img src="screenshots/omnitor-v209-connect.webp" width="200" alt="OmniTor 2.0.9: Connect an AI">
-  <img src="screenshots/omnitor-v209-rescued.webp" width="200" alt="OmniTor 2.0.9: Rescued files: a repaired photo and video">
-</p>
-
-## Screenshots
-
-The screens above are OmniTor 2.0.9 on a phone (Coral colour, dark mode). Indigo is the default; Blue, Gold, Coral and Teal are in Settings, each in light and dark.
-
-**Withdrawn for now, coming back** (Settings → OmniTor AI → Details): offline uncensored chat with 10 models, offline video, offline photo, offline AI photo to video and offline build tools. Built, then taken out in 1.16.0 because it ran only on the phone's processor and was too slow.
-
-<p align="center">
-  <img src="screenshots/omnitor-v209-withdrawn-1.webp" width="200" alt="OmniTor 2.0.9: Phone AI, withdrawn for now">
+  <img src="screenshots/omnitor-v220-home.webp" width="200" alt="OmniTor 2.2.0: Home">
+  <img src="screenshots/omnitor-v220-build.webp" width="200" alt="OmniTor 2.2.0: Build">
+  <img src="screenshots/omnitor-v220-build-tools.webp" width="200" alt="OmniTor 2.2.0: Built-in Termux and build tools">
+  <img src="screenshots/omnitor-v220-ais.webp" width="200" alt="OmniTor 2.2.0: Your AIs">
 </p>
 
 ## Only in OmniTor

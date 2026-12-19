@@ -19,12 +19,11 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
 ## New in 2.0
-- **A new look:** calm, clean screens in Indigo by default, with Blue, Gold, Coral and Teal in Settings → Look, light and dark
-- **Home** shows how much of your AI limit is used and who takes over next, the job that is running and quick actions. The server is a small pill: copy the address, start or stop
+- **A new look:** calm, clean screens in Coral by default (Teal, Blue, Gold or your wallpaper colours in Settings). The server is a small pill: copy the address, start or stop
 - **Dashboard** shows today's answers by the hour and your AIs in merge order. Connect, the website sign-in and "Change the order" are here now
 - **Tablets and landscape:** the tabs move to a side rail and the screens stay centred instead of stretching
 - **Phone control:** the Assistant opens apps, reads the screen, taps, types and scrolls for you. It asks before anything that sends, pays, deletes or calls, and never types passwords
-- **Voice call bubble:** during a call a small bubble floats over other apps and shows what OmniTor is doing; tap to open, long-press to end
+- **Voice call in other apps:** a call keeps going while you use other apps; its notification shows what OmniTor is doing, with End call
 - **Search everything:** one box with filter chips finds chats, messages, settings, tools, AIs, tasks, memory and files
 - **Hindi, English and Hinglish** in any mix, typed or spoken. Settings → Assistant replies in: Auto, English, हिंदी or Hinglish
 - **Reads almost any file up to 50 MB:** PDF (scanned pages too), Word, Excel, PowerPoint, e-books, web pages, code, video, audio and zip. It also makes PDF, Word, Excel and PowerPoint files
@@ -44,7 +43,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Audio overview:** a two-voice spoken summary of a document, chat or topic, made on the phone with no AI quota
 - **Projects** (chats grouped with shared instructions), **Study mode**, **Translator**, your own **personas**, **chat import** from ChatGPT and Claude, a **preview** for web pages the AI writes, and replies that **finish in the background**
 - **Battery:** OmniTor no longer keeps the phone awake all the time, and root mode puts every setting back when you stop it
-- Any phone with Android 15 or newer (64-bit)
+- Any phone with Android 15 or newer, 64-bit (ARM64) only. There is no 32-bit version.
 
 ## OmniTor Gateway on your phone
 - Runs a full AI server on the phone (engine: OmniRoute): no PC, no cloud, no monthly fee
@@ -207,6 +206,6 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 <sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
 
-**Requirements:** Android 15 or newer, 64-bit. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.0.9 on OP12; earlier versions also on OP15.
+**Requirements:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.0.9 on OP12; earlier versions also on OP15.
 
 **Download:** [omnitor.tordroid.com](https://omnitor.tordroid.com/) · **Made by** [Tordroid](https://github.com/1tordroid)

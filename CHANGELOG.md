@@ -1,5 +1,18 @@
 # OmniTor changelog
 
+## v2.1.0 · 2026-12-19 · Stable
+- **A new look.** A fresh light design in coral, with a clean dark mode. Four tabs (Home, Chats, Build, AIs), one "Ask, or find anything" bar with voice and call buttons, rounded buttons and cards, and frosted glass behind the bottom bars. Settings is one tap away on every tab.
+- **Your AIs at a glance.** Each account shows its order number, whether it works and when it was last checked, its usage ("This session", "Weekly limit"), the model it uses, and which account is answering now. When an account fails, the exact error code and message show with a Sign in again button.
+- **Pick the model.** Choose Auto or a specific model in chat, and the model each account uses. OmniTor remembers your choice.
+- **More AIs.** Microsoft Copilot, Kimi, Amazon Q, Kiro, Qoder, Cline, Kilo Code, GitLab Duo, Meta Muse, RenderHour, Perplexity and Poe, each with sign-in and/or API key.
+- **AIs talk.** Pick 2 to 4 AIs or models for a debate or brainstorm in its own new chat.
+- **Build tab.** Write what you want, pick Android app, website, Windows, Linux or a command-line tool, and a new build chat starts. When a coding tool such as Claude Code or Codex is installed, it does the build. Installs can be paused, resumed or cancelled, and the Linux system is now Ubuntu 26.04.
+- **Better results.** OmniTor now prefers the strongest model of each AI, gives builds more steps, sends each request only the tools it needs, and uses your image AI for creative photo edits. New quick photo filters work offline once Media tools are installed.
+- **Honest video.** A photo goes to the Gemini, Grok, Sora, Meta AI or ChatGPT app to become a video, or OmniTor says plainly that no compatible AI is connected. No fake zoom videos.
+- **Smaller app.** About 144 MB instead of 174 MB. 64-bit (ARM64) phones with Android 15 or newer.
+- Hindi for all new text, more natural voices, privacy and terms inside the app, and many fixes.
+- Security and stability improvements.
+
 ## v2.0.9 · 2026-12-11 · Stable
 - **Videos with any AI app you have.** Ask for a video ("make my friend dance") and the Assistant can send your photo and a ready-written prompt straight to Gemini, ChatGPT, Sora, Grok or Meta AI, whichever is on your phone. You tap Create there, and it uses your own plan in that app. The prompt is also copied, in case an app leaves its box empty.
 - Tested on OP12 (Android 17): asked in chat for a dancing video of a photo; ChatGPT opened with the photo and a ready prompt.

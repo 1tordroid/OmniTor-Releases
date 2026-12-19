@@ -54,7 +54,7 @@ Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu
 
 The Assistant also remembers lasting facts about you on its own, checks changing facts (news, prices, versions) with a web search before answering, and keeps a checklist for jobs with several steps.
 
-**Voice call:** tap the phone icon and just talk. The Assistant answers out loud, then listens again. Tap while it speaks to cut in. It uses your phone's own speech recognition and voice. Leave OmniTor during a call and a small bubble floats over other apps and shows what it is doing: tap it to come back, long-press to end the call.
+**Voice call:** tap the phone icon and just talk. The Assistant answers out loud, then listens again. Tap while it speaks to cut in. It uses your phone's own speech recognition and voice. Leave OmniTor during a call and it keeps going; the notification shows what it is doing, with End call.
 
 ## 6. Research, compare and schedule
 - **Deep research:** ask "Do deep research on …". You get a report built from many web pages, with sources. Any answer that uses the web shows sources like [1] [2] and a Sources list.

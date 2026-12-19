@@ -1,5 +1,12 @@
 # OmniTor changelog
 
+## v2.1.1 · 2026-12-19 · Stable
+- **Fixed: Build tools would not install.** In 2.1.0, tapping Install started the download, then every tool went back to "Install". The Linux system is back on Ubuntu 24.04, where installs work; phones that got 2.1.0 are set up again automatically on the next install. Your projects stay.
+- **New: Termux support.** If you install Termux (F-Droid or GitHub) and allow OmniTor to run commands in it, builds and coding tools run there with its faster native tools. Build tools shows what is missing and the one-time setup line.
+- When an account is switched off without an error message, it now says so in plain words.
+- Clearer persona buttons for screen readers, and a visible Remove button for your own personas.
+- Security and stability improvements.
+
 ## v2.1.0 · 2026-12-19 · Stable
 - **A new look.** A fresh light design in coral, with a clean dark mode. Four tabs (Home, Chats, Build, AIs), one "Ask, or find anything" bar with voice and call buttons, rounded buttons and cards, and frosted glass behind the bottom bars. Settings is one tap away on every tab.
 - **Your AIs at a glance.** Each account shows its order number, whether it works and when it was last checked, its usage ("This session", "Weekly limit"), the model it uses, and which account is answering now. When an account fails, the exact error code and message show with a Sign in again button.

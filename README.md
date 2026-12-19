@@ -169,3 +169,7 @@ Made by [Tordroid](https://github.com/1tordroid) · Website: [omnitor.tordroid.c
 Gateway engine: [OmniRoute](https://github.com/cheaper-inference/omniroute) (MIT).
 
 © 1tordroid (Tordroid Universal Labs). Free to use.
+
+## License
+
+OmniTor by Tordroid. Copyright (c) 2025-2026 Tordroid. All rights reserved. See [LICENSE](LICENSE). Credit is required; modified or re-signed copies do not start.

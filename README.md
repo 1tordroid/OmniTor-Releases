@@ -157,6 +157,18 @@ Gateway engine: [OmniRoute](https://github.com/cheaper-inference/omniroute) (MIT
 
 © 1tordroid (Tordroid Universal Labs). Free to use.
 
+## More from Tordroid
+
+- [Docalto](https://docalto.tordroid.com/): offline PDF editor, scanner and converter
+- [Droid Stream](https://droidstream.tordroid.com/): media app for phones and tablets
+- [Droid Stream TV](https://droidstream.tordroid.com/tv/): media app for Android TV, Google TV and Fire TV
+- [CleanYourTV](https://cleanyourtv.tordroid.com/): clean home screen for Google TV
+- [Remote Mapper](https://tordroid.com/remote-mapper/): choose what a TV remote button opens
+- [Dialer Port](https://dialer.tordroid.com/): ColorOS dialer for OnePlus
+- [Tordroid Plus](https://tordroid.com/plus/): family drive app, invite only
+
+All apps: [tordroid.com](https://tordroid.com/)
+
 ## License
 
 OmniTor by Tordroid. Copyright (c) 2025-2026 Tordroid. All rights reserved. See [LICENSE](LICENSE). Credit is required; modified or re-signed copies do not start.

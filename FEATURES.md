@@ -206,6 +206,6 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 <sub>Based on what these apps publicly offer as of December 2026. Names are examples of each kind of app.</sub>
 
-**Requirements:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.0.9 on OP12; earlier versions also on OP15.
+**Requirements:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.2.1 on OP12; earlier versions also on OP15.
 
 **Download:** [omnitor.tordroid.com](https://omnitor.tordroid.com/) · **Made by** [Tordroid](https://github.com/1tordroid)

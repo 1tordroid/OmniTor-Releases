@@ -19,10 +19,10 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 </p>
 
 <p align="center">
-  <img src="screenshots/omnitor-v220-home.webp" width="200" alt="OmniTor 2.2.0: Home">
-  <img src="screenshots/omnitor-v220-build.webp" width="200" alt="OmniTor 2.2.0: Build">
-  <img src="screenshots/omnitor-v220-build-tools.webp" width="200" alt="OmniTor 2.2.0: Built-in Termux and build tools">
-  <img src="screenshots/omnitor-v220-ais.webp" width="200" alt="OmniTor 2.2.0: Your AIs">
+  <img src="screenshots/omnitor-v220-home.webp" width="200" alt="OmniTor: Home">
+  <img src="screenshots/omnitor-v221-build.webp" width="200" alt="OmniTor 2.2.1: Build">
+  <img src="screenshots/omnitor-v221-build-tools.webp" width="200" alt="OmniTor 2.2.1: Built-in Termux and build tools">
+  <img src="screenshots/omnitor-v220-ais.webp" width="200" alt="OmniTor: Your AIs">
 </p>
 
 ## Only in OmniTor
@@ -134,7 +134,7 @@ Works on phones and tablets, in portrait and landscape.
 
 Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates over the top.
 
-**Needs:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.0.9 on OP12; earlier versions also on OP15.
+**Needs:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.2.1 on OP12; earlier versions also on OP15.
 
 New to it? Read the [Guide](GUIDE.md).
 

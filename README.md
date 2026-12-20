@@ -19,10 +19,11 @@ Official OmniTor, an OmniRoute client fork for Android: one OpenAI-compatible ad
 </p>
 
 <p align="center">
-  <img src="screenshots/omnitor-v221-home.webp" width="200" alt="OmniTor 2.2.1: Home">
-  <img src="screenshots/omnitor-v221-build.webp" width="200" alt="OmniTor 2.2.1: Build">
-  <img src="screenshots/omnitor-v221-build-tools.webp" width="200" alt="OmniTor 2.2.1: Built-in Termux and build tools">
-  <img src="screenshots/omnitor-v221-ais.webp" width="200" alt="OmniTor 2.2.1: Your AIs">
+  <img src="screenshots/omnitor-v222-home.webp" width="200" alt="OmniTor 2.2.2: Home">
+  <img src="screenshots/omnitor-v222-build.webp" width="200" alt="OmniTor 2.2.2: Build">
+  <img src="screenshots/omnitor-v222-build-tools.webp" width="200" alt="OmniTor 2.2.2: Built-in Termux and build tools">
+  <img src="screenshots/omnitor-v222-game.webp" width="200" alt="Tiny Driver, the game OmniTor built from one typed line">
+  <img src="screenshots/omnitor-v222-ais.webp" width="200" alt="OmniTor 2.2.2: Your AIs">
 </p>
 
 ## Only in OmniTor

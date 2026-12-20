@@ -1,5 +1,17 @@
 # OmniTor changelog
 
+## v2.2.1 · 2026-12-20 · Stable
+### Fixed
+- **Build chats now really build.** The coding AIs (Claude Code, Codex, Gemini CLI) could not start, so a build chat stayed "pending" and asked you to come back later. They now run in the built-in Ubuntu like on a laptop and install themselves the first time. If one still can't help, the Assistant writes and builds the app itself and keeps going until it's done.
+- **No more "Queued" with nothing happening.** Tools waiting in line start on their own as soon as the one before them finishes, also after a background update.
+- **The AIs count is right.** AIs that answer were sometimes shown as not working (0 of 3). The check now asks each account a real question.
+- The install card no longer shows lines like "Broken pipe".
+### Improved
+- **Better answers in Auto.** Your strongest AI answers first, and if a strong model was busy once, OmniTor tries it again the next day instead of staying on a smaller model.
+- The install card says what it is doing (which tool, or updating) and lists what comes next; waiting tools show their place in line.
+- Ubuntu updates itself every day in the background, like the built-in Termux, with nothing to switch on.
+- Security and stability improvements.
+
 ## v2.2.0 · 2026-12-20 · Stable
 ### New
 - **Termux built into OmniTor.** OmniTor sets up Termux's tools inside the app by itself (about 35 MB): no Termux app to install, nothing to copy or allow. It keeps itself up to date in the background.
@@ -188,53 +200,6 @@ Tested on OP12.
 - **Withdrawn for now: OmniTor AI on the phone (offline chat), offline video generation, uncensored offline photo generation, photo to video generation, and offline support for the build tools.** The developer has withdrawn support for these offline features. They will come back soon, after several bug fixes. Until then all of these need an online connection: the Assistant and Builder use the online AIs you connect. They are greyed out as Coming soon, and models you already downloaded can be deleted from Settings to free space.
 
 Tested on OP12.
-
-## v1.15.1 · 2026-12-05
-**OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
-- **OmniTor AI is much faster.** The engine now ships inside the app, built with the phone's AI math instructions (before, it was built on the phone without them). OmniTor AI Max answers at about 10 words a second and reads your message at about 29 words a second. No more 10-minute engine build.
-- **The Assistant works offline out of the box.** With no online AI connected, it answers with OmniTor AI on the phone.
-- **No more "thinking" text.** The phone models answer directly instead of showing their `<think>` notes first.
-- **The right model for your phone.** 12 and 16 GB phones get OmniTor AI Max (8B). Pro (14B) and Ultra (35B) need 24 GB RAM and are marked "Not recommended" on smaller phones. If a big model can't answer in time, OmniTor goes back to the recommended one and tells you; pick it again to keep it anyway. Root mode keeps the model in RAM.
-- Model texts now read "Uncensored. OmniTor custom build based on …".
-- **Fixed:** build tools failing with "dpkg lock" when two installs ran at once (they now wait for each other); an engine build failure is shown instead of hidden.
-- **Fixed:** the chat jumped while a reply came in and left an empty gap above the keyboard.
-- **New:** Copy button on your own messages; chat text can be selected.
-- **Fixed:** error messages that never went away. They now close after about 10 seconds, with X, or by a swipe.
-- **New:** Settings → Other products: Docalto, Droid Stream, Dialer, Clean Your TV, all apps on GitHub.
-
-Tested on OP12 and OP15.
-
-## v1.15.0 · 2026-12-05
-**OmniTor AI: our own home-made AI on the phone. The most powerful AI LLM made for mobile yet.**
-- **Fixed: updates never showed.** The update check asked GitHub's API, which allows only 60 checks an hour per internet connection; once used up, the app quietly said "no update". It now reads the normal release page. New **Settings → Updates** with **Check for updates** and **What's new**.
-- **Fixed: build tools failed on some stock phones.** Their kernel answers one folder request differently, so no package could unpack (exit 100), with or without root. OmniTor now ships its own small fix library for Ubuntu, so installs work on every phone, rooted or not.
-- **Fixed: tools installed in root mode broke normal mode** (wrong file owner and label). They are handed back to the app after every root job.
-- **Every build tool is now the newest version:** newest Node.js LTS, newest JDK, Gradle, Android SDK platform and build-tools, Go, Zig, .NET and FFmpeg. Update all tools now keeps them newest. Claude Code, Gemini CLI and Node → exe work again (they needed a newer Node), and Cursor is found.
-- A failed install now says why (the real error), not only an exit number.
-- **Fixed: Home showed a deleted model's name.** The phone AI connection now takes the name of the model that is really loaded, and a switched or deleted model is stopped.
-- **Fixed: the recommended model showed an "Experimental" warning** (RAM was counted in the wrong unit on 16 GB phones).
-- Install progress with % now shows in Settings too, not only on the Build tab.
-
-Tested on OP12 and OP15.
-- Model downloads ask a plain "Big download" question instead of a warning.
-
-## v1.14.0 · 2026-12-05
-**The first all-in-one AI app for Android.**
-- **New: OmniTor AI, your own AI on the phone.** OmniTor AI Mini, Max and Pro run offline and uncensored, with no quota, and answer when every online AI is out of quota. The app picks the right one for your phone and builds the engine for its CPU.
-- **Fixed: build tools failed with exit 100.** Ubuntu inside the app now has working internet (DNS), installs repair themselves after an interruption, and a failed step is reported instead of being marked installed.
-- **New: install several tool sets.** Tap more than one; they wait in a queue. Shared parts install once, and each card shows how much is already installed.
-- **Update all tools now** checks first and only downloads tools that really have a new version ("Already up to date").
-- **New: more uncensored models to choose from:** Gemma 3 12B and Gemma 3n (Google), Mistral Nemo 12B, DeepSeek R1 14B, Dolphin 3 and Llama 3.1 8B (Meta). Each one shows whether it is in use, installed or not installed, and installed ones can be deleted to free space.
-- Buttons in Settings stay in Settings and show their progress there.
-- "Allow file access" now shows Allowed ✓ once granted.
-- **New: Photos and videos.** Quick edits on the phone (compress, trim, vintage, GIF and more), and AI with your own accounts: enhance, make it old, cartoon, upscale, and photo → video (animate, dance, talk).
-- **New: Heavy-task warning** with a blinking ⚠ and Continue on mobile, Shift to cloud or Cancel.
-- **New: Downloads with Pause, Resume and Cancel** for OmniTor AI models and app updates; they continue where they stopped.
-- **New: Full control** (optional): the Assistant runs commands without asking; wiping, flashing and module installs still ask.
-- New: free web search in the Assistant.
-- New AIs: Venice, NanoGPT, Together AI, Hugging Face, Kie, fal, Replicate, Runway, MiniMax, Leonardo.
-- First start shows a progress bar.
-- The gateway is now called OmniTor Gateway (engine: OmniRoute).
 
 ## v1.13.0 · 2026-12-04
 - **New: Safe accounts** (Settings → Account safety, on by default). OmniTor paces requests to each AI, waits when an AI says "slow down", cools down an AI that keeps failing, pauses an account that shows ban signs, skips providers that don't allow this kind of use, and switches to the next AI at 99% quota so no limit is ever hit.

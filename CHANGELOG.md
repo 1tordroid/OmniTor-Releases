@@ -1,5 +1,28 @@
 # OmniTor changelog
 
+## v2.2.2 · 2026-12-20 · Stable
+**One typed line. 12 minutes. No PC. A real APK that installs, opens and plays.** We typed "make a driving game for a child" on a phone, and OmniTor wrote it, built it and fixed its own errors. The result is Tiny Driver: steer left and right, collect stars, beat your best score.
+
+The problems you reported are fixed. If something still goes wrong, tell us.
+
+### New
+- **Say what you want, get the app.** OmniTor writes it, builds it with its own Android tools, reads the errors, fixes them and builds again until the APK is ready.
+- **Clear sign-in choices.** Each way to connect an AI says whether it is recommended, experimental or risky. If one way is blocked for you, the same screen shows another.
+- Undo after deleting a chat, project or persona.
+- OmniTor asks once whether you are 18 or older.
+### Improved
+- **Answers closer to the AIs' own apps.** Real questions get full answers, everyday questions carry less baggage, and follow-ups remember what was done.
+- While a coding AI works, the chat shows the minutes and the file it is writing, and the chat is saved after every step.
+- The chat waits for tools to install and carries on by itself. It no longer jumps to the Build tab.
+- Settings groups fold. Pictures in chats load without making the screen jump.
+### Fixed
+- **API keys work again.** New keys were refused as "Not working" even when they were right.
+- **Tools that jumped back to "Install".** An install now has to prove it finished. If it stops, the reason stays on the Build tab with Try again.
+- **Android tools** were marked installed without the Android SDK. They now install properly and repair themselves.
+- An empty reply from an AI is asked again instead of showing nothing.
+- Built apps are named after the project, so a new one no longer replaces the last.
+- Security and stability improvements.
+
 ## v2.2.1 · 2026-12-20 · Stable
 ### Fixed
 - **Build chats now really build.** The coding AIs (Claude Code, Codex, Gemini CLI) could not start, so a build chat stayed "pending" and asked you to come back later. They now run in the built-in Ubuntu like on a laptop and install themselves the first time. If one still can't help, the Assistant writes and builds the app itself and keeps going until it's done.

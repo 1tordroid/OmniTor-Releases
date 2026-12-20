@@ -61,6 +61,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Safe accounts.** Paced requests, ban-sign detection and a 99% quota stop help keep your AI accounts in good standing.
 - **OmniTor AI, your own AI on the phone: withdrawn for now, coming back.** Offline chat, offline photo and video generation, offline AI photo to video and offline build-tool support were withdrawn on 5 December 2026 (1.16.0) because they ran on the phone's processor only and were too slow. They come back in a later update once they are fast and reliable. [What it did and why it was withdrawn](#omnitor-ai-on-the-phone-withdrawn-for-now).
 - **Photos and videos.** Quick edits on the phone, photo → video on the phone with no AI quota, a sharp photo from any video, or use your AI accounts to enhance, restyle and turn a photo into a video.
+- **One typed line, a real app.** "Make a driving game for a child" became an APK that installs, opens and plays, in 12 minutes and without a PC.
 - **Build on the phone.** One-tap toolchains for Android, iOS, Windows, Linux, macOS and media editing, plus **Coding languages**: Python, Kotlin, Java, C/C++, Go, Rust, Zig, .NET, Bun, Deno, PHP, Ruby and Lua, all newest versions.
 - **Dashboard tab.** Today's answers by the hour and your AIs in merge order. Details show today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left, reset time) and the latest requests. The full dashboard for providers, keys, usage and combos is one tap away.
 
@@ -134,7 +135,7 @@ Works on phones and tablets, in portrait and landscape.
 
 Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates over the top.
 
-**Needs:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.2.1 on OP12; earlier versions also on OP15.
+**Needs:** Android 15 or newer, 64-bit (ARM64) only; there is no 32-bit version. Any such phone works; the build tools need a few GB free. (12 GB RAM, a Snapdragon 8 Gen 3 or newer and 512 GB storage were recommended for the offline OmniTor AI, which is withdrawn for now; that advice applies again when it comes back.) Tested on: 2.2.2 on OP12; earlier versions also on OP15.
 
 New to it? Read the [Guide](GUIDE.md).
 

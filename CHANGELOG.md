@@ -1,5 +1,23 @@
 # OmniTor changelog
 
+## v2.2.4 · 2026-12-21 · Stable
+The problems you reported are fixed. If something still goes wrong, tell us.
+
+### Fixed
+- **Gemini connect.** The recommended way is a free Google AI Studio API key. The old Antigravity sign-in is no longer the default.
+- **Test now.** Each account is tested on its own. If a test fails, the card and the message show the real reason instead of staying on "not tested yet". OmniTor tests a new account as soon as you connect it.
+- **AI check route.** The bundled engine again includes the account test page that 2.2.2 and 2.2.3 left empty.
+
+### New
+- **Built Apps Vault.** After a build, OmniTor keeps the app, its source, a signing reference and the key build settings, even if you delete the chat. Open, Install and Share are on the Build tab.
+- **Five looks.** Settings → Appearance: Android Dynamic (default), Docalto Fresh, Apple Frost, Warm Coral and Midnight OLED.
+
+### Improved
+- Built-in Termux stays on. When root is granted, Termux, Linux and build tools use full root power. Unrooted phones keep the normal Linux mode.
+- Ubuntu 26.04 stays in place. If a newer Linux appears, OmniTor only shows a note. Tools keep working.
+- Build tools show Update required with the remaining size, Start / Pause / Cancel / Delete, and storage saved by shared packs.
+- Search finds chats, Two AIs, Build Studio, Smart Tools, the vault, AIs and Settings.
+
 ## v2.2.3 · 2026-12-21 · Stable
 The problems you reported are fixed. If something still goes wrong, tell us.
 

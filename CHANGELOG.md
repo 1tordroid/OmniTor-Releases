@@ -1,5 +1,22 @@
 # OmniTor changelog
 
+## v2.2.3 · 2026-12-21 · Stable
+The problems you reported are fixed. If something still goes wrong, tell us.
+
+### Fixed
+- **Ubuntu 26.04 Linux and build-tools install.** Core build essentials no longer stop before finishing on Ubuntu 26.04; incompatible default utilities are switched automatically before Linux jobs run.
+- **Installed build tools preserved across updates.** Updating the app no longer wipes out previously installed tools or resets them back to "Install".
+- **Accurate install progress.** Overall progress percentage now tracks archive extraction (unzip) and package installation (dpkg) instead of staying stuck at 0.00%.
+- **Two AIs talk.** Fixed multiple issues that caused a single AI to reply to itself; each connected AI account now participates as a separate speaker and genuinely responds to the other.
+- **Home, Build, and Termux buttons.** Fixed unresponsive Home buttons (Study mode, Translator, Personas, Deep research, Compare, Audio overview), improved Build tab handoff when no AI or tool pack is ready, and ensured the Termux card only shows Ready when core binaries are present.
+- **Gemini website sign-in.** Fixed sign-in reliability for website-based Gemini sessions.
+
+### Improved
+- **Automatic Linux and Termux self-repair.** Detects and repairs partial or interrupted states automatically (clears stale locks, finishes interrupted dpkg runs, releases leftover root mounts, and retries failed pack installs once).
+- **Updated libraries and certificates.** Refreshed core Android libraries, archive tools, and the bundled root CA certificates.
+
+Tested on: Unit tests and signed release build verified on PC (66 unit tests passing; release APK signature verified).
+
 ## v2.2.2 · 2026-12-20 · Stable
 **One typed line. 12 minutes. No PC. A real APK that installs, opens and plays.** We typed "make a driving game for a child" on a phone, and OmniTor wrote it, built it and fixed its own errors. The result is Tiny Driver: steer left and right, collect stars, beat your best score.
 

@@ -1,5 +1,12 @@
 # OmniTor changelog
 
+## v2.2.6 · 2026-12-27 · Stable
+The Google sign-in for Antigravity CLI works now.
+
+### Fixed
+- **Sign in with Google for Antigravity CLI.** In 2.2.5 it stopped at once with "no authorization code was entered". Now Google's page opens, you copy the code it shows, and paste it in OmniTor.
+- **Clear messages.** A wrong or old code, or a cancelled sign-in, is explained in plain words instead of a long web address.
+
 ## v2.2.5 · 2026-12-27 · Stable
 Type one line and the Assistant does the rest: it plans, builds, checks its own work and improves it. The problems you reported are fixed. If something still goes wrong, tell us.
 

@@ -6,6 +6,7 @@ Type one line and the Assistant does the rest: it plans, builds, checks its own 
 ### New
 - **An Assistant that finishes the job.** A short wish is enough. It looks for ideas on the web, makes a small working version first, checks it and improves it. A finished page or game opens with one tap on Run.
 - **From an AI's answer to a real app.** Paste or share a long answer with code from any AI, and the Assistant turns it into files and builds it with OmniTor's own tools.
+- **Google Antigravity CLI and Gemini CLI.** Google's own two coding AIs, each installed with one tap on the Build tab. Antigravity CLI works with a Google account, Gemini CLI with a free AI Studio key.
 - **One console for everything.** Commands for this phone, for another phone over a cable or Wi-Fi, and for your own computer. Plain words work too.
 - **Three access modes.** Normal, wireless debugging and root. OmniTor picks the best one your phone has, and one tap sets it up.
 - **App internet.** Switch the internet of a single app off and on again.
@@ -16,7 +17,7 @@ Type one line and the Assistant does the rest: it plans, builds, checks its own 
 ### Improved
 - **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge, so each can use what the others have installed.
 - **Newest engine.** OmniRoute 3.8.56.
-- **Gemini choices in a clear order**, with Google's own tools as an optional download. Risky sign-ins are marked in red and stand last.
+- **Gemini choices in a clear order**. Risky sign-ins are marked in red and stand last.
 - **Errors in plain words**, with what to do next.
 - **DeepSeek** stands near the top of the list.
 - Arctic Frost is the new name of the Apple Frost look.

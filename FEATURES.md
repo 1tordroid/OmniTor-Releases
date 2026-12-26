@@ -8,6 +8,7 @@ connect Claude, ChatGPT, Gemini, Grok and 530+ more, merge them into one, and le
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
 
 - **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge: each can use what the others have installed.
+- **Google's coding AIs on the phone.** Antigravity CLI and Gemini CLI install with one tap in the built-in Linux, beside Claude Code and Codex.
 - **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key), and an Assistant that acts. No PC, no server.
 - **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
 - **Merge all, on the phone.** One model name for every AI and account. At 99% quota the next takes over mid-task with a summary of the chat.

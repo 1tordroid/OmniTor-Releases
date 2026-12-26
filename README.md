@@ -87,6 +87,7 @@ Real screens of **OmniTor 2.2.5** captured on a OnePlus 12 (dark mode, account e
 - **An Assistant that finishes the job.** One line is enough: it looks for ideas, builds, runs its own page to check it, and improves it.
 - **One console** for this phone, another phone over a cable or Wi-Fi, and your own computer. Plain words work too.
 - **Three access modes:** normal, wireless debugging and root. OmniTor picks the best one your phone has.
+- **Google Antigravity CLI and Gemini CLI**, each installed with one tap.
 - **App internet, system update control and a backup file with a password.**
 - **Search in Connect more AIs**, 530+ of them, and the newest engine, OmniRoute 3.8.56.
 - **Fixed:** your AIs show right after the start, Back returns the way you came, made pages fill the preview, and .NET, Bun and Deno really install.
@@ -117,6 +118,7 @@ Real screens of **OmniTor 2.2.5** captured on a OnePlus 12 (dark mode, account e
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
 
 - **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge: each can use what the others have installed.
+- **Google's coding AIs on the phone.** Antigravity CLI and Gemini CLI install with one tap in the built-in Linux, beside Claude Code and Codex.
 - **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key required for web sign-in), and an Assistant that acts. No PC, no server.
 - **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
 - **Merge all, on the phone.** One model name for every AI and account. At 99% quota the next takes over mid-task with a summary of the chat.

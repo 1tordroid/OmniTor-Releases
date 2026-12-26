@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5"><img src="https://img.shields.io/badge/release-v2.2.5%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.2.5 stable"></a>
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.6"><img src="https://img.shields.io/badge/release-v2.2.6%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.2.6 stable"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.6/OmniTor-2.2.6.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases"><img src="https://img.shields.io/github/downloads/1tordroid/OmniTor-Releases/total?label=downloads&color=17b897&labelColor=15181e" alt="Downloads"></a>
   <a href="https://omnitor.tordroid.com/"><img src="https://img.shields.io/badge/website-omnitor.tordroid.com-29a9eb?style=flat&labelColor=15181e" alt="Website: omnitor.tordroid.com"></a>
   <a href="https://github.com/cheaper-inference/omniroute"><img src="https://img.shields.io/badge/engine-OmniRoute%20%28MIT%29-cfffcf?style=flat&labelColor=15181e" alt="Engine: OmniRoute MIT"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk"><b>Download APK (v2.2.5 · 162 MB)</b></a> ·
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5">Release Notes</a> ·
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.6/OmniTor-2.2.6.apk"><b>Download APK (v2.2.6 · 162 MB)</b></a> ·
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.6">Release Notes</a> ·
   <a href="https://omnitor.tordroid.com/">Website</a> ·
   <a href="GUIDE.md">Guide</a> ·
   <a href="FEATURES.md">All Features</a> ·
@@ -39,38 +39,38 @@ Direct APK download from GitHub Releases (tracks download counts and verifies cl
 
 | Version | File | Size | Requirements | SHA-256 |
 |---|---|---|---|---|
-| **v2.2.5 (Stable)** | [`OmniTor-2.2.5.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk) | 162 MB | Android 15+, 64-bit (`arm64-v8a`) | `afaa583d32c2b698b2df987ceb508fca8ad43341973844cf54c871d214283e16` |
+| **v2.2.6 (Stable)** | [`OmniTor-2.2.6.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.6/OmniTor-2.2.6.apk) | 162 MB | Android 15+, 64-bit (`arm64-v8a`) | `d4ac96712288797684336cf3079db7ce138ec9f78c2f7a10448a1e290af355c9` |
 
-Package: `com.tordroid.omnitor` · [View v2.2.5 on GitHub](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5) · [Website](https://omnitor.tordroid.com/)
+Package: `com.tordroid.omnitor` · [View v2.2.6 on GitHub](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.6) · [Website](https://omnitor.tordroid.com/)
 
 ---
 
-## Screenshots (v2.2.5)
+## Screenshots (v2.2.6)
 
-Real screens of **OmniTor 2.2.5** captured on a OnePlus 12 (dark mode, account emails blurred), plus Tiny Driver — a playable Android game OmniTor built on a phone. Works on phones and tablets, in portrait and landscape.
+Real screens of **OmniTor 2.2.6** captured on a OnePlus 12 (dark mode, account emails blurred), plus Tiny Driver — a playable Android game OmniTor built on a phone. Works on phones and tablets, in portrait and landscape.
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v225-home.webp" width="220" alt="OmniTor 2.2.5 Home: server running, live AI status with real error display, Ways to ask, and search bar"><br>
+      <img src="screenshots/omnitor-v226-home.webp" width="220" alt="OmniTor 2.2.6 Home: server running, live AI status with real error display, Ways to ask, and search bar"><br>
       <b>Home</b><br><sub>Gateway status, Ways to ask &amp; live voice/search</sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v225-build.webp" width="220" alt="OmniTor 2.2.5 Build Studio: Linux version gating, finished APK with Install and Share, targets, and prompt box"><br>
+      <img src="screenshots/omnitor-v226-build.webp" width="220" alt="OmniTor 2.2.6 Build Studio: Linux version gating, finished APK with Install and Share, targets, and prompt box"><br>
       <b>Build Studio</b><br><sub>One-tap Android, Web, Windows &amp; Linux builds</sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v225-build-tools.webp" width="220" alt="OmniTor 2.2.5 Build Tools: Built-in Termux On, Ubuntu 26.04 gated, and installed toolchains"><br>
+      <img src="screenshots/omnitor-v226-build-tools.webp" width="220" alt="OmniTor 2.2.6 Build Tools: Built-in Termux On, Ubuntu 26.04 gated, and installed toolchains"><br>
       <b>Build Tools</b><br><sub>Built-in Termux On &amp; gated Ubuntu 26.04</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v225-ais.webp" width="220" alt="OmniTor 2.2.5 Your AIs: Merge all AIs at 99% failover, answer order, live usage, and Sign in again"><br>
+      <img src="screenshots/omnitor-v226-ais.webp" width="220" alt="OmniTor 2.2.6 Your AIs: Merge all AIs at 99% failover, answer order, live usage, and Sign in again"><br>
       <b>Your AIs</b><br><sub>Merge all AIs (99% failover) &amp; answer order</sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v225-themes.webp" width="220" alt="OmniTor 2.2.5 Settings and Appearance: 5 switchable themes including Android Dynamic, Docalto Fresh, Arctic Frost, Warm Coral, and Midnight OLED"><br>
+      <img src="screenshots/omnitor-v226-themes.webp" width="220" alt="OmniTor 2.2.6 Settings and Appearance: 5 switchable themes including Android Dynamic, Docalto Fresh, Arctic Frost, Warm Coral, and Midnight OLED"><br>
       <b>5 Live Themes</b><br><sub>Android Dynamic, Docalto Fresh, Arctic Frost &amp; more</sub>
     </td>
     <td align="center" width="33%">
@@ -81,6 +81,10 @@ Real screens of **OmniTor 2.2.5** captured on a OnePlus 12 (dark mode, account e
 </table>
 
 ---
+
+## What's new in 2.2.6
+
+- **Sign in with Google for Antigravity CLI works.** Google's page opens, you copy the code and paste it in OmniTor.
 
 ## What's new in 2.2.5
 
@@ -184,14 +188,14 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 ## Install
 
-1. Download [`OmniTor-2.2.5.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk) from the [v2.2.5 release](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
+1. Download [`OmniTor-2.2.6.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.6/OmniTor-2.2.6.apk) from the [v2.2.6 release](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.6) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
 2. Open the APK and allow installs from your browser or file manager if Android asks.
 3. Open OmniTor. The first start unpacks the server (about a minute), then it runs by itself.
 4. Tap **Connect**, pick an AI and sign in or paste a key.
 
 Works on phones and tablets, in portrait and landscape. Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates cleanly over the top.
 
-**Needs:** Android 15 or newer, 64-bit (`arm64-v8a`) only; there is no 32-bit version. The build tools need a few GB of free storage. **Tested on:** v2.2.5 on OnePlus 12 (Android 17); earlier versions also on OnePlus 15.
+**Needs:** Android 15 or newer, 64-bit (`arm64-v8a`) only; there is no 32-bit version. The build tools need a few GB of free storage. **Tested on:** v2.2.6 on OnePlus 12 (Android 17); earlier versions also on OnePlus 15.
 
 New to OmniTor? Read the [Guide](GUIDE.md) or browse [All Features](FEATURES.md).
 

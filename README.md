@@ -5,21 +5,21 @@
 <h1 align="center">OmniTor</h1>
 
 <p align="center">
-  <b>Claude, ChatGPT, Gemini, Grok and 390+ AIs in one free Android app.</b><br>
+  <b>Claude, ChatGPT, Gemini, Grok and 530+ AIs in one free Android app.</b><br>
   Full on-device OmniRoute AI gateway, 99% quota failover, an Assistant that acts, and on-phone app building — no PC, no server, no monthly fee.
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.4"><img src="https://img.shields.io/badge/release-v2.2.4%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.2.4 stable"></a>
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.4/OmniTor-2.2.4.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5"><img src="https://img.shields.io/badge/release-v2.2.5%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.2.5 stable"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases"><img src="https://img.shields.io/github/downloads/1tordroid/OmniTor-Releases/total?label=downloads&color=17b897&labelColor=15181e" alt="Downloads"></a>
   <a href="https://omnitor.tordroid.com/"><img src="https://img.shields.io/badge/website-omnitor.tordroid.com-29a9eb?style=flat&labelColor=15181e" alt="Website: omnitor.tordroid.com"></a>
   <a href="https://github.com/cheaper-inference/omniroute"><img src="https://img.shields.io/badge/engine-OmniRoute%20%28MIT%29-cfffcf?style=flat&labelColor=15181e" alt="Engine: OmniRoute MIT"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.4/OmniTor-2.2.4.apk"><b>Download APK (v2.2.4 · 155 MB)</b></a> ·
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.4">Release Notes</a> ·
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk"><b>Download APK (v2.2.5 · 162 MB)</b></a> ·
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5">Release Notes</a> ·
   <a href="https://omnitor.tordroid.com/">Website</a> ·
   <a href="GUIDE.md">Guide</a> ·
   <a href="FEATURES.md">All Features</a> ·
@@ -39,39 +39,39 @@ Direct APK download from GitHub Releases (tracks download counts and verifies cl
 
 | Version | File | Size | Requirements | SHA-256 |
 |---|---|---|---|---|
-| **v2.2.4 (Stable)** | [`OmniTor-2.2.4.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.4/OmniTor-2.2.4.apk) | 155 MB | Android 15+, 64-bit (`arm64-v8a`) | `3123706166cc3fa401a8145d1fedc7f54d4c759fbfa53b356e423a8c80d13ce1` |
+| **v2.2.5 (Stable)** | [`OmniTor-2.2.5.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk) | 162 MB | Android 15+, 64-bit (`arm64-v8a`) | `afaa583d32c2b698b2df987ceb508fca8ad43341973844cf54c871d214283e16` |
 
-Package: `com.tordroid.omnitor` · [View v2.2.4 on GitHub](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.4) · [Website](https://omnitor.tordroid.com/)
+Package: `com.tordroid.omnitor` · [View v2.2.5 on GitHub](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5) · [Website](https://omnitor.tordroid.com/)
 
 ---
 
-## Screenshots (v2.2.4)
+## Screenshots (v2.2.5)
 
-Real screens of **OmniTor 2.2.4** captured on a OnePlus 12 (dark mode, account emails blurred), plus Tiny Driver — a playable Android game OmniTor built on a phone. Works on phones and tablets, in portrait and landscape.
+Real screens of **OmniTor 2.2.5** captured on a OnePlus 12 (dark mode, account emails blurred), plus Tiny Driver — a playable Android game OmniTor built on a phone. Works on phones and tablets, in portrait and landscape.
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v224-home.webp" width="220" alt="OmniTor 2.2.4 Home: server running, live AI status with real error display, Ways to ask, and search bar"><br>
+      <img src="screenshots/omnitor-v225-home.webp" width="220" alt="OmniTor 2.2.5 Home: server running, live AI status with real error display, Ways to ask, and search bar"><br>
       <b>Home</b><br><sub>Gateway status, Ways to ask &amp; live voice/search</sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v224-build.webp" width="220" alt="OmniTor 2.2.4 Build Studio: Linux version gating, finished APK with Install and Share, targets, and prompt box"><br>
+      <img src="screenshots/omnitor-v225-build.webp" width="220" alt="OmniTor 2.2.5 Build Studio: Linux version gating, finished APK with Install and Share, targets, and prompt box"><br>
       <b>Build Studio</b><br><sub>One-tap Android, Web, Windows &amp; Linux builds</sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v224-build-tools.webp" width="220" alt="OmniTor 2.2.4 Build Tools: Built-in Termux On, Ubuntu 26.04 gated, and installed toolchains"><br>
+      <img src="screenshots/omnitor-v225-build-tools.webp" width="220" alt="OmniTor 2.2.5 Build Tools: Built-in Termux On, Ubuntu 26.04 gated, and installed toolchains"><br>
       <b>Build Tools</b><br><sub>Built-in Termux On &amp; gated Ubuntu 26.04</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v224-ais.webp" width="220" alt="OmniTor 2.2.4 Your AIs: Merge all AIs at 99% failover, answer order, live usage, and Sign in again"><br>
+      <img src="screenshots/omnitor-v225-ais.webp" width="220" alt="OmniTor 2.2.5 Your AIs: Merge all AIs at 99% failover, answer order, live usage, and Sign in again"><br>
       <b>Your AIs</b><br><sub>Merge all AIs (99% failover) &amp; answer order</sub>
     </td>
     <td align="center" width="33%">
-      <img src="screenshots/omnitor-v224-themes.webp" width="220" alt="OmniTor 2.2.4 Settings and Appearance: 5 switchable themes including Android Dynamic, Docalto Fresh, Apple Frost, Warm Coral, and Midnight OLED"><br>
-      <b>5 Live Themes</b><br><sub>Android Dynamic, Docalto Fresh, Apple Frost &amp; more</sub>
+      <img src="screenshots/omnitor-v225-themes.webp" width="220" alt="OmniTor 2.2.5 Settings and Appearance: 5 switchable themes including Android Dynamic, Docalto Fresh, Arctic Frost, Warm Coral, and Midnight OLED"><br>
+      <b>5 Live Themes</b><br><sub>Android Dynamic, Docalto Fresh, Arctic Frost &amp; more</sub>
     </td>
     <td align="center" width="33%">
       <img src="screenshots/omnitor-v222-game.webp" width="220" alt="Tiny Driver, the driving game OmniTor built on a phone"><br>
@@ -82,14 +82,14 @@ Real screens of **OmniTor 2.2.4** captured on a OnePlus 12 (dark mode, account e
 
 ---
 
-## What's new in 2.2.4
+## What's new in 2.2.5
 
-- **Gemini sign-in &amp; `Test now` fixed:** Gemini opens directly on the free **Google AI Studio API key** flow (recommended by upstream OmniRoute), the bundled engine restores all missing `test` routes (including `providers/[id]/test/route.js`), newly connected AIs auto-test immediately, and real error messages appear on the card instead of a bare count.
-- **ChatGPT &amp; log patches:** Includes upstream OmniRoute's stable ChatGPT `session_id` fix and request-log `session_id` header masking.
-- **Built-in Termux ON by default + full root power:** Termux is enabled out of the box and automatically uses full root access when you grant root permission.
-- **Safe Linux version gating &amp; smart delta tool updates:** Ubuntu 26.04 is never force-upgraded automatically; toolchains support Start, Pause, Cancel, Delete, and shared package savings.
-- **Built Apps Vault:** Every app you build is saved to a dedicated vault so deleting a chat never deletes your built APKs or outputs.
-- **5 switchable themes + Global Search:** Pick **Android Dynamic** (default), **Docalto Fresh**, **Apple Frost**, **Warm Coral**, or **Midnight OLED** in **Settings → Appearance**, with System / Light / Dark mode and unified search.
+- **An Assistant that finishes the job.** One line is enough: it looks for ideas, builds, runs its own page to check it, and improves it.
+- **One console** for this phone, another phone over a cable or Wi-Fi, and your own computer. Plain words work too.
+- **Three access modes:** normal, wireless debugging and root. OmniTor picks the best one your phone has.
+- **App internet, system update control and a backup file with a password.**
+- **Search in Connect more AIs**, 530+ of them, and the newest engine, OmniRoute 3.8.56.
+- **Fixed:** your AIs show right after the start, Back returns the way you came, made pages fill the preview, and .NET, Bun and Deno really install.
 
 ---
 
@@ -98,7 +98,7 @@ Real screens of **OmniTor 2.2.4** captured on a OnePlus 12 (dark mode, account e
 | What you want to do | How OmniTor handles it |
 |---|---|
 | **Use all your AIs as one model** | **Merge all AIs** exposes one OpenAI-compatible model (`omnitor`) at `http://127.0.0.1:20128/v1`. Pin accounts in order; at **99% quota** the next takes over mid-task with a chat handoff. |
-| **Connect without an API key** | Sign in with your own Claude, ChatGPT, Grok, DeepSeek, Copilot, Perplexity, Kimi, HuggingChat or Poe account — or paste an API key for Gemini and 390+ providers. |
+| **Connect without an API key** | Sign in with your own Claude, ChatGPT, Grok, DeepSeek, Copilot, Perplexity, Kimi, HuggingChat or Poe account — or paste an API key for Gemini and 530+ providers. |
 | **Let an Assistant do real work** | Speak or type in English, Hindi or Hinglish. It runs deep research, compares AIs side by side, lets **two AIs debate**, edits photos/videos on the phone, controls apps (with confirmation), and supports MCP servers. |
 | **Build real apps on your phone** | Built-in **Termux** + **Ubuntu 26.04** toolchains for Android (`.apk`/`.aab`), Websites, Windows `.exe`, Linux binaries, and CLI tools — saved safely in **Built Apps Vault**. |
 | **Repair damaged media before AI reads it** | **OmniRescue** repairs truncated photos and broken videos into a working copy without touching the original file. |
@@ -116,6 +116,7 @@ Real screens of **OmniTor 2.2.4** captured on a OnePlus 12 (dark mode, account e
 
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
 
+- **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge: each can use what the others have installed.
 - **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key required for web sign-in), and an Assistant that acts. No PC, no server.
 - **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
 - **Merge all, on the phone.** One model name for every AI and account. At 99% quota the next takes over mid-task with a summary of the chat.
@@ -151,7 +152,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Runs on the phone, no PC | Yes | Yes | Yes (cloud) | No |
 | Uses the AI accounts you already have | Yes | No | one company | Yes |
 | Sign in with your website account, no API key (free plans work) | Yes | No | one company | partly |
-| 390+ AI providers in one place | Yes | No | No | Yes |
+| 530+ AI providers in one place | Yes | No | No | Yes |
 | Merge all AIs, next one at 99% quota | Yes | No | No | Yes |
 | Several accounts of the same AI, each in your order | Yes | No | No | Yes |
 | Switch AI mid-task with a chat handoff | Yes | No | No | Yes |
@@ -181,14 +182,14 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 ## Install
 
-1. Download [`OmniTor-2.2.4.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.4/OmniTor-2.2.4.apk) from the [v2.2.4 release](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.4) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
+1. Download [`OmniTor-2.2.5.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.5/OmniTor-2.2.5.apk) from the [v2.2.5 release](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.5) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
 2. Open the APK and allow installs from your browser or file manager if Android asks.
 3. Open OmniTor. The first start unpacks the server (about a minute), then it runs by itself.
 4. Tap **Connect**, pick an AI and sign in or paste a key.
 
 Works on phones and tablets, in portrait and landscape. Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates cleanly over the top.
 
-**Needs:** Android 15 or newer, 64-bit (`arm64-v8a`) only; there is no 32-bit version. The build tools need a few GB of free storage. **Tested on:** v2.2.4 on OnePlus 12 (DerpFest 17); earlier versions also on OnePlus 15.
+**Needs:** Android 15 or newer, 64-bit (`arm64-v8a`) only; there is no 32-bit version. The build tools need a few GB of free storage. **Tested on:** v2.2.5 on OnePlus 12 (Android 17); earlier versions also on OnePlus 15.
 
 New to OmniTor? Read the [Guide](GUIDE.md) or browse [All Features](FEATURES.md).
 

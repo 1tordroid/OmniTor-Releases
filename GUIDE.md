@@ -16,7 +16,7 @@ On the **Dashboard**, tap **Connect**, then tap an AI under **Connect more**. (H
 
 **No API key? Sign in with your website account.** On the Dashboard, tap **Connect**; under **Or sign in with your website account**, tap ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat or Poe. The site opens inside the app; sign in as you normally do. Free plans work, and the site's own Google, Microsoft and Apple buttons work there. Your password goes only to that site, never to OmniTor. You can add several accounts of each, and they join Merge all.
 
-Need an AI that isn't on the list? Tap **See all 390+ providers**.
+Need an AI that isn't on the list? Tap **See all 530+ providers**.
 
 ## 3. Merge all AIs
 On the **Dashboard**, turn on the switch next to **Your AIs, in merge order**. Now any app can use the model name **`omnitor`**.
@@ -72,7 +72,7 @@ Ask the Assistant to set an alarm or a timer, turn the flashlight on or off, pla
 Add the **OmniTor widget** to your home screen (long-press the home screen → Widgets). Its buttons **Ask, Talk, Photo, Video** and **File** go straight into the Assistant. The small **OmniTor Talk** widget is a 1×1 button that starts talking.
 
 ## 8. Dashboard
-The **Dashboard** tab shows today's answers by the hour and your AIs in merge order with how much each has used. **Details** has today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left and when it resets) and the latest requests. The full web dashboard with all 390+ providers is one tap away.
+The **Dashboard** tab shows today's answers by the hour and your AIs in merge order with how much each has used. **Details** has today's requests, success %, tokens and cost, every account's live quota (5-hour and weekly, % left and when it resets) and the latest requests. The full web dashboard with all 530+ providers is one tap away.
 
 ## 9. Build on the phone
 On **Build**, tap **Install** on a target (Android, iOS, Windows, Linux, macOS, Media). Shared tools download only once. Then ask the Assistant to build.

@@ -1,5 +1,35 @@
 # OmniTor changelog
 
+## v2.2.5 · 2026-12-27 · Stable
+Type one line and the Assistant does the rest: it plans, builds, checks its own work and improves it. The problems you reported are fixed. If something still goes wrong, tell us.
+
+### New
+- **An Assistant that finishes the job.** A short wish is enough. It looks for ideas on the web, makes a small working version first, checks it and improves it. A finished page or game opens with one tap on Run.
+- **From an AI's answer to a real app.** Paste or share a long answer with code from any AI, and the Assistant turns it into files and builds it with OmniTor's own tools.
+- **One console for everything.** Commands for this phone, for another phone over a cable or Wi-Fi, and for your own computer. Plain words work too.
+- **Three access modes.** Normal, wireless debugging and root. OmniTor picks the best one your phone has, and one tap sets it up.
+- **App internet.** Switch the internet of a single app off and on again.
+- **System updates.** Stop or allow the phone maker's system updates.
+- **Backup.** Your AIs, chats and settings in one file with a password, to restore on this or another phone.
+- **Search in Connect more AIs.** Find any AI by name and connect it on the spot.
+
+### Improved
+- **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge, so each can use what the others have installed.
+- **Newest engine.** OmniRoute 3.8.56.
+- **Gemini choices in a clear order**, with Google's own tools as an optional download. Risky sign-ins are marked in red and stand last.
+- **Errors in plain words**, with what to do next.
+- **DeepSeek** stands near the top of the list.
+- Arctic Frost is the new name of the Apple Frost look.
+
+### Fixed
+- Your AIs show on Home right after the start. Before, "Connect your first AI" could stay for over a minute.
+- Pages and games made by the Assistant fill the preview and can save. Before, some stayed empty.
+- .NET really starts after its install, and Bun and Deno arrive with Coding languages.
+- Tools from your own connectors are available in every chat.
+- Back returns the way you came, and a download no longer throws you onto another page.
+- Merge all AIs keeps trying more of your AIs before it gives up.
+- Security and stability improvements.
+
 ## v2.2.4 · 2026-12-21 · Stable
 The problems you reported are fixed. If something still goes wrong, tell us.
 
@@ -31,9 +61,9 @@ The problems you reported are fixed. If something still goes wrong, tell us.
 
 ### Improved
 - **Automatic Linux and Termux self-repair.** Detects and repairs partial or interrupted states automatically (clears stale locks, finishes interrupted dpkg runs, releases leftover root mounts, and retries failed pack installs once).
-- **Updated libraries and certificates.** Refreshed core Android libraries, archive tools, and the bundled root CA certificates.
+- **Updated libraries.** Refreshed core Android libraries and archive tools. Security fixes.
 
-Tested on: Unit tests and signed release build verified on PC (66 unit tests passing; release APK signature verified).
+Tested on: PC (66 unit tests passing).
 
 ## v2.2.2 · 2026-12-20 · Stable
 **One typed line. 12 minutes. No PC. A real APK that installs, opens and plays.** We typed "make a driving game for a child" on a phone, and OmniTor wrote it, built it and fixed its own errors. The result is Tiny Driver: steer left and right, collect stars, beat your best score.
@@ -162,7 +192,7 @@ The problems you reported are fixed. If something still goes wrong, tell us.
 - **Rescued files (Settings → Rescued files).** Every damaged photo, video and audio file OmniTor checked, newest first, with search, filters (photos, videos, audio; repaired, no damage, not saved), the full recovery report, and Open, Share and Delete. **Check a file** picks any file on the phone and repairs it. Repaired copies go to Download/OmniTor Rescued; your original is never changed.
 - **Damaged files repaired two ways.** The app's own code repairs what it can (cut-off photos, a video with a missing index, pieces hidden inside a file, damaged bits). When a photo still has missing parts, OmniTor finds them and the image AI you already connected paints them back (**Fill with AI**). No extra key is needed. The result is saved as "(filled)" next to the rescued files.
 - **The Assistant does it for you:** "check this file for damage" and "fill the missing parts" work in chat, and a damage note offers the fill by itself.
-- **Engine: OmniRoute 3.8.55.** Sign-in fixes for ChatGPT/Codex, Claude, GitHub Copilot, Gemini Web (Cookie-Editor JSON works) and Perplexity, sign-in accounts now sync their models, and security fixes in the built-in web server (Next.js 16.4.6).
+- **Engine: OmniRoute 3.8.55.** Sign-in fixes for ChatGPT/Codex, Claude, GitHub Copilot, Gemini Web (Cookie-Editor JSON works) and Perplexity, sign-in accounts now sync their models, and security fixes.
 - Messages that sent you to Home to connect an AI now point to **Dashboard → Connect**.
 - Fixed: a damage note could show "%%" and say "the bottom 0%" for a slightly cut-off photo.
 - Tested on OP12 (Android 17): the new engine starts in about 20 seconds; Rescued files repaired a cut-off photo and a video with a missing index; Two AIs talk, Search everything and Connect work.
@@ -276,7 +306,8 @@ Tested on OP12.
 - Build tab, Settings (root, performance, network, power-merge, plugins, logins, memory) fully restored.
 - Full Hindi mode.
 - Clear messages instead of technical errors.
-- Automatic updates, and protection against modified copies.
+- Automatic updates.
+- Security fixes.
 - Server starts by itself when you open the app.
 
 ## v1.12.8 · 2026-12-04

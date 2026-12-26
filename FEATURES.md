@@ -1,12 +1,13 @@
 # OmniTor features
 
 **The first all-in-one AI app for Android.** Official OmniTor, an OmniRoute client fork, turns your phone into a private AI gateway:
-connect Claude, ChatGPT, Gemini, Grok and 390+ more, merge them into one, and let the Assistant do the work. (The uncensored offline AI on the phone is withdrawn for now and coming back; see below.)
+connect Claude, ChatGPT, Gemini, Grok and 530+ more, merge them into one, and let the Assistant do the work. (The uncensored offline AI on the phone is withdrawn for now and coming back; see below.)
 
 ## Only in OmniTor
 
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
 
+- **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge: each can use what the others have installed.
 - **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key), and an Assistant that acts. No PC, no server.
 - **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
 - **Merge all, on the phone.** One model name for every AI and account. At 99% quota the next takes over mid-task with a summary of the chat.
@@ -30,7 +31,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Damaged photos, videos and audio are repaired before the AI reads them:** a cut-off photo, a video with a missing index or pieces hidden inside a file become a repaired copy in Download/OmniTor Rescued, with a short recovery report. Your original is never changed
 - **Rescued files** (2.0.1, Settings → Rescued files): every file OmniTor checked, with search, filters, the recovery report, Open, Share and Delete; **Check a file** repairs any file on the phone
 - **Fill with AI** (2.0.1): when a photo still has missing parts, the image AI you already connected paints them back. No extra key
-- **Engine OmniRoute 3.8.55** (2.0.1): sign-in fixes for ChatGPT/Codex, Claude, Copilot, Gemini Web and Perplexity, and security fixes
+- **Engine OmniRoute 3.8.56** (2.2.5), with the earlier sign-in fixes for ChatGPT/Codex, Claude, Copilot, Gemini Web and Perplexity, and security fixes
 - **Made for Android 17** (2.0.2): Allow other devices asks for local network access, safer engine updates, and photo edits use your signed-in image AI first
 - **A server that stays on** (2.0.3): OmniTor runs exactly one server. If it ever stops 3 times in a row, Home says so and offers **Repair server** (also in Settings → Network): it closes any leftover server, unpacks the engine again and starts it, keeping your AIs and chats.
 - **Sign in or API key, side by side** (2.0.4): every AI's Connect screen has a Sign in side and an API key side. Sign in uses your account or logs in on the AI's own website with your email and password (DeepSeek, ChatGPT, Gemini, Claude, Grok), so no API key is needed for those.
@@ -48,7 +49,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 ## OmniTor Gateway on your phone
 - Runs a full AI server on the phone (engine: OmniRoute): no PC, no cloud, no monthly fee
 - One address for every AI app: `http://127.0.0.1:20128/v1` (OpenAI-compatible)
-- 390+ providers and their models in one place
+- 530+ providers and their models in one place
 - Starts by itself, comes back after a restart, restarts itself if it ever stops
 - First start shows a progress bar with the percent done
 
@@ -153,7 +154,7 @@ What it did before it was withdrawn:
 - Details: today's requests, success %, tokens and cost
 - Every account's live quota: 5-hour and weekly, % left and reset time
 - The latest requests
-- The complete OmniRoute dashboard (390+ providers) one tap away: providers, keys, usage, quota, limits, combos
+- The complete OmniRoute dashboard (530+ providers) one tap away: providers, keys, usage, quota, limits, combos
 
 ## Power user
 - Root mode (Magisk / KernelSU, optional): the server is never killed, full-speed builds, silent installs
@@ -182,7 +183,7 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 | Runs on the phone, no PC | Yes | Yes | Yes (cloud) | No |
 | Uses the AI accounts you already have | Yes | No | one company | Yes |
 | Sign in with your website account, no API key (free plans work) | Yes | No | one company | partly |
-| 390+ AI providers in one place | Yes | No | No | Yes |
+| 530+ AI providers in one place | Yes | No | No | Yes |
 | Merge all AIs, next one at 99% quota | Yes | No | No | Yes |
 | Several accounts of the same AI, each in your order | Yes | No | No | Yes |
 | Switch AI mid-task with a chat handoff | Yes | No | No | Yes |

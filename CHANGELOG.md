@@ -1,5 +1,22 @@
 # OmniTor changelog
 
+## v2.2.9 · 2026-12-27 · Stable
+When something goes wrong, OmniTor tells you why and what to do.
+
+### New
+- **Every error in plain words.** Account blocked, limit used up, no credit, sign-in ran out, chat too long, wrong model, no internet, storage full and more: the message says what happened and why. This covers your AIs, Google Antigravity CLI, talks and comparisons, pictures, downloads, installs and the server.
+- **The button that helps stands under the message.** Change account, Sign in again, New chat, Start server, Ask Auto instead or Try again. When Google has blocked an account and names its appeal page, "Ask Google to unblock it" opens that page.
+- **Command-line AIs you are signed in to count as your AIs.** Google Antigravity CLI, Claude Code, Codex, Gemini, Cursor and Grok CLI show on the Home card and in Your AIs once they are signed in. Merge does not use them.
+
+### Improved
+- The AI company's own words are one tap away under "Full error".
+- When Google refuses your account for Antigravity, Your AIs shows it as not working, with the reason and a "Change account" button.
+- The Dashboard shows the reason under a failed request.
+
+### Fixed
+- A blocked Google account showed a block of code instead of a reason.
+- A question asked while OmniTor's own server was off got no answer and no reason. Now the reason and a "Start server" button stand under it.
+
 ## v2.2.8 · 2026-12-27 · Stable
 Antigravity in your chat, and your PDFs done by asking.
 

@@ -122,6 +122,8 @@ What it did before it was withdrawn:
 - PDFs by asking: join, split, keep or remove pages, turn, compress, lock and unlock with your password, watermark, page numbers, pages to pictures, pictures to PDF; always a new file
 - Opens a file in Docalto for signing, forms, scanned pages and editing by hand
 - Shows tables in answers as real tables
+- Says in plain words why something failed, with the button that helps and the full error one tap away
+- Shows signed-in command-line AIs (Antigravity, Claude Code, Codex, Gemini, Cursor, Grok) with your other AIs
 - Starts the server, merges and tests your AIs, changes settings for you
 - Signs into websites with your saved logins and pauses for you on CAPTCHA, codes or number prompts
 - Downloads files and grabs videos/reels from Instagram, YouTube, TikTok

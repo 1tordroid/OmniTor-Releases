@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0"><img src="https://img.shields.io/badge/release-v2.3.0%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.3.0 stable"></a>
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0"><img src="https://tordroid.com/b/release-v2.3.0%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.3.0 stable"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk"><img src="https://tordroid.com/b/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases"><img src="https://tordroid.com/badge/omnitor.svg" alt="Downloads"></a>
-  <a href="https://omnitor.tordroid.com/"><img src="https://img.shields.io/badge/website-omnitor.tordroid.com-29a9eb?style=flat&labelColor=15181e" alt="Website: omnitor.tordroid.com"></a>
-  <a href="https://github.com/cheaper-inference/omniroute"><img src="https://img.shields.io/badge/engine-OmniRoute%20%28MIT%29-cfffcf?style=flat&labelColor=15181e" alt="Engine: OmniRoute MIT"></a>
+  <a href="https://omnitor.tordroid.com/"><img src="https://tordroid.com/b/website-omnitor.tordroid.com-29a9eb?style=flat&labelColor=15181e" alt="Website: omnitor.tordroid.com"></a>
+  <a href="https://github.com/cheaper-inference/omniroute"><img src="https://tordroid.com/b/engine-OmniRoute%20%28MIT%29-cfffcf?style=flat&labelColor=15181e" alt="Engine: OmniRoute MIT"></a>
 </p>
 
 <p align="center">

@@ -1,5 +1,23 @@
 # OmniTor changelog
 
+## v2.2.7 · 2026-12-27 · Stable
+Faster answers, and you can watch them being made.
+
+### New
+- **Live progress.** While an answer is being made you see which AI is working, its thinking where that AI shares it, what it searches or reads, what it found, and the time so far. Tap a finished step to see its result.
+- **Several files at once.** Pick or share several files, pictures or videos and send them in one message.
+- **New chat and Incognito buttons** at the top of Chats. An incognito chat is not saved.
+- **Google Antigravity CLI on the AIs page.** Its own card shows whether you are signed in.
+
+### Improved
+- **Auto no longer waits minutes for a slow AI.** It asks your next AI after about 12 seconds without a sign of life (longer for pictures and building), and stays with the one that answered for ten minutes.
+- **An account that does not work** no longer slows down every question.
+- **The Assistant knows your coding tools.** Ask whether Antigravity CLI or another one is ready, and it answers from the real state.
+
+### Fixed
+- An answer could hang for many minutes when one AI stayed silent.
+- A chat that starts with a file is named after your words, not after the file's details.
+
 ## v2.2.6 · 2026-12-27 · Stable
 The Google sign-in for Antigravity CLI works now.
 

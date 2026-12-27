@@ -1,5 +1,11 @@
 # OmniTor changelog
 
+## v2.3.1 · 2026-12-28 · Stable
+A small fix for people who build web pages.
+
+### Fixed
+- A message with "html", "css" or "javascript", but no other building word, did not give the Assistant its web page tools. Now it writes, fixes and tries out the page as it does for "website".
+
 ## v2.3.0 · 2026-12-27 · Stable
 A repair release: a full check of the app, sixteen faults fixed, and a tidier Build page.
 

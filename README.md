@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.9"><img src="https://img.shields.io/badge/release-v2.2.9%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.2.9 stable"></a>
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.9/OmniTor-2.2.9.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0"><img src="https://img.shields.io/badge/release-v2.3.0%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.3.0 stable"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases"><img src="https://img.shields.io/github/downloads/1tordroid/OmniTor-Releases/total?label=downloads&color=17b897&labelColor=15181e" alt="Downloads"></a>
   <a href="https://omnitor.tordroid.com/"><img src="https://img.shields.io/badge/website-omnitor.tordroid.com-29a9eb?style=flat&labelColor=15181e" alt="Website: omnitor.tordroid.com"></a>
   <a href="https://github.com/cheaper-inference/omniroute"><img src="https://img.shields.io/badge/engine-OmniRoute%20%28MIT%29-cfffcf?style=flat&labelColor=15181e" alt="Engine: OmniRoute MIT"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.9/OmniTor-2.2.9.apk"><b>Download APK (v2.2.9 · 164 MB)</b></a> ·
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.9">Release Notes</a> ·
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk"><b>Download APK (v2.3.0 · 164 MB)</b></a> ·
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0">Release Notes</a> ·
   <a href="https://omnitor.tordroid.com/">Website</a> ·
   <a href="GUIDE.md">Guide</a> ·
   <a href="FEATURES.md">All Features</a> ·
@@ -39,13 +39,13 @@ Direct APK download from GitHub Releases (tracks download counts and verifies cl
 
 | Version | File | Size | Requirements | SHA-256 |
 |---|---|---|---|---|
-| **v2.2.9 (Stable)** | [`OmniTor-2.2.9.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.9/OmniTor-2.2.9.apk) | 164 MB | Android 15+, 64-bit (`arm64-v8a`) | `89aa274505bf02cd97ba71023f3e2816ee60fa571f53baf254c877334818ea79` |
+| **v2.3.0 (Stable)** | [`OmniTor-2.3.0.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk) | 164 MB | Android 15+, 64-bit (`arm64-v8a`) | `216ebaf89cce20cd5358df684a54e96f09dfa9c40db8d8e870db1bbc60e7f568` |
 
-Package: `com.tordroid.omnitor` · [View v2.2.9 on GitHub](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.9) · [Website](https://omnitor.tordroid.com/)
+Package: `com.tordroid.omnitor` · [View v2.3.0 on GitHub](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0) · [Website](https://omnitor.tordroid.com/)
 
 ---
 
-## Screenshots (v2.2.9)
+## Screenshots
 
 Real screens of **OmniTor** from a OnePlus 12, account names covered. Works on phones and tablets, in portrait and landscape.
 
@@ -96,6 +96,13 @@ Real screens of **OmniTor** from a OnePlus 12, account names covered. Works on p
 
 ---
 
+## What's new in 2.3.0
+
+- **Stop really stops.** The running command or download ends, and no further step or question to the AI follows.
+- **A tidier Build page.** One message when your app is built, a list of built apps with Delete, and the files in Download, OmniTor.
+- **Your chats are safe.** Switching chats in the middle of an answer keeps your question, and scheduled tasks no longer remove older chats.
+- **Sixteen faults fixed**, among them downloads with the same name, an install that could not be cancelled and a slow server start that was given up too early.
+
 ## What's new in 2.2.9
 
 - **Every error in plain words.** Account blocked, limit used up, no credit, sign-in ran out, no internet, storage full and more: OmniTor says what happened and why.
@@ -142,7 +149,7 @@ Real screens of **OmniTor** from a OnePlus 12, account names covered. Works on p
 | **Use all your AIs as one model** | **Merge all AIs** exposes one OpenAI-compatible model (`omnitor`) at `http://127.0.0.1:20128/v1`. Pin accounts in order; at **99% quota** the next takes over mid-task with a chat handoff. |
 | **Connect without an API key** | Sign in with your own Claude, ChatGPT, Grok, DeepSeek, Copilot, Perplexity, Kimi, HuggingChat or Poe account — or paste an API key for Gemini and 530+ providers. |
 | **Let an Assistant do real work** | Speak or type in English, Hindi or Hinglish. It runs deep research, compares AIs side by side, lets **two AIs debate**, edits photos/videos on the phone, controls apps (with confirmation), and supports MCP servers. |
-| **Build real apps on your phone** | Built-in **Termux** + **Ubuntu 26.04** toolchains for Android (`.apk`/`.aab`), Websites, Windows `.exe`, Linux binaries, and CLI tools — saved safely in **Built Apps Vault**. |
+| **Build real apps on your phone** | Built-in **Termux** + **Ubuntu 26.04** toolchains for Android (`.apk`/`.aab`), Websites, Windows `.exe`, Linux binaries, and CLI tools, kept under **Built apps** with Install, Share and Delete. |
 | **Repair damaged media before AI reads it** | **OmniRescue** repairs truncated photos and broken videos into a working copy without touching the original file. |
 
 ---
@@ -227,14 +234,14 @@ OmniTor is the first all-in-one AI app of its kind: a full AI gateway, your own 
 
 ## Install
 
-1. Download [`OmniTor-2.2.9.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.9/OmniTor-2.2.9.apk) from the [v2.2.9 release](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.2.9) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
+1. Download [`OmniTor-2.3.0.apk`](https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk) from the [v2.3.0 release](https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0) or from [omnitor.tordroid.com](https://omnitor.tordroid.com/).
 2. Open the APK and allow installs from your browser or file manager if Android asks.
 3. Open OmniTor. The first start unpacks the server (about a minute), then it runs by itself.
 4. Tap **Connect**, pick an AI and sign in or paste a key.
 
 Works on phones and tablets, in portrait and landscape. Coming from v1.12.7 or v1.12.8? Uninstall the old app once first. Every newer version updates cleanly over the top.
 
-**Needs:** Android 15 or newer, 64-bit (`arm64-v8a`) only; there is no 32-bit version. The build tools need a few GB of free storage. **Tested on:** v2.2.9 on OnePlus 12 (Android 17); earlier versions also on OnePlus 15.
+**Needs:** Android 15 or newer, 64-bit (`arm64-v8a`) only; there is no 32-bit version. The build tools need a few GB of free storage. **Tested on:** v2.3.0 on OnePlus 12 (Android 17); earlier versions also on OnePlus 15.
 
 New to OmniTor? Read the [Guide](GUIDE.md) or browse [All Features](FEATURES.md).
 

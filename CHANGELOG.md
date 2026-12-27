@@ -1,5 +1,34 @@
 # OmniTor changelog
 
+## v2.3.0 · 2026-12-27 · Stable
+A repair release: a full check of the app, sixteen faults fixed, and a tidier Build page.
+
+### New
+- **Delete for the apps you built.** "Built apps" on the Build page lists them with Install, Share and Delete. Your project folder and an installed app stay.
+
+### Improved
+- **A finished app no longer fills the Build page.** You get one message, "Your project is built", with Install, Share and OK, and then it is gone. The file is in Download, in the folder OmniTor.
+- **Stop really stops.** The running command or download ends, no further step follows and no further question goes to the AI. A continued download picks up where it stopped.
+- **Your question stays.** Open another chat or start a new one in the middle of an answer: the question and what was answered so far are saved.
+- What you typed and did not send is still there after a look at another page.
+- Back in a sign-in window goes one web page back first, and turning the phone no longer starts the sign-in again.
+- Up to 2000 chats are kept (500 before), and an import says when some did not fit.
+
+### Fixed
+- A scheduled task kept only the newest 50 chats and removed the rest.
+- Two downloads with the same file name spoiled each other. The second one now gets its own name.
+- Cancel on an install could end the Assistant's command instead, while the install went on.
+- A Linux command that asked a question waited for ever.
+- New chat during "Two AIs talk" could close the app.
+- A server that needed more than a minute to start was given up although it came up later.
+- "Keep awake" could stay on after a failed server start and use battery.
+- An answer cut off by the AI looked complete. Now it says so.
+- "Forget" without saying what could empty the whole memory.
+- A connector that was offline for a moment lost its tools.
+- A new website sign-in was not tested right away.
+- The result of a chat import was hidden behind the history panel.
+- Test all my AIs could answer in the wrong chat.
+
 ## v2.2.9 · 2026-12-27 · Stable
 When something goes wrong, OmniTor tells you why and what to do.
 

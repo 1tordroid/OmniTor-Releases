@@ -50,6 +50,8 @@ Each reply can be copied, shared or regenerated. Chats are saved in the ☰ menu
 
 **Files:** attach one or several files, almost any kind, each up to 50 MB (PDF, Word, Excel, PowerPoint, e-books, code, video, audio, zip) and ask about it. A damaged photo, video or audio file is checked first: OmniTor makes a repaired copy in **Download/OmniTor Rescued** and tells you what it found. If a photo still has missing parts, say "fill the missing parts" (or tap **Fill with AI** in **Settings → Rescued files**) and the image AI you connected paints them back. **Settings → Rescued files** lists everything that was checked, with its report, and **Check a file** repairs any file on the phone. Ask "make this a Word file" (or PDF, Excel, PowerPoint) to get a document back.
 
+**PDFs:** attach one and say what you need, for example "join these two, remove page 2 and make it smaller". The new file appears in the chat and in Documents/OmniTor. For signing or forms say "open it in Docalto".
+
 **More in the + menu:** Audio overview (a two-voice spoken summary, made on the phone), Study mode and Translator. The ☰ menu has Projects (chats with shared instructions) and chat import from ChatGPT, Claude or text. Add your own personality in the picker at the top.
 
 The Assistant also remembers lasting facts about you on its own, checks changing facts (news, prices, versions) with a web search before answering, and keeps a checklist for jobs with several steps.

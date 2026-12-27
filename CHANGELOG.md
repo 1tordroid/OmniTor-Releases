@@ -1,5 +1,22 @@
 # OmniTor changelog
 
+## v2.2.8 · 2026-12-27 · Stable
+Antigravity in your chat, and your PDFs done by asking.
+
+### New
+- **Chat with Google Antigravity CLI.** Pick it at the top of the chat, next to Auto and your other AIs, and talk or build with your own Google account. It is always on the AIs page now, with its download, sign-in and a "Chat with it" button.
+- **The Assistant works on your PDFs.** Attach a file and say what you want: join files, keep or remove pages, split, turn pages, make it smaller, set or take off a password you know, add a watermark or page numbers, turn pages into pictures or pictures into a PDF. You always get a new file; your original stays as it is.
+- **Docalto for the rest.** Signing, filling forms, changing words by hand and scanned pages: the Assistant opens the file in the Docalto app for you.
+
+### Improved
+- **Real tables in answers.** When an AI compares things, you see rows and columns that fit your screen. A very wide table scrolls sideways.
+- **Voice calls read a table as sentences.**
+- **The Assistant finds the device console by itself.** Ask about storage, memory, battery or apps, in English or Hindi. With Full control on, a command that only looks something up no longer asks first, even when it has several parts.
+
+### Fixed
+- The Assistant could start Antigravity in a place where you are not signed in, and then wait without end.
+- An answer could show a long file address instead of the file's name, and a finished step as "[x]".
+
 ## v2.2.7 · 2026-12-27 · Stable
 Faster answers, and you can watch them being made.
 

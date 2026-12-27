@@ -9,6 +9,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 
 - **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge: each can use what the others have installed.
 - **You watch the answer being made.** OmniTor shows live which of your AIs is working, what it searches, reads and finds. If one stays silent, the next one takes the question.
+- **PDF work by asking, together with Docalto.** The Assistant joins, splits, compresses, locks and numbers PDFs on the phone, and hands signing and forms to the Docalto app.
 - **Google's coding AIs on the phone.** Antigravity CLI and Gemini CLI install with one tap in the built-in Linux, beside Claude Code and Codex.
 - **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key), and an Assistant that acts. No PC, no server.
 - **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
@@ -117,6 +118,10 @@ What it did before it was withdrawn:
 - Shows live which AI is working, what it searches, reads and finds, and the time so far
 - Auto asks your next AI when one stays silent
 - New chat and Incognito (not saved) are buttons at the top of Chats
+- Google Antigravity CLI can be picked for a chat, with your own Google account
+- PDFs by asking: join, split, keep or remove pages, turn, compress, lock and unlock with your password, watermark, page numbers, pages to pictures, pictures to PDF; always a new file
+- Opens a file in Docalto for signing, forms, scanned pages and editing by hand
+- Shows tables in answers as real tables
 - Starts the server, merges and tests your AIs, changes settings for you
 - Signs into websites with your saved logins and pauses for you on CAPTCHA, codes or number prompts
 - Downloads files and grabs videos/reels from Instagram, YouTube, TikTok

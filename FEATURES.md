@@ -8,6 +8,7 @@ connect Claude, ChatGPT, Gemini, Grok and 530+ more, merge them into one, and le
 Things no on-device chat app, AI company app or PC gateway does today, checked against what they publicly offer:
 
 - **Tools that work together.** Ubuntu, Termux, the console and the Assistant share one bridge: each can use what the others have installed.
+- **You watch the answer being made.** OmniTor shows live which of your AIs is working, what it searches, reads and finds. If one stays silent, the next one takes the question.
 - **Google's coding AIs on the phone.** Antigravity CLI and Gemini CLI install with one tap in the built-in Linux, beside Claude Code and Codex.
 - **Gateway, sign-in and Assistant on one phone.** A full OmniRoute AI gateway, sign-in with your own Claude, ChatGPT, Gemini and Grok accounts (no API key), and an Assistant that acts. No PC, no server.
 - **Two of your AIs talk to each other.** Gemini and ChatGPT (or any two you connect) take turns in a debate, review or brainstorm.
@@ -112,7 +113,10 @@ What it did before it was withdrawn:
 - Talk in simple words or by voice: English, Hindi or Hinglish, in any mix
 - Choose your Assistant's personality: Tor, Nova, Mira, Rex, Zen or Dost
 - Live replies with Stop, Copy, Share and Regenerate; every chat saved
-- Attach files, photos or videos and ask what to do with them
+- Attach files, photos or videos, several in one message, and ask what to do with them
+- Shows live which AI is working, what it searches, reads and finds, and the time so far
+- Auto asks your next AI when one stays silent
+- New chat and Incognito (not saved) are buttons at the top of Chats
 - Starts the server, merges and tests your AIs, changes settings for you
 - Signs into websites with your saved logins and pauses for you on CAPTCHA, codes or number prompts
 - Downloads files and grabs videos/reels from Instagram, YouTube, TikTok

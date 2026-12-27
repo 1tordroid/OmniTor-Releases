@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="screenshots/omnitor-icon-192.webp" width="96" height="96" alt="OmniTor logo">
+  <a href="https://omnitor.tordroid.com/"><img src="screenshots/banner.webp" width="100%" alt="OmniTor by Tordroid: Claude, ChatGPT, Gemini, Grok and 530+ AIs in one free Android app. On the right, two real screens: an answer in progress and Home."></a>
 </p>
-
-<h1 align="center">OmniTor</h1>
 
 <p align="center">
   <b>Claude, ChatGPT, Gemini, Grok and 530+ AIs in one free Android app.</b><br>
@@ -12,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases/tag/v2.3.0"><img src="https://img.shields.io/badge/release-v2.3.0%20stable-e8b84a?style=flat&labelColor=15181e" alt="Release: v2.3.0 stable"></a>
   <a href="https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.3.0/OmniTor-2.3.0.apk"><img src="https://img.shields.io/badge/Android-15%2B%20%C2%B7%20arm64--v8a-5fd38d?style=flat&labelColor=15181e" alt="Android 15+ arm64-v8a"></a>
-  <a href="https://github.com/1tordroid/OmniTor-Releases/releases"><img src="https://img.shields.io/github/downloads/1tordroid/OmniTor-Releases/total?label=downloads&color=17b897&labelColor=15181e" alt="Downloads"></a>
+  <a href="https://github.com/1tordroid/OmniTor-Releases/releases"><img src="https://tordroid.com/badge/omnitor.svg" alt="Downloads"></a>
   <a href="https://omnitor.tordroid.com/"><img src="https://img.shields.io/badge/website-omnitor.tordroid.com-29a9eb?style=flat&labelColor=15181e" alt="Website: omnitor.tordroid.com"></a>
   <a href="https://github.com/cheaper-inference/omniroute"><img src="https://img.shields.io/badge/engine-OmniRoute%20%28MIT%29-cfffcf?style=flat&labelColor=15181e" alt="Engine: OmniRoute MIT"></a>
 </p>

@@ -22,9 +22,23 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
 - **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
+## New from 2.2.5 to 2.3.1
+- **Built apps** (2.3.0): the Build page lists every app you built, with Install, Share and Delete. A finished app gives one message, "Your project is built", and its file is in Download, in the folder OmniTor. Deleting it leaves your project folder and an installed app alone
+- **Stop really stops** (2.3.0): the running command or download ends and no further question goes to the AI. A continued download picks up where it stopped
+- **Your question stays** (2.3.0): open another chat in the middle of an answer, and the question and the answer so far are saved. Text you typed and did not send stays too. Up to 2000 chats are kept
+- **Errors in plain words** (2.2.9): what happened, why, and the button that helps
+- **Chat with Google Antigravity CLI** and **PDF work by asking** (2.2.8)
+- **Live progress, several files at once, New chat and Incognito buttons** (2.2.7)
+- **One console** (2.2.5) for this phone, another phone on a cable or Wi-Fi, and your own computer. Plain words work too, and the ready commands need no AI
+- **Three access modes** (2.2.5): Normal, wireless debugging and root. OmniTor picks the best one your phone has
+- **App internet** (2.2.5): switch the internet of a single app off and on again
+- **System updates** (2.2.5): stop or allow the phone maker's system updates from the console's ready commands
+- **Backup** (2.2.5): AI accounts, chats and settings in one file with a password, to restore on this or another phone
+- **From an AI's answer to a real app** (2.2.5): paste or share a long answer with code, and the Assistant turns it into files and builds it
+
 ## New in 2.0
-- **A new look:** calm, clean screens in Coral by default (Teal, Blue, Gold or your wallpaper colours in Settings). The server is a small pill: copy the address, start or stop
-- **Dashboard** shows today's answers by the hour and your AIs in merge order. Connect, the website sign-in and "Change the order" are here now
+- **A new look:** calm, clean screens. Home shows the server and how many of your AIs are ready
+- **Your AIs** has its own page: connect an AI, merge all, and change the answer order. **Today's numbers** on Home opens the Dashboard with today's answers by the hour
 - **Tablets and landscape:** the tabs move to a side rail and the screens stay centred instead of stretching
 - **Phone control:** the Assistant opens apps, reads the screen, taps, types and scrolls for you. It asks before anything that sends, pays, deletes or calls, and never types passwords
 - **Voice call in other apps:** a call keeps going while you use other apps; its notification shows what OmniTor is doing, with End call
@@ -64,7 +78,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Sign in** with the account you already pay for, or **paste an API key**
 - Your password goes only to the AI company, never to this app
 - Keys are tested the moment you save them
-- **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on the Dashboard: tap **Connect**, then **Or sign in with your website account**
+- **Sign in with your website account, no API key** (free plans work): ChatGPT, Gemini, Claude, Grok, DeepSeek, Microsoft Copilot, Perplexity, Kimi, HuggingChat and Poe. Find it on the AIs tab: pick an AI that shows **Website** under its name
 - The site's own Google, Microsoft and Apple sign-in buttons work there; several accounts of each work and join Merge all
 - Many AIs have a free plan, marked right in the app
 - Quota & plans: see each account, its plan and how much is left
@@ -152,8 +166,10 @@ What it did before it was withdrawn:
 ## Build apps on your phone
 
 - **One typed line, a real app.** OmniTor writes it, builds it, reads the errors and fixes them until the APK is ready. Tested with "make a driving game for a child": 12 minutes, no PC, an APK that installs, opens and plays
-- One-tap toolchains: Android 🤖, iOS 📦, Windows 🪟, Linux 🐧, macOS 🍎, Media 🎬
+- One-tap toolchains: Android, iOS, Windows, Linux, macOS and Media
 - Builds a signed Android APK right on the phone
+- **Built apps:** every app you built in one list, with Install, Share and Delete. The files are in Download, in the folder OmniTor
+- **Web pages too:** say "website", "html", "css" or "javascript", and the Assistant writes the page, tries it out and fixes what it finds
 - **Coding languages** catalog, all newest versions, to run and build on the phone: Python (with uv), Kotlin and Java, C/C++ (clang, cmake), Bun, Deno, PHP, Ruby and Lua
 - Go, Zig, Rust and .NET install their newest releases (tested: Go 1.27, Zig 0.17, Rust 1.100, .NET 11, Kotlin 2.5, Java 25)
 - Windows .exe files are built with Go, Rust, Zig and MinGW; macOS programs with Zig and .NET
@@ -162,7 +178,7 @@ What it did before it was withdrawn:
 - Tools stay updated automatically from their makers
 
 ## Dashboard
-- **Dashboard tab:** today's answers by the hour, your AIs in merge order with % used, and Connect
+- **Today's numbers** on Home opens the Dashboard: today's answers by the hour, your AIs in merge order with % used, and Connect
 - Details: today's requests, success %, tokens and cost
 - Every account's live quota: 5-hour and weekly, % left and reset time
 - The latest requests
@@ -175,7 +191,7 @@ What it did before it was withdrawn:
 - Power-merge: offload heavy builds to a PC or cloud machine
 
 ## Made for everyone
-- 5 colours (Indigo, Blue, Gold, Coral, Teal) + light / dark / system
+- 5 themes (Android Dynamic, Docalto Fresh, Arctic Frost, Warm Coral, Midnight OLED) in light, dark or system
 - Works on phones and tablets, in portrait and landscape
 - Full Hindi mode
 - Simple words everywhere, for any age

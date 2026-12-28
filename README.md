@@ -49,44 +49,46 @@ Real screens of **OmniTor** from a OnePlus 12, account names covered. Works on p
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v229-home.webp" width="210" alt="OmniTor: Home with the server running and the connected AIs"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-home.webp" width="160" alt="OmniTor: Home with the server running and the connected AIs"><br>
       <b>All your AIs, one app</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v228-pdf.webp" width="210" alt="OmniTor: Two PDFs joined, numbered and made smaller from one sentence"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-pdf.webp" width="160" alt="OmniTor: Two PDFs joined, numbered and made smaller from one sentence"><br>
       <b>PDF work, just by asking</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v228-cli.webp" width="210" alt="OmniTor: The list at the top of the chat with Auto and Google Antigravity CLI"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-cli.webp" width="160" alt="OmniTor: The list at the top of the chat with Auto and Google Antigravity CLI"><br>
       <b>Pick who answers</b>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v228-live.webp" width="210" alt="OmniTor: A question being answered, with each search and page shown"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-live.webp" width="160" alt="OmniTor: A question being answered, with each search and page shown"><br>
       <b>Live progress</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v229-error.webp" width="210" alt="OmniTor: a failed reply with the reason and the buttons that help"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-error.webp" width="160" alt="OmniTor: A failed reply with the reason and the button that helps"><br>
       <b>Errors in plain words</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v228-make.webp" width="210" alt="OmniTor: The animated page made from pelican riding a bike"><br>
-      <b>One line becomes a moving scene</b>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v229-ais.webp" width="210" alt="OmniTor: Merge all AIs and the answer order"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-built.webp" width="160" alt="OmniTor: The Build page with the list of built apps: Install, Share and Delete"><br>
+      <b>Apps you built, in one list</b>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-make.webp" width="160" alt="OmniTor: The animated page made from pelican riding a bike"><br>
+      <b>One line becomes a moving scene</b>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-ais.webp" width="160" alt="OmniTor: Merge all AIs and the answer order"><br>
       <b>Merge all AIs</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v228-tools.webp" width="210" alt="OmniTor: The Build page tools"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-tools.webp" width="160" alt="OmniTor: Built-in Termux, Ubuntu 26.04 and the build tools"><br>
       <b>Ubuntu and Termux inside</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/omnitor-v228-console.webp" width="210" alt="OmniTor: The console for this phone and other devices"><br>
+    <td align="center" width="20%">
+      <img src="screenshots/omnitor-v231-console.webp" width="160" alt="OmniTor: The console for this phone and other devices"><br>
       <b>One console</b>
     </td>
   </tr>

@@ -1,5 +1,27 @@
 # OmniTor changelog
 
+## v2.3.3 · 2026-12-28 · Stable
+The final version for now: everything repaired in 2.3.2 was tried out on a phone, and what turned up there is fixed.
+
+### New
+- OmniTor keeps itself new for much longer. When a new OmniRoute needs other building blocks, OmniTor now fetches those too, checks them and starts the new engine. If it does not start, the old engine and your data come back by themselves. Until now this needed a new version of OmniTor.
+
+### Improvements
+- When the server is off, Home says so in large letters and has a "Start server" button, also when one of your AIs needs a new sign-in.
+- Times such as "just now", "4 min ago" and "today 09:15" are in Hindi too when the app is set to Hindi.
+
+### Fixes
+- The Assistant always reaches every tool it has (Ubuntu, Termux, the console, the coding CLIs, comparing AIs), however the request is worded.
+- "Compare my AIs" no longer waits minutes for one AI that stays silent: after a minute the next one is asked.
+- "Answers today" on the dashboard counts today only. It used to show the last 30 days.
+- After you take a photo for a chat, OmniTor always comes back to that chat, also when Android closed it behind the camera.
+
+### Tried out on a phone
+- The engine update from OmniRoute 3.8.55 to 3.8.56, with 48 changed building blocks, and the way back from an engine that does not start.
+- The whole team in one go: the Assistant used Ubuntu, Termux, the console and all connected AIs in one request, and handed a job to Claude Code, which used Codex and Termux from inside Ubuntu.
+- Backup and restore bring back chats, AI sign-ins, settings and connectors. A wrong password changes nothing.
+- AI sign-ins stay when the server cannot start, and "Try again" brings it back.
+
 ## v2.3.2 · 2026-12-28 · Stable
 A repair release after one full check of the app, on the phone and in the code.
 

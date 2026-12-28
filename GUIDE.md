@@ -1,6 +1,6 @@
 # OmniTor guide
 
-A short walk through the app, for version 2.3.2. Everything here also works by asking the Assistant in plain words.
+A short walk through the app, for version 2.3.3. Everything here also works by asking the Assistant in plain words.
 
 ## 1. First start
 Open OmniTor. The first start takes about a minute, then Home shows **Server running** and how many of your AIs are ready.
@@ -131,7 +131,7 @@ When it returns: **Settings → OmniTor AI**: tap **Install** next to the model 
 Rooted phone? **Settings → Root (optional)** keeps the server alive no matter what and can run all cores at full speed.
 
 ## 15. Updates
-OmniTor checks for new versions by itself. **Settings → Updates → Check for updates** also updates the engine (OmniRoute) when the new release needs no new parts. If the new engine does not start, the app goes back to the old one by itself.
+OmniTor checks for new versions by itself. **Settings → Updates → Check for updates** also updates the engine (OmniRoute) together with the new parts a release needs. If the new engine does not start, the app goes back to the old one by itself.
 
 ## 16. Language and look
 **Settings → Language** shows the app in Hindi and sets the language of the answers. **Settings → Appearance** has 5 themes (Android Dynamic, Docalto Fresh, Arctic Frost, Warm Coral, Midnight OLED) and System, Light or Dark. OmniTor works on phones and tablets, in portrait and landscape.

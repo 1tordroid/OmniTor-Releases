@@ -17,12 +17,12 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Photo → video with no AI quota.** The Assistant makes a short video from a photo right on the phone, free and unlimited.
 - **Photo and video edits by asking.** "Make it vintage", "compress this video", "make a GIF": done on the phone, saved to your gallery.
 - **Build apps on the phone.** One-tap toolchains for Android, Python, Go, Rust, .NET and more.
-- **An engine that updates itself.** The gateway engine checks for updates every day and goes back by itself if a new one does not start.
+- **An engine that updates itself.** The gateway engine checks for updates every day, also fetches the new parts it needs, and goes back by itself if a new one does not start.
 - **Account safety built in.** Paced requests, ban-sign detection and a 99% quota stop.
 - **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
 - **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
-## New from 2.2.5 to 2.3.2
+## New from 2.2.5 to 2.3.3
 - **Built apps** (2.3.0): the Build page lists every app you built, with Install, Share and Delete. A finished app gives one message, "Your project is built", and its file is in Download, in the folder OmniTor. Deleting it leaves your project folder and an installed app alone
 - **Stop really stops** (2.3.0): the running command or download ends and no further question goes to the AI. A continued download picks up where it stopped
 - **Your question stays** (2.3.0): open another chat in the middle of an answer, and the question and the answer so far are saved. Text you typed and did not send stays too. Up to 2000 chats are kept
@@ -200,7 +200,7 @@ What it did before it was withdrawn:
 - **Safe accounts:** paced requests, waits when an AI says slow down, pauses an account that shows ban signs, skips providers that forbid it, stops at 99% quota
 - Your messages and the files you attach go to the AIs you connect. The Android app has no analytics or ads
 - Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
-- The engine updates itself too: once a day, never in the middle of a chat (or right away with Settings → Check for updates) when the new release needs no new parts, and it goes back by itself if the new one does not start
+- The engine updates itself too: once a day, never in the middle of a chat (or right away with Settings → Check for updates) and brings the new parts a release needs, and it goes back by itself if the new one does not start
 
 ## How OmniTor compares
 

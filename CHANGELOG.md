@@ -1,5 +1,35 @@
 # OmniTor changelog
 
+## v2.3.2 · 2026-12-28 · Stable
+A repair release after one full check of the app, on the phone and in the code.
+
+### Chats
+- Your question is kept when the app closes before the answer is there. A finished answer also stays when you switch chats right away.
+- You can scroll up and read while an answer is being written. At the bottom the chat follows again.
+- A question such as "How do I stop a timer in JavaScript?" or "a picture of a man with a torch" goes to the AI. It no longer touches your timers, alarms or the torch.
+- While an AI is thinking, its words are shown whole. While an app is being built, the progress line stays in plain words.
+- Without a connected AI, the list of models says so instead of loading for ever.
+
+### Build and make
+- After you delete an app in "Built apps", its message "Your project is built" goes too.
+- What you typed under Build stays when you look at another tab, and a wish or photo sent during a running answer is no longer lost.
+- Delete under Build tools removes the right tool and keeps parts that your other tools need.
+- Two apps with Hindi folder names no longer replace each other.
+- Video: change the speed of clips without sound, more than 2x with matching sound, and compress webm clips.
+- Stop also ends pictures and videos that are being made.
+
+### AIs and server
+- If the server cannot start twice, your AI sign-ins are no longer set aside for good: they come back when they were not the cause.
+- "Try again" on the server card works at once.
+- An Antigravity answer that talks about an error is no longer taken for a failed one.
+- A second account of the same AI is the one that gets tested after you connect it. Merge stays off when you switched it off.
+- Connectors work with any name, also in Hindi, and can be removed by that name.
+
+### Also
+- A backup now brings your saved logins and connectors to another phone.
+- A download that was complete but not yet saved no longer gets stuck.
+- No crash when no app can open a file. A call no longer starts by itself when you reopen OmniTor from the recent apps. The "failed" number on Home counts today only.
+
 ## v2.3.1 · 2026-12-28 · Stable
 A small fix for people who build web pages.
 

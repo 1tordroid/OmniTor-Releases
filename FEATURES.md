@@ -22,7 +22,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **The Assistant uses your phone like you do.** It opens apps, reads the screen, taps and types, and asks before anything that sends, pays, deletes or calls.
 - **Damaged files, repaired before the AI reads them.** A cut-off photo or a broken video becomes a working copy; the original is never touched.
 
-## New from 2.2.5 to 2.3.1
+## New from 2.2.5 to 2.3.2
 - **Built apps** (2.3.0): the Build page lists every app you built, with Install, Share and Delete. A finished app gives one message, "Your project is built", and its file is in Download, in the folder OmniTor. Deleting it leaves your project folder and an installed app alone
 - **Stop really stops** (2.3.0): the running command or download ends and no further question goes to the AI. A continued download picks up where it stopped
 - **Your question stays** (2.3.0): open another chat in the middle of an answer, and the question and the answer so far are saved. Text you typed and did not send stays too. Up to 2000 chats are kept
@@ -33,7 +33,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - **Three access modes** (2.2.5): Normal, wireless debugging and root. OmniTor picks the best one your phone has
 - **App internet** (2.2.5): switch the internet of a single app off and on again
 - **System updates** (2.2.5): stop or allow the phone maker's system updates from the console's ready commands
-- **Backup** (2.2.5): AI accounts, chats and settings in one file with a password, to restore on this or another phone
+- **Backup** (2.2.5): AI accounts, chats, saved logins, connectors and settings in one file with a password, to restore on this or another phone
 - **From an AI's answer to a real app** (2.2.5): paste or share a long answer with code, and the Assistant turns it into files and builds it
 
 ## New in 2.0

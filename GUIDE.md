@@ -1,6 +1,6 @@
 # OmniTor guide
 
-A short walk through the app, for version 2.3.1. Everything here also works by asking the Assistant in plain words.
+A short walk through the app, for version 2.3.2. Everything here also works by asking the Assistant in plain words.
 
 ## 1. First start
 Open OmniTor. The first start takes about a minute, then Home shows **Server running** and how many of your AIs are ready.
@@ -49,7 +49,7 @@ Open **Chats**. At the top you choose who answers: **Auto**, one of your AIs, or
 - "Build my app in Projects/MyApp"
 - "Remember that I like short answers"
 
-While an answer is being made you see which AI is working, what it searches and reads, and the time so far. **Stop** ends it at once. If you open another chat in the middle, your question and the answer so far are kept.
+While an answer is being made you see which AI is working, what it searches and reads, and the time so far. **Stop** ends it at once. Scroll up to read meanwhile; at the bottom the chat follows again. If you open another chat in the middle, your question and the answer so far are kept.
 
 The **+** at the top starts a new chat, and the crossed-out eye starts an incognito chat that is not saved. Each reply can be copied, shared or regenerated. Chats are saved in the chat history (first icon at the top), with a search box. The search icon on every tab searches everything: chats, messages, settings, tools, AIs, tasks, memory and files.
 
@@ -124,7 +124,7 @@ When it returns: **Settings → OmniTor AI**: tap **Install** next to the model 
 
 **App internet** (under the console) switches the internet of a single app off and on again.
 
-**Backup:** Settings → Help → **Back up OmniTor** saves your AI accounts, chats and settings in one file with a password. **Restore a backup** brings them back on this or another phone. Keep the password safe; the file cannot be opened without it.
+**Backup:** Settings → Help → **Back up OmniTor** saves your AI accounts, chats, saved logins, connectors and settings in one file with a password. **Restore a backup** brings them back on this or another phone. Keep the password safe; the file cannot be opened without it.
 
 ## 14. Keep it running
 **Settings → Always on**: Never sleep, Start when phone starts, Restart if it stops, plus the battery checklist.

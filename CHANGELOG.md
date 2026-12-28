@@ -1,5 +1,14 @@
 # OmniTor changelog
 
+## v2.3.5 · 2026-12-28 · Stable
+The real cause behind the Windows PC tools fault of 2.3.4, found on a rooted OnePlus 15.
+
+### Fixes
+- Rooted phones: build tools install and stay installed. Tools that were set up in normal mode could not be found in root mode. Installs failed there and had to start again, and Windows PC went back to "Partly there, 220 MB left" after every restart. Nothing has to be downloaded again.
+
+### Tried out on a phone
+- On a rooted OnePlus 15, over 2.3.3: Windows PC shows "Installed" and stays so after a restart, and the Windows compiler runs in root mode.
+
 ## v2.3.4 · 2026-12-28 · Stable
 A small update after 2.3.3.
 

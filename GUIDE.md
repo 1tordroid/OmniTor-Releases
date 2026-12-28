@@ -1,6 +1,6 @@
 # OmniTor guide
 
-A short walk through the app, for version 2.3.4. Everything here also works by asking the Assistant in plain words.
+A short walk through the app, for version 2.3.5. Everything here also works by asking the Assistant in plain words.
 
 ## 1. First start
 Open OmniTor. The first start takes about a minute, then Home shows **Server running** and how many of your AIs are ready.

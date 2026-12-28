@@ -1,5 +1,17 @@
 # OmniTor changelog
 
+## v2.3.4 · 2026-12-28 · Stable
+A small update after 2.3.3.
+
+### Fixes
+- The Windows PC build tools stay installed. After a restart of the app they showed "Partly there, 220 MB left" again, although everything was on the phone. Nothing has to be downloaded again.
+
+### Improvements
+- Security and stability improvements.
+
+### Tried out on a phone
+- The app after the update: start, chat, the Assistant with Ubuntu and Termux, the build tools list.
+
 ## v2.3.3 · 2026-12-28 · Stable
 The final version for now: everything repaired in 2.3.2 was tried out on a phone, and what turned up there is fixed.
 

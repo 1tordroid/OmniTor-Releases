@@ -198,7 +198,7 @@ What it did before it was withdrawn:
 
 ## Safe by design
 - **Safe accounts:** paced requests, waits when an AI says slow down, pauses an account that shows ban signs, skips providers that forbid it, stops at 99% quota
-- Your messages and the files you attach go to the AIs you connect. The Android app has no analytics or ads
+- Your messages and the files you attach go to the AIs you connect. The Android app has no analytics
 - Always up to date: new versions download with Pause, Resume and Cancel, then install in one tap
 - The engine updates itself too: once a day, never in the middle of a chat (or right away with Settings → Check for updates) and brings the new parts a release needs, and it goes back by itself if the new one does not start
 

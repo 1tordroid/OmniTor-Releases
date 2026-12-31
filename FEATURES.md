@@ -64,7 +64,7 @@ Things no on-device chat app, AI company app or PC gateway does today, checked a
 - Any phone with Android 15 or newer, 64-bit (ARM64) only. There is no 32-bit version.
 
 ## OmniTor Gateway on your phone
-- Runs a full AI server on the phone (engine: OmniRoute): no PC, no cloud, no monthly fee
+- Runs a full AI server on the phone (engine: OmniRoute): no PC, no cloud
 - One address for every AI app: `http://127.0.0.1:20128/v1` (OpenAI-compatible)
 - 530+ providers and their models in one place
 - Starts by itself, comes back after a restart, restarts itself if it ever stops
